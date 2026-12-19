@@ -30,9 +30,9 @@ svg.lucide{width:1.2em;height:1.2em;stroke-width:2;flex:none}
   background:linear-gradient(var(--fill),var(--fill)) padding-box,var(--paint) border-box;transition:transform .14s,box-shadow .14s,color .14s}
 .find .mic,.call,.btn.red,.tabbar a.sos{--paint:var(--paint-r)}
 .call,.tabbar a.sos{color:var(--red-dk)}
-.btn:hover,.more:hover,.find .go:hover,.find .mic:hover,:hover:hover,.call:hover{
-  background:linear-gradient(rgba(0,30,12,.32),rgba(0,30,12,.32)) padding-box,var(--paint) border-box,var(--paint) padding-box;color:#fff;text-shadow:0 1px 2px rgba(0,30,12,.6);transform:translateY(-2px)}
-.find .mic:hover,.call:hover,.btn.red:hover{background:linear-gradient(rgba(50,0,6,.3),rgba(50,0,6,.3)) padding-box,var(--paint) border-box,var(--paint) padding-box}
+.btn:hover,.more:hover,.find .go:hover,.find .mic:hover,.call:hover{
+  background:linear-gradient(#EEF3EC,#EEF3EC) padding-box,var(--paint) border-box;color:var(--ink);text-shadow:none;transform:translateY(-2px);box-shadow:0 14px 22px -14px rgba(0,60,25,.55)}
+.call:hover{color:var(--red-dk)}
 .btn:active,.more:active,:active,.call:active{transform:none}
 .btn.soft{--paint:linear-gradient(var(--card2),var(--card2));background:var(--card);border-color:transparent;color:var(--ink)}
 .btn.soft:hover{background:var(--card2);color:var(--ink);text-shadow:none;transform:none}
@@ -171,7 +171,7 @@ footer .copy{margin-top:14px;font-size:.8rem;opacity:.85;text-shadow:0 1px 3px r
 .d-head .ic{width:60px;height:60px;display:grid;place-items:center;flex:none;background:none;border:0}
 .d-head svg.lucide{width:56px;height:56px;stroke-width:1.5}
 .d-head h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;font-weight:900}
-.d-head .x{margin-left:auto;width:52px;height:52px;display:grid;place-items:center;--paint:var(--paint-r);border:3px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--paint) border-box;color:var(--red-dk);flex:none}.d-head .x:hover{background:var(--red);color:#fff}
+.d-head .x{margin-left:auto;width:52px;height:52px;display:grid;place-items:center;--paint:var(--paint-r);border:3px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--paint) border-box;color:var(--red-dk);flex:none}.d-head .x:hover{background:linear-gradient(#FBEDEE,#FBEDEE) padding-box,var(--paint) border-box}
 .d-body{display:grid;gap:26px;padding:26px}
 @media(min-width:820px){.d-body{grid-template-columns:1.1fr 1fr;gap:40px}}
 .d-body h3{font-size:1.15rem;margin-bottom:12px;color:var(--green-dk)}
