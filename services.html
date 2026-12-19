@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>সেবা তালিকা — প্রধানমন্ত্রীর কার্যালয়</title>
+<title>সেবা — প্রধানমন্ত্রীর কার্যালয়</title>
 <link rel="stylesheet" href="css/style.css">
 <script src="js/lucide.min.js"></script>
 </head>
@@ -11,21 +11,21 @@
 <main class="wrap">
   <div class="crumbs"><a href="index.html" data-en="Home">হোম</a><i data-lucide="chevron-right"></i><span data-en="Services">সেবা</span></div>
   <div class="page-hero">
-    <h1 data-en="Find your service">আপনার সেবা খুঁজুন</h1>
-    <form class="find toolbar-find" id="q" onsubmit="return false" style="max-width:none" role="search">
+    <h1 data-en="Find a service">সেবা খুঁজুন</h1>
+    <form class="find" id="q" onsubmit="return false" role="search">
       <input id="qi" type="search" autocomplete="off" aria-label="Search" placeholder="সেবার নাম লিখুন বা বলুন" data-en-ph="Type or speak a service name">
       <button type="button" class="mic" id="mic" aria-label="Speak"><i data-lucide="mic"></i><span data-en="Speak">বলুন</span></button>
       <button type="submit" class="go"><i data-lucide="search"></i><span data-en="Search">খুঁজুন</span></button>
     </form>
   </div>
   <div class="layout">
-    <aside class="card side" id="cats" aria-label="Categories"></aside>
+    <aside class="side" id="cats" aria-label="Categories"></aside>
     <section>
-      <div class="toolbar"><span class="count" id="count" aria-live="polite"></span></div>
-      <article class="card detail" id="detail" aria-live="polite"></article>
+      <span class="count" id="count" aria-live="polite"></span>
+      <article class="detail" id="detail" aria-live="polite"></article>
       <div class="tiles" id="tiles"></div>
-      <div class="card help-strip">
-        <div><b data-en="Can\u2019t find what you need?">যা খুঁজছেন পাচ্ছেন না?</b><br><span style="color:var(--ink-2)" data-en="Our helpline will guide you.">হেল্পলাইনে ফোন করুন, আমরা পথ দেখাব।</span></div>
+      <div class="help-strip">
+        <b data-en="Can\u2019t find it? Call us.">খুঁজে পাচ্ছেন না? ফোন করুন।</b>
         <a class="call" href="tel:333"><i data-lucide="phone-call"></i><span><small data-en="Helpline">হেল্পলাইন</small><em>৩৩৩</em></span></a>
       </div>
     </section>
@@ -34,42 +34,40 @@
 <script src="js/app.js"></script>
 <script>
 let cat='all', sel=null;
-const norm=s=>s.toLowerCase();
-function list(){const q=norm(document.getElementById('qi').value.trim());
-  return SERVICES.filter(s=>(cat==='all'||s.cat===cat)&&(!q||norm(s.bn+s.en+s.dbn+s.den).includes(q)))}
+function list(){const q=document.getElementById('qi').value.trim().toLowerCase();
+  return SERVICES.filter(s=>(cat==='all'||s.cat===cat)&&(!q||(s.bn+s.en+s.dbn+s.den).toLowerCase().includes(q)))}
 function render(){
-  document.getElementById('cats').innerHTML=`<h3>${t('বিভাগ','CATEGORIES')}</h3>`+CATS.map(c=>`<button class="cat" data-c="${c[0]}" aria-pressed="${cat===c[0]}">${icon(c[1])}${t(c[2],c[3])}<span class="n">${c[0]==='all'?bnOr(SERVICES.length):bnOr(SERVICES.filter(s=>s.cat===c[0]).length)}</span></button>`).join('');
+  document.getElementById('cats').innerHTML=CATS.map(c=>`<button class="cat" data-c="${c[0]}" aria-pressed="${cat===c[0]}"><i></i>${t(c[1],c[2])}<span class="n">${num(c[0]==='all'?SERVICES.length:SERVICES.filter(s=>s.cat===c[0]).length)}</span></button>`).join('');
   const L=list();
-  document.getElementById('count').textContent=t(`${bnDigits(L.length)}টি সেবা পাওয়া গেছে`,`${L.length} services found`);
-  document.getElementById('tiles').innerHTML=L.length?L.map(s=>tile(s)).join(''):`<div class="card empty" style="grid-column:1/-1">${t('কিছু পাওয়া যায়নি। অন্য শব্দে চেষ্টা করুন বা ৩৩৩ এ ফোন করুন।','Nothing found. Try another word or call 333.')}</div>`;
+  document.getElementById('count').textContent=t(`${num(L.length)}টি সেবা`,`${L.length} services`);
+  document.getElementById('tiles').innerHTML=L.length?L.map(s=>tile(s)).join(''):`<p class="empty">${t('কিছু পাওয়া যায়নি। অন্য শব্দে চেষ্টা করুন বা ৩৩৩ এ ফোন করুন।','Nothing found. Try another word or call 333.')}</p>`;
   $$('.cat').forEach(b=>b.onclick=()=>{cat=b.dataset.c;history.replaceState(null,'','#'+cat);sel=null;render()});
-  $$('.open').forEach(b=>{b.onclick=()=>{sel=b.dataset.id;render();document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'start'})};if(b.dataset.id===sel)b.closest('.tile').classList.add('sel')});
-  wireListen(); drawDetail(); icons();
+  $$('.open').forEach(b=>{b.onclick=()=>{sel=b.dataset.id;render();document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'nearest'})};if(b.dataset.id===sel)b.classList.add('sel')});
+  drawDetail(); icons();
 }
-const bnOr=n=>LANG==='bn'?bnDigits(n):n;
 function drawDetail(){
   const d=document.getElementById('detail'),s=SERVICES.find(x=>x.id===sel);
   if(!s){d.classList.remove('open');return}
-  const pairs=(a)=>{const o=[];for(let i=0;i<a.length;i+=2)o.push(t(a[i],a[i+1]));return o};
-  const steps=s.steps.map((x,i)=>`<div class="step"><b>${t(x[0],x[1])}</b></div>`).join('');
+  const steps=s.steps.map((x,i)=>`<div><b>${num(i+1)}</b>${t(x[0],x[1])}</div>`).join('');
   const act=s.tel?`<a class="btn" href="tel:${s.tel}">${icon('phone-call')}${t('এখনই ফোন করুন','Call now')}</a>`:`<a class="btn" href="#">${icon('square-arrow-out-up-right')}${t('আবেদন করুন','Apply now')}</a>`;
-  d.innerHTML=`<div class="d-head"><span class="ic">${icon(s.ic)}</span><div><span class="tag g">${CATS.find(c=>c[0]===s.cat)[t(2,3)]}</span><h2>${t(s.bn,s.en)}</h2></div><button class="x" id="close" aria-label="${t('বন্ধ করুন','Close')}">${icon('x')}</button></div>
-  <div class="d-body"><div><h3 style="margin-bottom:10px">${t('কীভাবে পাবেন','How it works')}</h3><div class="steps" style="grid-template-columns:1fr">${steps}</div></div>
-  <div class="facts"><div class="fact">${icon('files')}<div><b>${t('যা লাগবে','What you need')}</b><span>${pairs(s.docs).join(', ')}</span></div></div>
-  <div class="fact">${icon('clock-3')}<div><b>${t('সময়','Time')}</b><span>${t(...s.time)}</span></div></div>
-  <div class="fact">${icon('badge-percent')}<div><b>${t('খরচ','Cost')}</b><span>${t(...s.cost)}</span></div></div></div></div>
-  <div class="d-actions">${act}<button class="btn ghost" id="dsay">${icon('volume-2')}${t('শুনুন','Listen')}</button></div>`;
+  d.innerHTML=`<div class="d-head c-${s.cat}">${icon(s.ic)}<h2>${t(s.bn,s.en)}</h2><button class="x" id="close" aria-label="${t('বন্ধ করুন','Close')}">${icon('x')}</button></div>
+  <div class="d-body"><div><h3>${t('ধাপগুলো','Steps')}</h3><div class="dsteps">${steps}</div></div>
+  <div class="facts"><h3>${t('জানা দরকার','Good to know')}</h3><dl>
+   <div><dt>${t('যা লাগবে','Bring')}</dt><dd>${t(s.docs[0],s.docs[1])}</dd></div>
+   <div><dt>${t('সময়','Time')}</dt><dd>${t(...s.time)}</dd></div>
+   <div><dt>${t('খরচ','Cost')}</dt><dd>${t(...s.cost)}</dd></div></dl></div></div>
+  <div class="d-actions">${act}<button class="btn o" id="dsay">${icon('volume-2')}${t('শুনুন','Listen')}</button></div>`;
   d.classList.add('open');
   document.getElementById('close').onclick=()=>{sel=null;render()};
   document.getElementById('dsay').onclick=e=>speak(`${t(s.bn,s.en)}. ${t(s.dbn,s.den)}`,e.currentTarget);
 }
+function sync(){const h=location.hash.slice(1);if(CATS.some(c=>c[0]===h)){cat=h;sel=null}else if(SERVICES.some(s=>s.id===h)){sel=h;cat='all'}}
 function init(){
-  const h=location.hash.slice(1),p=new URLSearchParams(location.search);
-  if(CATS.some(c=>c[0]===h))cat=h; else if(SERVICES.some(s=>s.id===h))sel=h;
+  sync(); const p=new URLSearchParams(location.search);
   if(p.get('q'))document.getElementById('qi').value=p.get('q');
   document.getElementById('qi').oninput=()=>{sel=null;render()};
   mic(document.getElementById('mic'),document.getElementById('qi'),render);
-  window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(CATS.some(c=>c[0]===h)){cat=h;sel=null}else if(SERVICES.some(s=>s.id===h))sel=h;render()});
+  window.addEventListener('hashchange',()=>{sync();render()});
   render();
 }
 </script>

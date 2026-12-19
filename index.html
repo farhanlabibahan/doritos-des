@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>প্রধানমন্ত্রীর কার্যালয় — সেবা এক জায়গায়</title>
+<title>প্রধানমন্ত্রীর কার্যালয়</title>
 <link rel="stylesheet" href="css/style.css">
 <script src="js/lucide.min.js"></script>
 </head>
@@ -11,70 +11,62 @@
 <main>
   <section class="hero"><div class="wrap">
     <div>
-      <span class="hello"><i data-lucide="sparkles"></i><span data-en="Simple. Fast. For everyone.">সহজ। দ্রুত। সবার জন্য।</span></span>
-      <h1><span data-en="Every service,">আপনার সব সেবা,</span> <em data-en="in one place">এক জায়গায়</em></h1>
-      <p class="lead" data-en="Tell us what you need, type it, speak it or tap a picture. We will guide you step by step.">আপনার কী দরকার লিখুন, বলুন, অথবা ছবিতে চাপ দিন। আমরা ধাপে ধাপে পথ দেখাব।</p>
+      <h1><span data-en="What do you">কী সেবা</span> <b data-en="need today?">দরকার?</b></h1>
       <form class="find" role="search" id="q" action="services.html">
-        <input id="qi" name="q" type="search" autocomplete="off" aria-label="Search" placeholder="যেমন: অভিযোগ, ত্রাণ, বৃত্তি" data-en-ph="e.g. complaint, relief, scholarship">
+        <input id="qi" name="q" type="search" autocomplete="off" aria-label="Search" placeholder="লিখুন বা বলুন" data-en-ph="Type or speak">
         <button type="button" class="mic" id="mic" aria-label="Speak"><i data-lucide="mic"></i><span data-en="Speak">বলুন</span></button>
         <button type="submit" class="go"><i data-lucide="search"></i><span data-en="Search">খুঁজুন</span></button>
       </form>
-      <div class="chips" id="chips"></div>
+      <nav class="intents" aria-label="Quick">
+        <a href="services.html#grs"><i data-lucide="message-square-warning"></i><span data-en="I want to make a complaint">আমি অভিযোগ জানাতে চাই</span><i data-lucide="arrow-right"></i></a>
+        <a href="services.html#help"><i data-lucide="hand-heart"></i><span data-en="I need financial or housing help">আমার আর্থিক বা ঘরের সহায়তা দরকার</span><i data-lucide="arrow-right"></i></a>
+        <a href="services.html#rti"><i data-lucide="file-search"></i><span data-en="I want to know something">আমি কিছু জানতে চাই</span><i data-lucide="arrow-right"></i></a>
+      </nav>
     </div>
-    <aside class="card glass pm" aria-label="Message">
-      <div class="who">
-        <div class="avatar"><i data-lucide="user-round"></i></div>
-        <div><span class="tag g" data-en="Message of the day">আজকের বাণী</span><h2 data-en="Hon\u2019ble Prime Minister">মাননীয় প্রধানমন্ত্রী</h2><div class="role" data-en="People\u2019s Republic of Bangladesh">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</div></div>
-      </div>
-      <blockquote data-en="Our goal is simple: every citizen gets help quickly, respectfully and without hassle.">আমাদের লক্ষ্য একটাই: প্রতিটি নাগরিক যেন দ্রুত, সম্মানের সঙ্গে ও বিনা ঝামেলায় সেবা পান।</blockquote>
-      <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <a class="btn" href="services.html#pub"><i data-lucide="mic-vocal"></i><span data-en="Messages">বাণী ও ভাষণ</span></a>
-        <button class="btn ghost" id="say"><i data-lucide="volume-2"></i><span data-en="Listen">শুনুন</span></button>
-      </div>
-    </aside>
+    <div>
+      <figure class="portrait">
+        <img src="img/pm2.jpg" alt="Prime Minister Tarique Rahman">
+        <figcaption><div><b data-en="Hon\u2019ble Prime Minister">মাননীয় প্রধানমন্ত্রী</b><span data-en="Tarique Rahman">তারেক রহমান</span></div><button class="say" id="say" aria-label="Listen"><i data-lucide="volume-2"></i></button></figcaption>
+      </figure>
+      <p class="credit" data-en="Photo: Wikimedia Commons, public domain.">ছবি: উইকিমিডিয়া কমন্স, পাবলিক ডোমেইন।</p>
+    </div>
   </div></section>
 
   <section class="s"><div class="wrap">
-    <div class="sh"><h2 data-en="What do you need today?">আজ আপনার কী দরকার?</h2><a class="more" href="services.html"><span data-en="All services">সব সেবা</span><i data-lucide="arrow-right"></i></a></div>
+    <div class="sh"><h2 data-en="Services">সেবা</h2><a class="more" href="services.html"><span data-en="See all">সব দেখুন</span><i data-lucide="arrow-right"></i></a></div>
     <div class="tiles" id="tiles"></div>
   </div></section>
 
-  <section class="s"><div class="wrap bento">
-    <div class="card pad b-notice"><h3 data-en="Latest notices">সর্বশেষ নোটিশ</h3><ul class="list" id="notices"></ul></div>
-    <div class="card pad b-news">
-      <div class="news-img"><i data-lucide="newspaper"></i></div>
-      <span class="tag g" data-en="News">সংবাদ</span>
-      <h3 style="margin:6px 0" data-en="Services are moving closer to citizens">নাগরিকের আরও কাছে সরকারি সেবা</h3>
-      <a class="more" href="services.html#pub"><span data-en="Read more">আরও পড়ুন</span><i data-lucide="arrow-right"></i></a>
+  <section class="s"><div class="wrap two">
+    <div><div class="sh"><h2 data-en="Latest notices">সর্বশেষ নোটিশ</h2><a class="more" href="services.html#notice"><span data-en="All">সব</span><i data-lucide="arrow-right"></i></a></div>
+      <div class="rows" id="notices"></div></div>
+    <div><div class="sh"><h2 data-en="Need help?">সাহায্য লাগবে?</h2></div>
+      <div class="help"><div class="num">৩৩৩</div><h3 data-en="Call the helpline, any time">হেল্পলাইনে ফোন করুন, যেকোনো সময়</h3>
+        <div class="btns"><a class="btn w" href="tel:333"><i data-lucide="phone-call"></i><span data-en="Call 333">৩৩৩ এ ফোন</span></a><a class="btn w" href="tel:999"><i data-lucide="siren"></i><span data-en="Emergency 999">জরুরি ৯৯৯</span></a></div></div></div>
+  </div></section>
+
+  <section class="s"><div class="wrap">
+    <div class="sh"><h2 data-en="How to make a complaint">অভিযোগ করবেন যেভাবে</h2></div>
+    <div class="how">
+      <div><b class="n">১</b><h3 data-en="Tell us">সমস্যা জানান</h3><span data-en="Type it, or press the microphone and speak.">লিখুন, অথবা মাইকে চেপে বলুন।</span></div>
+      <div><b class="n">২</b><h3 data-en="Keep the number">নম্বর রাখুন</h3><span data-en="You get a tracking number by SMS.">এসএমএসে একটি ট্র্যাকিং নম্বর পাবেন।</span></div>
+      <div><b class="n">৩</b><h3 data-en="Get the result">ফলাফল জানুন</h3><span data-en="We tell you what was done.">কী ব্যবস্থা নেওয়া হলো, আমরা জানাব।</span></div>
     </div>
-    <div class="card pad b-steps"><h3 data-en="Complaint in 3 easy steps">৩ ধাপে অভিযোগ জানান</h3>
-      <div class="steps">
-        <div class="step"><b data-en="Describe">সমস্যা লিখুন</b><span data-en="Type or speak it">লিখুন বা বলে দিন</span></div>
-        <div class="step"><b data-en="Get a number">নম্বর নিন</b><span data-en="Keep your tracking number">ট্র্যাকিং নম্বর সংরক্ষণ করুন</span></div>
-        <div class="step"><b data-en="Follow up">ফলাফল দেখুন</b><span data-en="We update you by SMS">এসএমএসে জানিয়ে দেব</span></div>
-      </div>
-      <p style="margin-top:16px"><a class="btn" href="services.html#info"><i data-lucide="message-square-warning"></i><span data-en="Start a complaint">অভিযোগ শুরু করুন</span></a></p>
-    </div>
-    <div class="card pad b-help help">
-      <div><span class="tag" style="background:#fff" data-en="24/7 help">২৪ ঘণ্টা সহায়তা</span><h3 style="margin:8px 0 0" data-en="Need help? Just call">সাহায্য লাগলে ফোন করুন</h3></div>
-      <div class="num">৩৩৩</div>
-      <div class="btns"><a class="btn white" href="tel:333"><i data-lucide="phone-call"></i><span data-en="Call now">এখনই ফোন</span></a><a class="btn white" href="tel:999"><i data-lucide="siren"></i><span data-en="Emergency 999">জরুরি ৯৯৯</span></a></div>
-    </div>
+    <div class="btns" style="margin-top:24px"><a class="btn" href="services.html#grs"><i data-lucide="message-square-warning"></i><span data-en="Start a complaint">অভিযোগ শুরু করুন</span></a></div>
   </div></section>
 </main>
 <script src="js/app.js"></script>
 <script>
 function render(){
-  const top=['grs','rti','relief','edu','home','h333','news'].map(id=>SERVICES.find(s=>s.id===id));
-  document.getElementById('tiles').innerHTML=top.map((s,i)=>tile(s,i===0?'w2':'')).join('');
-  document.getElementById('chips').innerHTML=['grs','relief','edu','rti'].map(id=>{const s=SERVICES.find(x=>x.id===id);return `<a class="chip" href="services.html?q=${encodeURIComponent(s.bn)}">${icon(s.ic)}${t(s.bn,s.en)}</a>`}).join('');
-  document.getElementById('notices').innerHTML=NOTICES.map(n=>`<li><a href="services.html#pub"><span class="date"><b>${n[0]}</b><small>${n[1]}</small></span><span><span class="${n[6]}">${t(n[2],n[3])}</span><br>${t(n[4],n[5])}</span></a></li>`).join('');
-  wireListen(); $$('.open').forEach(b=>b.onclick=()=>location.href='services.html#'+b.dataset.id);
+  const order=[['grs','w2 h2'],['rti',''],['relief',''],['edu',''],['home',''],['h333','w2'],['news',''],['notice','']];
+  document.getElementById('tiles').innerHTML=order.map(([id,c])=>tile(SERVICES.find(s=>s.id===id),c)).join('');
+  document.getElementById('notices').innerHTML=NOTICES.map(n=>`<a href="services.html#notice"><span class="d"><b>${n[0]}</b>${n[1]}</span><span><span class="k">${t(n[2],n[3])}</span><span class="tt">${t(n[4],n[5])}</span></span></a>`).join('');
+  $$('.open').forEach(b=>b.onclick=()=>location.href='services.html#'+b.dataset.id);
   icons();
 }
 function init(){
   render(); mic(document.getElementById('mic'),document.getElementById('qi'),()=>document.getElementById('q').submit());
-  document.getElementById('say').onclick=e=>speak(t('আমাদের লক্ষ্য একটাই: প্রতিটি নাগরিক যেন দ্রুত, সম্মানের সঙ্গে ও বিনা ঝামেলায় সেবা পান।','Our goal is simple: every citizen gets help quickly, respectfully and without hassle.'),e.currentTarget);
+  document.getElementById('say').onclick=e=>speak(t('মাননীয় প্রধানমন্ত্রী। আপনার সেবা, আপনার অধিকার।','Hon\u2019ble Prime Minister. Your service, your right.'),e.currentTarget);
 }
 </script>
 </body>
