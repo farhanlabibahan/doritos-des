@@ -77,32 +77,29 @@ function chrome(page){
   const tabs = [['index.html','house','হোম','Home','home'],['services.html','layout-grid','সেবা','Services','services'],['services.html#grs','message-square-warning','অভিযোগ','Complaint','x1'],['services.html#pub','newspaper','সংবাদ','News','x2']];
   document.body.insertAdjacentHTML('afterbegin',`
   <a class="skip" href="#main" data-en="Skip to content">মূল অংশে যান</a>
-  <div class="util"><div class="wrap">
-    <div class="gov"><span class="flag"><i></i></span><span class="t" data-en="Government of the People\u2019s Republic of Bangladesh">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span></div>
-    <div class="tools" role="toolbar" aria-label="Accessibility">
-      <button id="fsm" aria-label="Smaller text" style="font-size:.8rem">A−</button>
-      <button id="fbg" aria-label="Larger text" style="font-size:1.1rem">A+</button>
-      <button id="hc" aria-pressed="false">${icon('contrast')}<span class="lbl" data-en="High contrast">উচ্চ কনট্রাস্ট</span></button>
-      <button id="rd" aria-pressed="false">${icon('volume-2')}<span class="lbl" data-en="Read aloud">পড়ে শোনান</span></button>
-      <button id="lg" aria-label="Language">${icon('languages')}<span id="lgl">EN</span></button>
-    </div></div></div>
   <header class="top"><div class="wrap bar">
-    <a class="brand" href="index.html"><span class="logo" role="img" aria-label="PMO"></span><span><b data-en="Prime Minister\u2019s Office">প্রধানমন্ত্রীর কার্যালয়</b><small data-en="People\u2019s Republic of Bangladesh">গণপ্রজাতন্ত্রী বাংলাদেশ</small></span></a>
+    <a class="brand" href="index.html"><span class="logo" role="img" aria-label="PMO"></span><b data-en="Prime Minister\u2019s Office">প্রধানমন্ত্রীর কার্যালয়</b></a>
     <nav class="main" aria-label="Main">
-      <a href="index.html" ${page==='home'?'aria-current="page"':''}>${icon('house')}<span data-en="Home">হোম</span></a>
-      <a href="services.html" ${page==='services'?'aria-current="page"':''}>${icon('layout-grid')}<span data-en="Services">সেবা</span></a>
-      <a href="services.html#grs">${icon('message-square-warning')}<span data-en="Complaint">অভিযোগ</span></a>
-      <a href="services.html#pub">${icon('newspaper')}<span data-en="News">সংবাদ</span></a>
+      <a href="services.html" ${page==='services'?'aria-current="page"':''}><span data-en="Services">সেবা</span></a>
+      <a href="services.html#grs"><span data-en="Complaint">অভিযোগ</span></a>
+      <a href="services.html#pub"><span data-en="News">সংবাদ</span></a>
+      <a href="services.html#about"><span data-en="About">পরিচিতি</span></a>
     </nav>
+    <div class="tools" role="toolbar" aria-label="Accessibility">
+      <button id="fsm" aria-label="Smaller text" style="font-size:.85rem">A−</button>
+      <button id="fbg" aria-label="Larger text" style="font-size:1.15rem">A+</button>
+      <button id="hc" aria-pressed="false" aria-label="High contrast">${icon('contrast')}<span class="lbl" data-en="Contrast">কনট্রাস্ট</span></button>
+      <button id="rd" aria-label="Read aloud">${icon('volume-2')}<span class="lbl" data-en="Listen">শুনুন</span></button>
+      <button id="lg" aria-label="Language">${icon('languages')}<span id="lgl">EN</span></button>
+    </div>
     <a class="call" href="tel:333">${icon('phone-call')}<span><small data-en="Helpline">হেল্পলাইন</small><em>৩৩৩</em></span></a>
   </div></header>`);
   document.body.insertAdjacentHTML('beforeend',`
   <footer><div class="wrap"><div class="cols">
-    <div><h4 data-en="Prime Minister\u2019s Office">প্রধানমন্ত্রীর কার্যালয়</h4><p data-en="Old Airport Road, Tejgaon, Dhaka-1215. Sun–Thu, 9am–5pm.">পুরাতন বিমানবন্দর সড়ক, তেজগাঁও, ঢাকা-১২১৫। রবি–বৃহস্পতি, সকাল ৯টা–বিকাল ৫টা।</p></div>
-    <div><h4 data-en="Services">সেবা</h4><a href="services.html#help" data-en="Aid & welfare">সহায়তা ও কল্যাণ</a><a href="services.html#info" data-en="Complaints & info">অভিযোগ ও তথ্য</a><a href="services.html#pub" data-en="Publications">প্রকাশনা</a></div>
-    <div><h4 data-en="Help">সহায়তা</h4><a href="tel:333" data-en="Helpline 333">হেল্পলাইন ৩৩৩</a><a href="tel:999" data-en="Emergency 999">জরুরি ৯৯৯</a><a href="#" data-en="Accessibility statement">প্রবেশগম্যতা ঘোষণা</a></div>
-    <div><h4 data-en="Links">লিংক</h4><a href="#" data-en="National Portal">জাতীয় তথ্য বাতায়ন</a><a href="#" data-en="Privacy">গোপনীয়তা</a><a href="#" data-en="Terms">শর্তাবলী</a></div>
-  </div><div class="copy" data-en="Redesign concept for the A2I UI Design Challenge. Content is sample text. Photo: Wikimedia Commons, public domain.">এটুআই UI ডিজাইন চ্যালেঞ্জের ডিজাইন ধারণা। বিষয়বস্তু নমুনা। ছবি: উইকিমিডিয়া কমন্স, পাবলিক ডোমেইন।</div></div></footer>
+    <a href="tel:333" data-en="Helpline 333">হেল্পলাইন ৩৩৩</a><a href="tel:999" data-en="Emergency 999">জরুরি ৯৯৯</a>
+    <a href="#" data-en="Accessibility">প্রবেশগম্যতা</a><a href="#" data-en="Privacy">গোপনীয়তা</a><a href="#" data-en="Terms">শর্তাবলী</a>
+    <span class="gov" data-en="Government of the People\u2019s Republic of Bangladesh">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+  </div><p class="copy" data-en="Old Airport Road, Tejgaon, Dhaka-1215. Redesign concept for the A2I UI Design Challenge; content is sample text. Photos: Wikimedia Commons.">পুরাতন বিমানবন্দর সড়ক, তেজগাঁও, ঢাকা-১২১৫। এটুআই UI ডিজাইন চ্যালেঞ্জের ধারণা; বিষয়বস্তু নমুনা। ছবি: উইকিমিডিয়া কমন্স।</p></div></footer>
   <nav class="tabbar" aria-label="Quick">
     ${tabs.map(n=>`<a href="${n[0]}" ${n[4]===page?'aria-current="page"':''}>${icon(n[1])}<span data-en="${n[3]}">${n[2]}</span></a>`).join('')}
     <a class="sos" href="tel:333">${icon('phone-call')}<span>৩৩৩</span></a>
@@ -140,11 +137,12 @@ function mic(btn,input,onDone){
 }
 const icons=()=>window.lucide&&lucide.createIcons();
 
-/* flat Metro tile: pictogram + one label. Colour = category. */
+/* sand card: big pictogram + one label + always-visible audio button */
 function tile(s,cls=''){
-  const sub=s.sbn?`<small>${t(s.sbn,s.sen)}</small>`:'';
-  return `<button class="tile open c-${s.cat} ${cls}" data-id="${s.id}"><span class="go">${icon('arrow-up-right')}</span>${icon(s.ic)}<span><h3>${t(s.bn,s.en)}</h3>${cls.includes('w2')?sub:''}</span></button>`;
+  return `<div class="tile c-${s.cat}"><button class="open" data-id="${s.id}"><span class="ic">${icon(s.ic)}</span><span><h3>${t(s.bn,s.en)}</h3></span></button>
+  <button class="listen" data-say="${t(s.bn,s.en)}. ${t(s.dbn,s.den)}" aria-label="${t('শুনুন','Listen')}: ${t(s.bn,s.en)}">${icon('volume-2')}${t('শুনুন','Listen')}</button></div>`;
 }
+function wireListen(){$$('.listen').forEach(b=>b.onclick=()=>speak(b.dataset.say,b))}
 document.addEventListener('DOMContentLoaded',()=>{
   chrome(document.body.dataset.page); wireTools();
   window.init&&window.init(); applyStatic(); icons();

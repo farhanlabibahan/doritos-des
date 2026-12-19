@@ -9,64 +9,69 @@
 </head>
 <body data-page="home">
 <main>
-  <section class="hero"><div class="wrap">
-    <div>
-      <h1><span data-en="What do you">কী সেবা</span> <b data-en="need today?">দরকার?</b></h1>
-      <form class="find" role="search" id="q" action="services.html">
-        <input id="qi" name="q" type="search" autocomplete="off" aria-label="Search" placeholder="লিখুন বা বলুন" data-en-ph="Type or speak">
-        <button type="button" class="mic" id="mic" aria-label="Speak"><i data-lucide="mic"></i><span data-en="Speak">বলুন</span></button>
-        <button type="submit" class="go"><i data-lucide="search"></i><span data-en="Search">খুঁজুন</span></button>
-      </form>
-      <nav class="intents" aria-label="Quick">
-        <a href="services.html#grs"><i data-lucide="message-square-warning"></i><span data-en="I want to make a complaint">আমি অভিযোগ জানাতে চাই</span><i data-lucide="arrow-right"></i></a>
-        <a href="services.html#help"><i data-lucide="hand-heart"></i><span data-en="I need financial or housing help">আমার আর্থিক বা ঘরের সহায়তা দরকার</span><i data-lucide="arrow-right"></i></a>
-        <a href="services.html#rti"><i data-lucide="file-search"></i><span data-en="I want to know something">আমি কিছু জানতে চাই</span><i data-lucide="arrow-right"></i></a>
-      </nav>
-    </div>
-    <div>
-      <figure class="portrait">
-        <img src="img/pm2.jpg" alt="Prime Minister Tarique Rahman">
-        <figcaption><div><b data-en="Hon\u2019ble Prime Minister">মাননীয় প্রধানমন্ত্রী</b><span data-en="Tarique Rahman">তারেক রহমান</span></div><button class="say" id="say" aria-label="Listen"><i data-lucide="volume-2"></i></button></figcaption>
-      </figure>
-      <p class="credit" data-en="Photo: Wikimedia Commons, public domain.">ছবি: উইকিমিডিয়া কমন্স, পাবলিক ডোমেইন।</p>
-    </div>
+  <section class="banner"><img src="img/pm2.jpg" alt=""><div class="wrap"><div class="who">
+    <span data-en="Hon\u2019ble Prime Minister">মাননীয় প্রধানমন্ত্রী</span>
+    <h1 data-en="Tarique Rahman">তারেক রহমান</h1>
+    <button class="say" id="say"><i data-lucide="volume-2"></i><span data-en="Listen">শুনুন</span></button>
+  </div></div></section>
+  <div class="wrap"><p class="credit" data-en="Photo: Wikimedia Commons, public domain.">ছবি: উইকিমিডিয়া কমন্স, পাবলিক ডোমেইন।</p></div>
+
+  <section class="ask"><div class="wrap">
+    <h2 data-en="What do you need today?">আজ আপনার কী দরকার?</h2>
+    <form class="find" role="search" id="q" action="services.html">
+      <input id="qi" name="q" type="search" autocomplete="off" aria-label="Search" placeholder="লিখুন বা বলুন" data-en-ph="Type or speak">
+      <button type="button" class="mic" id="mic" aria-label="Speak"><i data-lucide="mic"></i><span data-en="Speak">বলুন</span></button>
+      <button type="submit" class="go"><i data-lucide="search"></i><span data-en="Search">খুঁজুন</span></button>
+    </form>
   </div></section>
 
   <section class="s"><div class="wrap">
-    <div class="sh"><h2 data-en="Services">সেবা</h2><a class="more" href="services.html"><span data-en="See all">সব দেখুন</span><i data-lucide="arrow-right"></i></a></div>
+    <div class="sh"><h2 data-en="Services">সেবা</h2><a class="more" href="services.html"><span data-en="All services">সব সেবা</span><i data-lucide="arrow-right"></i></a></div>
     <div class="tiles" id="tiles"></div>
   </div></section>
 
-  <section class="s"><div class="wrap two">
-    <div><div class="sh"><h2 data-en="Latest notices">সর্বশেষ নোটিশ</h2><a class="more" href="services.html#notice"><span data-en="All">সব</span><i data-lucide="arrow-right"></i></a></div>
-      <div class="rows" id="notices"></div></div>
-    <div><div class="sh"><h2 data-en="Need help?">সাহায্য লাগবে?</h2></div>
-      <div class="help"><div class="num">৩৩৩</div><h3 data-en="Call the helpline, any time">হেল্পলাইনে ফোন করুন, যেকোনো সময়</h3>
-        <div class="btns"><a class="btn w" href="tel:333"><i data-lucide="phone-call"></i><span data-en="Call 333">৩৩৩ এ ফোন</span></a><a class="btn w" href="tel:999"><i data-lucide="siren"></i><span data-en="Emergency 999">জরুরি ৯৯৯</span></a></div></div></div>
+  <section class="s"><div class="wrap">
+    <div class="sh"><h2 data-en="How to make a complaint">অভিযোগ করবেন যেভাবে</h2><a class="more" href="services.html#grs"><span data-en="Start">শুরু করুন</span><i data-lucide="arrow-right"></i></a></div>
+    <div class="how">
+      <div><b class="n">১</b><span><h3 data-en="Tell us">সমস্যা জানান</h3><span data-en="Type it, or press the microphone and speak.">লিখুন, অথবা মাইকে চেপে বলুন।</span></span></div>
+      <div><b class="n">২</b><span><h3 data-en="Keep the number">নম্বর রাখুন</h3><span data-en="You get a tracking number by SMS.">এসএমএসে ট্র্যাকিং নম্বর পাবেন।</span></span></div>
+      <div><b class="n">৩</b><span><h3 data-en="Get the result">ফলাফল জানুন</h3><span data-en="We tell you what was done.">কী ব্যবস্থা নেওয়া হলো, জানাব।</span></span></div>
+    </div>
   </div></section>
 
   <section class="s"><div class="wrap">
-    <div class="sh"><h2 data-en="How to make a complaint">অভিযোগ করবেন যেভাবে</h2></div>
-    <div class="how">
-      <div><b class="n">১</b><h3 data-en="Tell us">সমস্যা জানান</h3><span data-en="Type it, or press the microphone and speak.">লিখুন, অথবা মাইকে চেপে বলুন।</span></div>
-      <div><b class="n">২</b><h3 data-en="Keep the number">নম্বর রাখুন</h3><span data-en="You get a tracking number by SMS.">এসএমএসে একটি ট্র্যাকিং নম্বর পাবেন।</span></div>
-      <div><b class="n">৩</b><h3 data-en="Get the result">ফলাফল জানুন</h3><span data-en="We tell you what was done.">কী ব্যবস্থা নেওয়া হলো, আমরা জানাব।</span></div>
+    <div class="sh"><h2 data-en="Latest news">সর্বশেষ সংবাদ</h2><a class="more" href="services.html#news"><span data-en="See all news">সব সংবাদ</span><i data-lucide="arrow-right"></i></a></div>
+    <div class="news" id="news"></div>
+  </div></section>
+
+  <hr class="rule" style="margin-top:44px">
+  <section class="s"><div class="wrap">
+    <div class="sh"><h2 data-en="Featured">বিশেষ আয়োজন</h2></div>
+    <div class="feat">
+      <a class="fcard" href="services.html#speech"><img src="img/sangsad.jpg" alt=""><div><b data-en="Parliament and the people">সংসদ ও জনগণ</b><span data-en="Messages and speeches of the Prime Minister.">প্রধানমন্ত্রীর বাণী ও ভাষণ।</span></div></a>
+      <a class="fcard" href="services.html#news"><img src="img/pm.jpg" alt=""><div><b data-en="Latest from the Office">কার্যালয়ের সর্বশেষ</b><span data-en="Press releases and statements.">সংবাদ বিজ্ঞপ্তি ও বিবৃতি।</span></div></a>
+      <a class="fcard" href="services.html#charter" style="background:var(--band);color:#fff;justify-content:center;align-items:flex-start;padding:24px"><i data-lucide="scroll-text" style="width:72px;height:72px;stroke-width:1.3"></i><div style="padding:16px 0 0"><b data-en="Citizen\u2019s Charter">নাগরিক সেবা সনদ</b><span style="color:#fff" data-en="What each service costs and how long it takes.">কোন সেবা কত সময়ে ও কত খরচে পাবেন।</span></div></a>
     </div>
-    <div class="btns" style="margin-top:24px"><a class="btn" href="services.html#grs"><i data-lucide="message-square-warning"></i><span data-en="Start a complaint">অভিযোগ শুরু করুন</span></a></div>
+  </div></section>
+
+  <section class="s"><div class="wrap">
+    <div class="help"><div class="num">৩৩৩</div><h3 data-en="Need help? Call the helpline, any time.">সাহায্য লাগলে ফোন করুন, যেকোনো সময়।</h3>
+      <div class="btns"><a class="btn w" href="tel:333"><i data-lucide="phone-call"></i><span data-en="Call 333">৩৩৩ এ ফোন</span></a><a class="btn w" href="tel:999"><i data-lucide="siren"></i><span data-en="Emergency 999">জরুরি ৯৯৯</span></a></div></div>
   </div></section>
 </main>
 <script src="js/app.js"></script>
 <script>
 function render(){
-  const order=[['grs','w2 h2'],['rti',''],['relief',''],['edu',''],['home',''],['h333','w2'],['news',''],['notice','']];
-  document.getElementById('tiles').innerHTML=order.map(([id,c])=>tile(SERVICES.find(s=>s.id===id),c)).join('');
-  document.getElementById('notices').innerHTML=NOTICES.map(n=>`<a href="services.html#notice"><span class="d"><b>${n[0]}</b>${n[1]}</span><span><span class="k">${t(n[2],n[3])}</span><span class="tt">${t(n[4],n[5])}</span></span></a>`).join('');
-  $$('.open').forEach(b=>b.onclick=()=>location.href='services.html#'+b.dataset.id);
+  const ids=['grs','rti','relief','edu','home','h333','news','charter'];
+  document.getElementById('tiles').innerHTML=ids.map(id=>tile(SERVICES.find(s=>s.id===id))).join('');
+  const col=(a)=>a.map(n=>`<div class="item"><span class="k">${t(n[2],n[3])}</span><a href="services.html#news">${t(n[4],n[5])}</a><time>${n[0]} ${n[1]}, ${num(2026)}</time></div>`).join('');
+  document.getElementById('news').innerHTML=`<div><img class="lead-img" src="img/sangsad.jpg" alt="">${col(NOTICES.slice(0,1))}</div><div>${col(NOTICES.slice(1,3))}</div><div>${col(NOTICES.slice(3))}<div class="item"><span class="k">${t('সংবাদ বিজ্ঞপ্তি','Press release')}</span><a href="services.html#news">${t('সেবা সহজ করতে নতুন উদ্যোগ','New steps to simplify services')}</a><time>${bnDigits(12)} ${t('ডিসেম্বর','December')}, ${num(2026)}</time></div></div>`;
+  wireListen(); $$('.open').forEach(b=>b.onclick=()=>location.href='services.html#'+b.dataset.id);
   icons();
 }
 function init(){
   render(); mic(document.getElementById('mic'),document.getElementById('qi'),()=>document.getElementById('q').submit());
-  document.getElementById('say').onclick=e=>speak(t('মাননীয় প্রধানমন্ত্রী। আপনার সেবা, আপনার অধিকার।','Hon\u2019ble Prime Minister. Your service, your right.'),e.currentTarget);
+  document.getElementById('say').onclick=e=>speak(t('মাননীয় প্রধানমন্ত্রী তারেক রহমান। আপনার সেবা, আপনার অধিকার।','Hon\u2019ble Prime Minister Tarique Rahman. Your service, your right.'),e.currentTarget);
 }
 </script>
 </body>
