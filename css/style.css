@@ -177,3 +177,43 @@ footer .copy{margin-top:14px;font-size:.8rem;opacity:.8}
 .help-strip b{font-size:1.25rem}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media(max-width:899px){.bar{flex-wrap:wrap;gap:0 12px;padding-top:8px;padding-bottom:0}.brand{flex:1;min-width:0;min-height:50px}.call{order:2}.tools{order:3;width:100%;justify-content:space-between;border-top:1px solid rgba(255,255,255,.3);margin-top:8px}.tools button{flex:1;justify-content:center;min-height:46px}.tools .lbl{display:inline}.tools #fsm,.tools #fbg{display:inline-flex}}
+
+/* ===== v6: green + red live ONLY in header and footer (and the mobile tab bar). Body is neutral. ===== */
+:root{--page:#fff;--sand:#F1F0EB;--sand2:#E4E2DB;--offwhite:#F1F0EB;--line:#D6D4CC}
+.logo{background:var(--offwhite)}
+.logo:after{display:none}
+.logo:before{content:"";position:absolute;inset:11px;border-radius:50%;border:3px solid var(--band)}
+/* buttons: off-white, dark text, thin ink edge; invert on hover */
+.btn,.btn.w,.more,.find .go,.find .mic,.listen,.banner .say{background:var(--offwhite);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn:hover,.btn.w:hover,.more:hover,.find .go:hover,.find .mic:hover,.listen:hover,.listen[data-live],.banner .say:hover,.btn.o:hover{background:var(--ink);color:#fff}
+.btn.o{background:var(--offwhite);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.find{border-color:var(--ink)}.find .mic{border-left:0;box-shadow:inset 2px 0 0 var(--ink)}.find .go{box-shadow:inset 2px 0 0 var(--ink)}
+.find .mic.live{background:var(--ink);color:#fff}
+.listen{box-shadow:inset 0 0 0 2px var(--ink)}
+/* header/footer keep their own colours; header buttons stay transparent on green */
+.tools button{box-shadow:none;background:none;color:#fff}
+.tools button:hover,.tools button[aria-pressed=true]{background:var(--offwhite);color:var(--band)}
+.call{background:var(--red);color:#fff;box-shadow:none}.call:hover{background:var(--red-dk)}
+/* body neutral */
+.banner{background:var(--sand);color:var(--ink)}
+.banner img{-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+@media(max-width:700px){.banner img{opacity:.35}}
+.tile{border-top:5px solid var(--ink)}.tile.c-info{border-color:var(--ink)}
+.tile .ic,.tile.c-info .ic{background:var(--ink);color:#fff}
+.tile h3{color:var(--ink)}
+.cat,.cat[data-c=info]{border-left-color:var(--ink)}
+.cat[aria-pressed=true]{background:var(--ink);color:#fff}
+.how b.n{color:var(--ink)}
+.help{background:var(--sand);color:var(--ink)}
+.help .btn.w{background:#fff}
+.fcard[style]{background:var(--sand)!important;color:var(--ink)!important}
+.fcard[style] span{color:var(--ink2)!important}
+.d-head,.d-head.c-info{background:var(--ink);color:#fff}
+.d-body h3,.dsteps b{color:var(--ink)}
+.item a:hover{color:var(--ink);text-decoration:underline}
+.fcard:hover b{color:var(--ink)}
+.crumbs a{color:var(--ink)}
+main :focus-visible{outline-color:var(--ink)}
+.tabbar a.sos{background:var(--red)}
+.d-head .x{background:rgba(255,255,255,.18)}
+main .call{background:var(--offwhite);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}main .call:hover{background:var(--ink);color:#fff}
