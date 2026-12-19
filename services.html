@@ -56,7 +56,7 @@ function drawDetail(){
    <div><dt>${t('যা লাগবে','Bring')}</dt><dd>${t(s.docs[0],s.docs[1])}</dd></div>
    <div><dt>${t('সময়','Time')}</dt><dd>${t(...s.time)}</dd></div>
    <div><dt>${t('খরচ','Cost')}</dt><dd>${t(...s.cost)}</dd></div></dl></div></div>
-  <div class="d-actions">${act}<button class="btn o" id="dsay">${icon('volume-2')}${t('শুনুন','Listen')}</button></div>`;
+  <div class="d-actions">${act}<button class="btn soft" id="dsay">${icon('volume-2')}${t('শুনুন','Listen')}</button></div>`;
   d.classList.add('open');
   document.getElementById('close').onclick=()=>{sel=null;render()};
   document.getElementById('dsay').onclick=e=>speak(`${t(s.bn,s.en)}. ${t(s.dbn,s.den)}`,e.currentTarget);
