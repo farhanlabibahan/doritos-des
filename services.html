@@ -43,7 +43,7 @@ function render(){
   document.getElementById('count').textContent=t(`${num(L.length)}টি সেবা`,`${L.length} services`);
   document.getElementById('tiles').innerHTML=L.length?L.map(s=>tile(s)).join(''):`<p class="empty">${t('কিছু পাওয়া যায়নি। অন্য শব্দে চেষ্টা করুন বা ৩৩৩ এ ফোন করুন।','Nothing found. Try another word or call 333.')}</p>`;
   $$('.cat').forEach(b=>b.onclick=()=>{cat=b.dataset.c;history.replaceState(null,'','#'+cat);sel=null;render()});
-  $$('.open').forEach(b=>{b.onclick=()=>{sel=b.dataset.id;render();document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'nearest'})};if(b.dataset.id===sel)b.closest('.tile').classList.add('sel')});wireListen();
+  $$('.open').forEach(b=>{b.onclick=()=>{sel=b.dataset.id;render();document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'nearest'})};if(b.dataset.id===sel)b.closest('.tile').classList.add('sel')});
   drawDetail(); icons();
 }
 function drawDetail(){
@@ -57,10 +57,9 @@ function drawDetail(){
    <div><dt>${t('যা লাগবে','Bring')}</dt><dd>${t(s.docs[0],s.docs[1])}</dd></div>
    <div><dt>${t('সময়','Time')}</dt><dd>${t(...s.time)}</dd></div>
    <div><dt>${t('খরচ','Cost')}</dt><dd>${t(...s.cost)}</dd></div></dl></div></div>
-  <div class="d-actions">${act}<button class="btn soft" id="dsay">${icon('volume-2')}${t('শুনুন','Listen')}</button></div>`;
+  <div class="d-actions">${act}</div>`;
   d.classList.add('open');
   document.getElementById('close').onclick=()=>{sel=null;render()};
-  document.getElementById('dsay').onclick=e=>speak(`${t(s.bn,s.en)}. ${t(s.dbn,s.den)}`,e.currentTarget);
 }
 function sync(){const h=location.hash.slice(1);if(CATS.some(c=>c[0]===h)){cat=h;sel=null}else if(SERVICES.some(s=>s.id===h)){sel=h;cat='all'}}
 function init(){

@@ -25,15 +25,15 @@ svg.lucide{width:1.2em;height:1.2em;stroke-width:2;flex:none}
 
 /* ---------- flag-painted STROKES (outline-only buttons and icon frames) ---------- */
 :root{--fill:#fff}
-.btn,.more,.find .go,.find .mic,.listen,.banner .say,.call,.cat[aria-pressed=true],.tabbar a.sos{
+.btn,.more,.find .go,.find .mic,.call,.cat[aria-pressed=true],.tabbar a.sos{
   --paint:var(--paint-g);border:3px solid transparent;color:var(--ink);text-shadow:none;
   background:linear-gradient(var(--fill),var(--fill)) padding-box,var(--paint) border-box;transition:transform .14s,box-shadow .14s,color .14s}
 .find .mic,.call,.btn.red,.tabbar a.sos{--paint:var(--paint-r)}
 .call,.tabbar a.sos{color:var(--red-dk)}
-.btn:hover,.more:hover,.find .go:hover,.find .mic:hover,.listen:hover,.banner .say:hover,.call:hover{
+.btn:hover,.more:hover,.find .go:hover,.find .mic:hover,:hover:hover,.call:hover{
   background:linear-gradient(rgba(0,30,12,.32),rgba(0,30,12,.32)) padding-box,var(--paint) border-box,var(--paint) padding-box;color:#fff;text-shadow:0 1px 2px rgba(0,30,12,.6);transform:translateY(-2px)}
 .find .mic:hover,.call:hover,.btn.red:hover{background:linear-gradient(rgba(50,0,6,.3),rgba(50,0,6,.3)) padding-box,var(--paint) border-box,var(--paint) padding-box}
-.btn:active,.more:active,.listen:active,.call:active{transform:none}
+.btn:active,.more:active,:active,.call:active{transform:none}
 .btn.soft{--paint:linear-gradient(var(--card2),var(--card2));background:var(--card);border-color:transparent;color:var(--ink)}
 .btn.soft:hover{background:var(--card2);color:var(--ink);text-shadow:none;transform:none}
 /* icon strokes use the same painted gradient */
@@ -66,7 +66,6 @@ nav.main a[aria-current=page]{background:rgba(255,255,255,.26)}
 .banner .who{position:relative;z-index:2}
 .banner .who span{display:block;font-size:1.05rem;opacity:.95}
 .banner h1{font-size:clamp(2.2rem,5.4vw,3.6rem);line-height:1.1;font-weight:900;letter-spacing:-.01em}
-.banner .say{--paint:var(--paint-r);margin-top:14px;display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:0 20px;min-height:46px}
 @media(max-width:700px){.banner,.banner .wrap{min-height:300px}.banner .wrap{padding-left:22px}.banner img{width:100%;opacity:.4;-webkit-mask-image:none;mask-image:none}}
 .credit{font-size:.74rem;color:var(--ink2);padding:8px 0 0 12px}
 
@@ -90,13 +89,12 @@ section.s{padding:52px 0 0}
 .tiles{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
 @media(min-width:760px){.tiles{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1040px){.tiles{grid-template-columns:repeat(4,1fr)}}
-.tile{position:relative;background:var(--card);display:flex;flex-direction:column;min-height:204px;transition:transform .16s,box-shadow .16s,background .16s}
+.tile{position:relative;background:var(--card);display:flex;flex-direction:column;min-height:170px;transition:transform .16s,box-shadow .16s,background .16s}
 .tile:hover{transform:translateY(-4px);box-shadow:var(--lift);background:#fff}
-.tile .open{display:flex;flex-direction:column;gap:16px;text-align:left;padding:20px 18px 68px;flex:1}
+.tile .open{display:flex;flex-direction:column;gap:16px;text-align:left;padding:22px 18px 24px;flex:1}
 .tile .ic{width:60px;height:60px;display:grid;place-items:center;background:none;border:0}
 .tile .ic svg{width:56px;height:56px;stroke-width:1.5}
 .tile h3{font-size:1.28rem;line-height:1.3;font-weight:700}
-.listen{position:absolute;left:18px;bottom:16px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;font-weight:700;font-size:.92rem}
 .tile.sel{background:#fff;box-shadow:0 0 0 3px var(--green),var(--lift)}
 
 /* news */

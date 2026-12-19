@@ -26,11 +26,11 @@ const SERVICES = [
    docs:['কিছু লাগবে না','Nothing needed'],time:['সঙ্গে সঙ্গে','Immediate'],cost:['নীতি অনুযায়ী','Per policy'],tel:'333'},
   {id:'news',ic:'newspaper',cat:'pub',bn:'সংবাদ বিজ্ঞপ্তি',en:'Press releases',
    dbn:'প্রধানমন্ত্রীর কার্যালয়ের সর্বশেষ সংবাদ।',den:'Latest news from the Prime Minister\u2019s Office.',
-   steps:[['তালিকা দেখুন','Browse the list'],['পড়ুন বা শুনুন','Read or listen'],['ডাউনলোড করুন','Download']],
+   steps:[['তালিকা দেখুন','Browse the list'],['পড়ুন','Read'],['ডাউনলোড করুন','Download']],
    docs:['কিছু লাগবে না','Nothing needed'],time:['প্রতিদিন হালনাগাদ','Updated daily'],cost:['বিনামূল্যে','Free']},
   {id:'speech',ic:'mic-vocal',cat:'pub',bn:'বাণী ও ভাষণ',en:'Messages & speeches',
    dbn:'প্রধানমন্ত্রীর বাণী, ভাষণ ও ভিডিও।',den:'Messages, speeches and videos.',
-   steps:[['বিষয় বাছুন','Pick a topic'],['দেখুন বা শুনুন','Watch or listen'],['শেয়ার করুন','Share']],
+   steps:[['বিষয় বাছুন','Pick a topic'],['দেখুন','Watch'],['শেয়ার করুন','Share']],
    docs:['কিছু লাগবে না','Nothing needed'],time:['—','—'],cost:['বিনামূল্যে','Free']},
   {id:'notice',ic:'megaphone',cat:'pub',bn:'নোটিশ ও প্রজ্ঞাপন',en:'Notices & gazettes',
    dbn:'সরকারি আদেশ, প্রজ্ঞাপন ও নিয়োগ বিজ্ঞপ্তি।',den:'Government orders, gazettes and job notices.',
@@ -90,7 +90,6 @@ function chrome(page){
       <button id="fsm" aria-label="Smaller text" style="font-size:.85rem">A−</button>
       <button id="fbg" aria-label="Larger text" style="font-size:1.15rem">A+</button>
       <button id="hc" aria-pressed="false" aria-label="High contrast">${icon('contrast')}<span class="lbl" data-en="Contrast">কনট্রাস্ট</span></button>
-      <button id="rd" aria-label="Read aloud">${icon('volume-2')}<span class="lbl" data-en="Listen">শুনুন</span></button>
       <button id="lg" aria-label="Language">${icon('languages')}<span id="lgl">EN</span></button>
     </div>
     <a class="call" href="tel:333">${icon('phone-call')}<span><small data-en="Helpline">হেল্পলাইন</small><em>৩৩৩</em></span></a>
@@ -110,19 +109,10 @@ function chrome(page){
 
 let fs = +localStorage.getItem('fs')||1;
 function setFs(v){fs=Math.min(1.35,Math.max(.9,v));document.documentElement.style.setProperty('--fs',fs);localStorage.setItem('fs',fs)}
-function speak(text,btn){
-  const s=window.speechSynthesis; if(!s){alert(t('এই ব্রাউজারে শোনার সুবিধা নেই','Speech is not supported in this browser'));return}
-  const was=btn&&btn.dataset.live; s.cancel(); $$('[data-live]').forEach(b=>delete b.dataset.live);
-  if(was)return;
-  const u=new SpeechSynthesisUtterance(text);u.lang=LANG==='en'?'en-US':'bn-BD';u.rate=.9;
-  if(btn){btn.dataset.live=1;u.onend=()=>delete btn.dataset.live}
-  s.speak(u);
-}
 function wireTools(){
   $('#fsm').onclick=()=>setFs(fs-.1); $('#fbg').onclick=()=>setFs(fs+.1);
   const hc=$('#hc'); const setHc=on=>{document.documentElement.dataset.contrast=on?'high':'';hc.setAttribute('aria-pressed',on);localStorage.setItem('hc',on?1:'')};
   hc.onclick=()=>setHc(hc.getAttribute('aria-pressed')!=='true'); setHc(!!localStorage.getItem('hc'));
-  $('#rd').onclick=e=>speak($('main').innerText.slice(0,1500),e.currentTarget);
   const upd=()=>$('#lgl').textContent=LANG==='bn'?'EN':'বাংলা'; upd();
   $('#lg').onclick=()=>{LANG=LANG==='bn'?'en':'bn';localStorage.setItem('lang',LANG);upd();applyStatic();window.render&&window.render();icons()};
   setFs(fs);
@@ -138,12 +128,10 @@ function mic(btn,input,onDone){
 }
 const icons=()=>window.lucide&&lucide.createIcons();
 
-/* sand card: big pictogram + one label + always-visible audio button */
+/* tile: big pictogram + one label */
 function tile(s,cls=''){
-  return `<div class="tile c-${s.cat}"><button class="open" data-id="${s.id}"><span class="ic">${icon(s.ic)}</span><span><h3>${t(s.bn,s.en)}</h3></span></button>
-  <button class="listen" data-say="${t(s.bn,s.en)}. ${t(s.dbn,s.den)}" aria-label="${t('শুনুন','Listen')}: ${t(s.bn,s.en)}">${icon('volume-2')}${t('শুনুন','Listen')}</button></div>`;
+  return `<div class="tile c-${s.cat}"><button class="open" data-id="${s.id}"><span class="ic">${icon(s.ic)}</span><span><h3>${t(s.bn,s.en)}</h3></span></button></div>`;
 }
-function wireListen(){$$('.listen').forEach(b=>b.onclick=()=>speak(b.dataset.say,b))}
 document.addEventListener('DOMContentLoaded',()=>{
   chrome(document.body.dataset.page); wireTools();
   window.init&&window.init(); applyStatic(); icons();

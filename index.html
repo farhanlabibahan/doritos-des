@@ -13,7 +13,6 @@
   <section class="banner"><img src="img/pm2.jpg" alt=""><div class="wrap"><div class="who">
     <span data-en="Hon\u2019ble Prime Minister">মাননীয় প্রধানমন্ত্রী</span>
     <h1 data-en="Tarique Rahman">তারেক রহমান</h1>
-    <button class="say" id="say"><i data-lucide="volume-2"></i><span data-en="Listen">শুনুন</span></button>
   </div></div></section>
   <div class="wrap"><p class="credit" data-en="Photo: Wikimedia Commons, public domain.">ছবি: উইকিমিডিয়া কমন্স, পাবলিক ডোমেইন।</p></div>
 
@@ -66,12 +65,11 @@ function render(){
   document.getElementById('tiles').innerHTML=ids.map(id=>tile(SERVICES.find(s=>s.id===id))).join('');
   const col=(a)=>a.map(n=>`<div class="item"><span class="k">${t(n[2],n[3])}</span><a href="services.html#news">${t(n[4],n[5])}</a><time>${n[0]} ${n[1]}, ${num(2026)}</time></div>`).join('');
   document.getElementById('news').innerHTML=`<div><img class="lead-img" src="img/sangsad.jpg" alt="">${col(NOTICES.slice(0,1))}</div><div>${col(NOTICES.slice(1,3))}</div><div>${col(NOTICES.slice(3))}<div class="item"><span class="k">${t('সংবাদ বিজ্ঞপ্তি','Press release')}</span><a href="services.html#news">${t('সেবা সহজ করতে নতুন উদ্যোগ','New steps to simplify services')}</a><time>${bnDigits(12)} ${t('ডিসেম্বর','December')}, ${num(2026)}</time></div></div>`;
-  wireListen(); $$('.open').forEach(b=>b.onclick=()=>location.href='services.html#'+b.dataset.id);
+  $$('.open').forEach(b=>b.onclick=()=>location.href='services.html#'+b.dataset.id);
   icons();
 }
 function init(){
   render(); mic(document.getElementById('mic'),document.getElementById('qi'),()=>document.getElementById('q').submit());
-  document.getElementById('say').onclick=e=>speak(t('মাননীয় প্রধানমন্ত্রী তারেক রহমান। আপনার সেবা, আপনার অধিকার।','Hon\u2019ble Prime Minister Tarique Rahman. Your service, your right.'),e.currentTarget);
 }
 </script>
 </body>
