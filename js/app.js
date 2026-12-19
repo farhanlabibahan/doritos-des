@@ -79,7 +79,7 @@ function chrome(page){
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gG" gradientUnits="userSpaceOnUse" x1="0" y1="24" x2="24" y2="0"><stop offset="0" stop-color="#00441f"/><stop offset=".45" stop-color="#008A3E"/><stop offset=".75" stop-color="#3aa74f"/><stop offset="1" stop-color="#00642c"/></linearGradient><linearGradient id="gR" gradientUnits="userSpaceOnUse" x1="0" y1="24" x2="24" y2="0"><stop offset="0" stop-color="#6a0d15"/><stop offset=".5" stop-color="#9C1822"/><stop offset="1" stop-color="#c8302f"/></linearGradient></defs></svg>
   <a class="skip" href="#main" data-en="Skip to content">মূল অংশে যান</a>
   <header class="top"><div class="wrap bar">
-    <a class="brand" href="index.html"><span class="logo" role="img" aria-label="PMO"></span><b data-en="Prime Minister\u2019s Office">প্রধানমন্ত্রীর কার্যালয়</b></a>
+    <a class="brand" href="index.html"><img class="logo" src="img/pm-emblem.svg" alt=""><b data-en="Prime Minister\u2019s Office">প্রধানমন্ত্রীর কার্যালয়</b></a>
     <nav class="main" aria-label="Main">
       <a href="services.html" ${page==='services'?'aria-current="page"':''}><span data-en="Services">সেবা</span></a>
       <a href="services.html#grs"><span data-en="Complaint">অভিযোগ</span></a>
