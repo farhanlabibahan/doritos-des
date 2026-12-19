@@ -2,7 +2,7 @@
 
 /* PMO Bangladesh — two colours only (flag green + flag red), painted-brush texture on every "action" surface.
    Neutrals: white / soft grey / ink. No strokes anywhere: separation comes from soft fills + space. */
-:root{
+:root{color-scheme:only light;
   --green:#008A3E; --green-dk:#00702F; --red:#9C1822; --red-dk:#7F111A;
   --page:#FBFBF9; --card:#F1F3EF; --card2:#E6E9E3; --ink:#18221C; --ink2:#55615A;
   --paint-g:url(../img/brush-btn-green.svg); --paint-r:url(../img/brush-btn-red.svg);
@@ -183,3 +183,8 @@ footer .copy{margin-top:14px;font-size:.8rem;opacity:.85;text-shadow:0 1px 3px r
 .help-strip{margin-top:30px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--card);padding:22px 28px;}
 .help-strip b{font-size:1.25rem}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* explicit text colours so no forced-dark / extension can flip them */
+.sh h2,.ask h2,.page-hero h1,.tile h3,.tile .open,.item a,.how h3,.fcard b,.help h3,.d-body,.d-head h2,.dsteps div,.facts dd,.cat,.count,.crumbs span,.help-strip b{color:var(--ink)}
+.help .num{color:var(--red)}.how b.n,.dsteps b{color:var(--green)}
+.item .k{color:var(--red)}.fcard span,.how span{color:var(--ink2)}
