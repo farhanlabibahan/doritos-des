@@ -25,10 +25,10 @@ svg.lucide{width:1.2em;height:1.2em;stroke-width:2;flex:none}
 
 /* ---------- flag-painted STROKES (outline-only buttons and icon frames) ---------- */
 :root{--fill:#fff}
-.btn,.more,.find .go,.find .mic,.listen,.banner .say,.call,.tile .ic,.d-head .ic,.cat[aria-pressed=true],.tabbar a.sos{
+.btn,.more,.find .go,.find .mic,.listen,.banner .say,.call,.cat[aria-pressed=true],.tabbar a.sos{
   --paint:var(--paint-g);border:3px solid transparent;color:var(--ink);text-shadow:none;
   background:linear-gradient(var(--fill),var(--fill)) padding-box,var(--paint) border-box;transition:transform .14s,box-shadow .14s,color .14s}
-.find .mic,.call,.tile.c-info .ic,.btn.red,.tabbar a.sos,.d-head.c-info .ic{--paint:var(--paint-r)}
+.find .mic,.call,.btn.red,.tabbar a.sos{--paint:var(--paint-r)}
 .call,.tabbar a.sos{color:var(--red-dk)}
 .btn:hover,.more:hover,.find .go:hover,.find .mic:hover,.listen:hover,.banner .say:hover,.call:hover{
   background:linear-gradient(rgba(0,30,12,.32),rgba(0,30,12,.32)) padding-box,var(--paint) border-box,var(--paint) padding-box;color:#fff;text-shadow:0 1px 2px rgba(0,30,12,.6);transform:translateY(-2px)}
@@ -94,8 +94,8 @@ section.s{padding:52px 0 0}
 .tile{position:relative;background:var(--card);display:flex;flex-direction:column;min-height:204px;transition:transform .16s,box-shadow .16s,background .16s}
 .tile:hover{transform:translateY(-4px);box-shadow:var(--lift);background:#fff}
 .tile .open{display:flex;flex-direction:column;gap:16px;text-align:left;padding:20px 18px 68px;flex:1}
-.tile .ic{width:68px;height:68px;display:grid;place-items:center}
-.tile .ic svg{width:36px;height:36px;stroke-width:1.8}
+.tile .ic{width:60px;height:60px;display:grid;place-items:center;background:none;border:0}
+.tile .ic svg{width:56px;height:56px;stroke-width:1.5}
 .tile h3{font-size:1.28rem;line-height:1.3;font-weight:700}
 .listen{position:absolute;left:18px;bottom:16px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;font-weight:700;font-size:.92rem}
 .tile.sel{background:#fff;box-shadow:0 0 0 3px var(--green),var(--lift)}
@@ -171,8 +171,8 @@ footer .copy{margin-top:14px;font-size:.8rem;opacity:.85;text-shadow:0 1px 3px r
 .detail{display:none;margin-bottom:22px;background:#fff;overflow:hidden;box-shadow:0 30px 50px -32px rgba(0,70,30,.6),0 2px 8px rgba(0,0,0,.05)}
 .detail.open{display:block}
 .d-head{display:flex;gap:18px;align-items:center;padding:22px 26px;background:var(--card)}
-.d-head .ic{width:68px;height:68px;display:grid;place-items:center;flex:none}
-.d-head svg.lucide{width:36px;height:36px;stroke-width:1.8}
+.d-head .ic{width:60px;height:60px;display:grid;place-items:center;flex:none;background:none;border:0}
+.d-head svg.lucide{width:56px;height:56px;stroke-width:1.5}
 .d-head h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;font-weight:900}
 .d-head .x{margin-left:auto;width:52px;height:52px;display:grid;place-items:center;--paint:var(--paint-r);border:3px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--paint) border-box;color:var(--red-dk);flex:none}.d-head .x:hover{background:var(--red);color:#fff}
 .d-body{display:grid;gap:26px;padding:26px}
