@@ -50,7 +50,7 @@ function drawDetail(){
   if(!s){d.classList.remove('open');return}
   const steps=s.steps.map((x,i)=>`<div><b>${num(i+1)}</b>${t(x[0],x[1])}</div>`).join('');
   const act=s.tel?`<a class="btn" href="tel:${s.tel}">${icon('phone-call')}${t('এখনই ফোন করুন','Call now')}</a>`:`<a class="btn" href="#">${icon('square-arrow-out-up-right')}${t('আবেদন করুন','Apply now')}</a>`;
-  d.innerHTML=`<div class="d-head c-${s.cat}">${icon(s.ic)}<h2>${t(s.bn,s.en)}</h2><button class="x" id="close" aria-label="${t('বন্ধ করুন','Close')}">${icon('x')}</button></div>
+  d.innerHTML=`<div class="d-head c-${s.cat}"><span class="ic">${icon(s.ic)}</span><h2>${t(s.bn,s.en)}</h2><button class="x" id="close" aria-label="${t('বন্ধ করুন','Close')}">${icon('x')}</button></div>
   <div class="d-body"><div><h3>${t('ধাপগুলো','Steps')}</h3><div class="dsteps">${steps}</div></div>
   <div class="facts"><h3>${t('জানা দরকার','Good to know')}</h3><dl>
    <div><dt>${t('যা লাগবে','Bring')}</dt><dd>${t(s.docs[0],s.docs[1])}</dd></div>
