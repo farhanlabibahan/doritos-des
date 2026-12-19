@@ -1,13 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Hind+Siliguri:wght@400;500;600;700&display=swap');
 
-/* Theme after pm.gc.ca: deep header/footer band, slate banner, warm off-white page, sand cards,
+/* Theme after pm.gc.ca: two-colour band header, banner, grey cards,
    square corners, no shadows, underlined links. Colours moved to Bangladesh: paddy green + sun red. */
 :root{
-  --band:#0B5A3E; --band2:#094831; --slate:#25433A; --page:#F7F6F2; --sand:#E4DDCD; --sand2:#D6CDB9; --line:#CBC3B9;
-  --ink:#1B1B1B; --ink2:#4B4B4B; --link:#0B5A3E; --sun:#C8321F; --sun-dk:#A02617; --gold:#E3A72F; --white:#fff;
+  /* Two colours only: bright green + dark red. Everything else is neutral white/grey/ink. */
+  --green:#008A3E; --green-dk:#00702F; --red:#9C1822; --red-dk:#7F111A;
+  --band:var(--green); --band2:var(--green-dk); --slate:var(--red); --sun:var(--red); --sun-dk:var(--red-dk);
+  --page:#F6F6F4; --sand:#ECECEA; --sand2:#DCDCD9; --line:#CFCFCC;
+  --ink:#1A1A1A; --ink2:#4A4A4A; --link:var(--green-dk); --gold:var(--red); --white:#fff;
   --fs:1; --font:'Lato','Hind Siliguri',system-ui,sans-serif;
 }
-html[data-contrast=high]{--page:#fff;--sand:#fff;--sand2:#fff;--line:#000;--ink:#000;--ink2:#000;--link:#00382A;--band:#00382A;--band2:#00382A;--slate:#000;--sun:#9A0017}
+html[data-contrast=high]{--page:#fff;--sand:#fff;--sand2:#fff;--line:#000;--ink:#000;--ink2:#000;--link:#005A22;--band:#005A22;--band2:#005A22;--slate:#000;--sun:#7A0010}
 html[data-contrast=high] .card{border:2px solid #000}
 *{box-sizing:border-box;margin:0}
 html{font-size:calc(17px*var(--fs))}
@@ -16,8 +19,8 @@ body{font-family:var(--font);color:var(--ink);background:var(--page);line-height
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 svg.lucide{width:1.2em;height:1.2em;stroke-width:2;flex:none}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-main :focus-visible{outline-color:var(--sun)}
+:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 6px var(--red);outline-offset:0}
+main :focus-visible{outline-color:var(--red);box-shadow:none;outline-offset:2px}
 .skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:10px 16px;z-index:99}.skip:focus{left:0}
 .wrap{max-width:1180px;margin:auto;padding:0 20px}
 
@@ -49,7 +52,7 @@ nav.main a[aria-current=page]{box-shadow:inset 0 -4px 0 #fff}
 .banner .who span{display:block;font-size:1rem;opacity:.9}
 .banner h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;font-weight:700}
 .banner .say{margin-top:12px;display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--band);font-weight:700;padding:0 16px;min-height:44px}
-.banner .say:hover{background:var(--gold)}
+.banner .say:hover{background:var(--sand)}
 @media(max-width:700px){.banner,.banner .wrap{min-height:260px}.banner img{width:100%;opacity:.55;-webkit-mask-image:none;mask-image:none}}
 .credit{font-size:.74rem;color:var(--ink2);padding-top:6px}
 
@@ -78,11 +81,11 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:40px 0 0}
 @media(min-width:760px){.tiles{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1040px){.tiles{grid-template-columns:repeat(4,1fr)}}
 .tile{position:relative;background:var(--sand);border-top:5px solid var(--band);display:flex;flex-direction:column;min-height:196px}
-.tile.c-info{border-color:var(--sun)}.tile.c-pub{border-color:var(--gold)}.tile.c-about{border-color:var(--ink2)}
+.tile.c-info{border-color:var(--red)}
 .tile .open{display:flex;flex-direction:column;gap:14px;text-align:left;padding:18px 16px 64px;flex:1}
 .tile .open:hover h3{text-decoration:underline;text-underline-offset:4px}
 .tile .ic{width:64px;height:64px;background:var(--band);color:#fff;display:grid;place-items:center}
-.tile.c-info .ic{background:var(--sun)}.tile.c-pub .ic{background:var(--gold);color:var(--ink)}.tile.c-about .ic{background:var(--ink2)}
+.tile.c-info .ic{background:var(--red)}
 .tile .ic svg{width:36px;height:36px;stroke-width:1.7}
 .tile h3{font-size:1.28rem;line-height:1.3;font-weight:700}
 .tile small{display:block;color:var(--ink2);font-size:.88rem;font-weight:400;margin-top:2px}
@@ -149,7 +152,7 @@ footer .copy{margin-top:14px;font-size:.8rem;opacity:.8}
 @media(min-width:960px){.layout{grid-template-columns:240px 1fr;gap:36px;align-items:start}.side{position:sticky;top:90px}}
 .side{display:flex;flex-direction:column}
 .cat{display:flex;align-items:center;gap:12px;padding:12px;font-weight:700;text-align:left;min-height:52px;background:var(--sand);margin-bottom:6px;border-left:5px solid var(--band)}
-.cat[data-c=info]{border-color:var(--sun)}.cat[data-c=pub]{border-color:var(--gold)}.cat[data-c=about]{border-color:var(--ink2)}.cat[data-c=all]{border-color:var(--ink)}
+.cat[data-c=info]{border-color:var(--red)}
 .cat i{display:none}
 .cat:hover{background:var(--sand2)}.cat[aria-pressed=true]{background:var(--band);color:#fff}
 .cat .n{margin-left:auto;font-weight:400;opacity:.8}
@@ -158,7 +161,7 @@ footer .copy{margin-top:14px;font-size:.8rem;opacity:.8}
 .detail{display:none;margin-bottom:22px;background:#fff;border:2px solid var(--ink)}
 .detail.open{display:block}
 .d-head{display:flex;gap:18px;align-items:center;padding:18px 20px;background:var(--band);color:#fff}
-.d-head.c-info{background:var(--sun)}.d-head.c-pub{background:var(--gold);color:var(--ink)}.d-head.c-about{background:var(--ink2)}
+.d-head.c-info{background:var(--red)}
 .d-head svg.lucide{width:52px;height:52px;stroke-width:1.5}
 .d-head h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2}
 .d-head .x{margin-left:auto;width:52px;height:52px;display:grid;place-items:center;background:rgba(0,0,0,.2);color:inherit;flex:none}.d-head .x:hover{background:#000;color:#fff}
