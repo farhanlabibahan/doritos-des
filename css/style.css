@@ -188,3 +188,14 @@ footer .copy{margin-top:14px;font-size:.8rem;opacity:.85;text-shadow:0 1px 3px r
 .sh h2,.ask h2,.page-hero h1,.tile h3,.tile .open,.item a,.how h3,.fcard b,.help h3,.d-body,.d-head h2,.dsteps div,.facts dd,.cat,.count,.crumbs span,.help-strip b{color:var(--ink)}
 .help .num{color:var(--red)}.how b.n,.dsteps b{color:var(--green)}
 .item .k{color:var(--red)}.fcard span,.how span{color:var(--ink2)}
+
+/* v11: buttons have NO border. Soft tinted fill + dark text. */
+.btn,.more,.find .go,.find .mic,.call,.d-head .x,.cat[aria-pressed=true],.tabbar a.sos{border:0;background:#E3F1E8;color:var(--ink);box-shadow:none}
+.find .mic,.call,.btn.red,.d-head .x,.tabbar a.sos{background:#F6E1E2;color:var(--red-dk)}
+.btn:hover,.more:hover,.find .go:hover{background:#CFE8D8;color:var(--ink);transform:translateY(-2px);box-shadow:0 12px 20px -14px rgba(0,60,25,.5)}
+.find .mic:hover,.call:hover,.btn.red:hover,.d-head .x:hover{background:#EDC9CB;color:var(--red-dk);box-shadow:0 12px 20px -14px rgba(100,0,10,.5)}
+.btn.soft{background:var(--card)}
+.help{border:0;background:#fff}
+.tabbar a.sos{margin:3px}
+.find .go,.find .mic{box-shadow:none}
+html[data-contrast=high] .btn,html[data-contrast=high] .more,html[data-contrast=high] .find .go{background:#fff;outline:2px solid #000}

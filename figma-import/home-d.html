@@ -189,6 +189,17 @@ footer .copy{margin-top:14px;font-size:.8rem;opacity:.85;text-shadow:0 1px 3px r
 .help .num{color:var(--red)}.how b.n,.dsteps b{color:var(--green)}
 .item .k{color:var(--red)}.fcard span,.how span{color:var(--ink2)}
 
+/* v11: buttons have NO border. Soft tinted fill + dark text. */
+.btn,.more,.find .go,.find .mic,.call,.d-head .x,.cat[aria-pressed=true],.tabbar a.sos{border:0;background:#E3F1E8;color:var(--ink);box-shadow:none}
+.find .mic,.call,.btn.red,.d-head .x,.tabbar a.sos{background:#F6E1E2;color:var(--red-dk)}
+.btn:hover,.more:hover,.find .go:hover{background:#CFE8D8;color:var(--ink);transform:translateY(-2px);box-shadow:0 12px 20px -14px rgba(0,60,25,.5)}
+.find .mic:hover,.call:hover,.btn.red:hover,.d-head .x:hover{background:#EDC9CB;color:var(--red-dk);box-shadow:0 12px 20px -14px rgba(100,0,10,.5)}
+.btn.soft{background:var(--card)}
+.help{border:0;background:#fff}
+.tabbar a.sos{margin:3px}
+.find .go,.find .mic{box-shadow:none}
+html[data-contrast=high] .btn,html[data-contrast=high] .more,html[data-contrast=high] .find .go{background:#fff;outline:2px solid #000}
+
 body{width:1366px;margin:0;padding-bottom:0}</style></head><body data-page="home">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gG" gradientUnits="userSpaceOnUse" x1="0" y1="24" x2="24" y2="0"><stop offset="0" stop-color="#00441f"></stop><stop offset=".45" stop-color="#008A3E"></stop><stop offset=".75" stop-color="#3aa74f"></stop><stop offset="1" stop-color="#00642c"></stop></linearGradient><linearGradient id="gR" gradientUnits="userSpaceOnUse" x1="0" y1="24" x2="24" y2="0"><stop offset="0" stop-color="#6a0d15"></stop><stop offset=".5" stop-color="#9C1822"></stop><stop offset="1" stop-color="#c8302f"></stop></linearGradient></defs></svg>
   
