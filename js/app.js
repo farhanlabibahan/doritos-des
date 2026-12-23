@@ -133,6 +133,7 @@ function tile(s,cls=''){
   return `<div class="tile c-${s.cat}"><button class="open" data-id="${s.id}"><span class="ic">${icon(s.ic)}</span><span><h3>${t(s.bn,s.en)}</h3></span></button></div>`;
 }
 document.addEventListener('DOMContentLoaded',()=>{
+  if(document.body.dataset.page==='home'){window.init&&window.init();icons();return}
   chrome(document.body.dataset.page); wireTools();
   window.init&&window.init(); applyStatic(); icons();
 });
