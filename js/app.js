@@ -132,8 +132,26 @@ const icons=()=>window.lucide&&lucide.createIcons();
 function tile(s,cls=''){
   return `<div class="tile c-${s.cat}"><button class="open" data-id="${s.id}"><span class="ic">${icon(s.ic)}</span><span><h3>${t(s.bn,s.en)}</h3></span></button></div>`;
 }
+
+/* shared header/footer behaviour for the v2 pages (home + services) */
+function initShell(){
+  setFs(fs);
+  const hc=$('#hc'),setHc=on=>{document.documentElement.dataset.contrast=on?'high':'';hc.setAttribute('aria-pressed',on);localStorage.setItem('hc',on?1:'')};
+  hc.onclick=()=>setHc(hc.getAttribute('aria-pressed')!=='true');setHc(!!localStorage.getItem('hc'));
+  $('#fsm').onclick=()=>setFs(fs-.1);$('#fbg').onclick=()=>setFs(fs+.1);
+  const setLang=l=>{LANG=l;localStorage.setItem('lang',l);$('#lbn').setAttribute('aria-pressed',l==='bn');$('#len').setAttribute('aria-pressed',l==='en');applyStatic();shellRender();window.render&&window.render();icons()};
+  window.setLang=setLang;
+  $('#lbn').onclick=()=>setLang('bn');$('#len').onclick=()=>setLang('en');
+  const mb=$('#mb'),nav=$('#nav');mb.onclick=()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+  const dd=$('#dd'),db=dd.querySelector('button');
+  db.onclick=e=>{e.stopPropagation();const o=dd.classList.toggle('open');db.setAttribute('aria-expanded',o)};
+  document.addEventListener('click',()=>{dd.classList.remove('open');db.setAttribute('aria-expanded',false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){dd.classList.remove('open');db.setAttribute('aria-expanded',false);db.focus()}});
+  setLang(LANG);
+}
+function shellRender(){const u=$('#ddl');if(u)u.innerHTML=CATS.map(c=>`<li><a href="services.html#${c[0]}">${t(c[1],c[2])}</a></li>`).join('')}
 document.addEventListener('DOMContentLoaded',()=>{
-  if(document.body.dataset.page==='home'){window.init&&window.init();icons();return}
+  if(['home','services'].includes(document.body.dataset.page)){window.init&&window.init();icons();return}
   chrome(document.body.dataset.page); wireTools();
   window.init&&window.init(); applyStatic(); icons();
 });
