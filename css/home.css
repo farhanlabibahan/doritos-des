@@ -117,7 +117,7 @@ nav.pill>a[aria-current=page]{background:var(--green);color:#fff}
 @media(max-width:560px){.nl time{display:none}.nl .ar{margin-left:auto}}
 
 /* ---------- river scene + footer ---------- */
-.scene{margin-top:34px;height:190px;background:url(../img/river.svg) center bottom/cover no-repeat}
+.scene{margin-top:34px;height:270px;background:url(../img/river.svg) center bottom/100% auto no-repeat,url(../img/heritage.svg) center bottom 78px/100% auto no-repeat}
 footer{background:var(--green);color:#fff;padding:22px 0}
 footer .row{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center}
 footer a{min-height:44px;display:inline-flex;align-items:center}
@@ -263,3 +263,5 @@ html{overflow-x:hidden}
 /* keep the corner mandala inside the page box (no overflow) */
 main:after{width:290px;right:0;background-size:460px 460px;background-position:left center;transform:none}
 @media(max-width:759px){main:after{width:150px;background-size:300px 300px}}
+
+@media(max-width:899px){.scene{height:190px;background:url(../img/river.svg) center bottom/auto 120px no-repeat,url(../img/heritage.svg) 62% bottom 50px/auto 130px no-repeat}}
