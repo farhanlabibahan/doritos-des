@@ -333,3 +333,10 @@ nav.pill>a[aria-current=page],nav.pill>.dd>button[aria-current=page]{font-weight
 .hero .photo img{position:static;inset:auto;object-fit:contain;height:auto}
 @media(min-width:900px){.hero .photo{width:400px}.hero{min-height:470px}}
 @media(max-width:899px){.hero .photo{width:min(300px,76vw)}}
+
+/* PM cut-out: cropped above the table, sits on the hero floor with a drop shadow */
+.hero .photo img{filter:drop-shadow(0 14px 22px rgba(0,0,0,.45)) drop-shadow(0 3px 6px rgba(0,0,0,.3))}
+@media(min-width:900px){.hero .photo{width:400px}}
+.hero{clip-path:inset(0 -100vw 0 -100vw)}
+@media(min-width:900px){.hero .photo{width:500px;margin-right:-10px}.hero{min-height:500px}}
+@media(max-width:899px){.hero .photo{width:min(400px,92vw)}}
