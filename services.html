@@ -4,72 +4,127 @@
 <meta charset="utf-8">
 <meta name="color-scheme" content="only light">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>সেবা — প্রধানমন্ত্রীর কার্যালয়</title>
+<title>সেবা ও তথ্য — প্রধানমন্ত্রীর কার্যালয়</title>
 <link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=12">
+<link rel="stylesheet" href="css/home.css?v=4">
 <script src="js/lucide.min.js"></script>
 </head>
-<body data-page="services">
-<main class="wrap">
-  <div class="crumbs"><a href="index.html" data-en="Home">হোম</a><i data-lucide="chevron-right"></i><span data-en="Services">সেবা</span></div>
-  <div class="page-hero">
-    <h1 data-en="Find a service">সেবা খুঁজুন</h1>
-    <form class="find" id="q" onsubmit="return false" role="search">
-      <input id="qi" type="search" autocomplete="off" aria-label="Search" placeholder="সেবার নাম লিখুন বা বলুন" data-en-ph="Type or speak a service name">
-      <button type="button" class="mic" id="mic" aria-label="Speak"><i data-lucide="mic"></i><span data-en="Speak">বলুন</span></button>
-      <button type="submit" class="go"><i data-lucide="search"></i><span data-en="Search">খুঁজুন</span></button>
-    </form>
+<body data-page="services" class="page">
+<a class="skip" href="#main" data-en="Skip to content">মূল অংশে যান</a>
+<header class="top"><div class="wrap">
+  <div class="head">
+    <a class="brand" href="index.html" aria-label="প্রধানমন্ত্রীর কার্যালয়">
+      <img src="img/pm-emblem.svg" alt="">
+      <span><span class="gov" data-en="Government of the People’s Republic of Bangladesh">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+      <span class="name" style="display:block" data-en="Prime Minister’s Office">প্রধানমন্ত্রীর কার্যালয়</span>
+      <span class="sub" data-en="Serving every citizen">প্রতিটি নাগরিকের সেবায়</span></span>
+    </a>
+    <div class="right">
+      <div class="lang" role="group" aria-label="Language"><button id="lbn" aria-pressed="true">বাংলা</button><span class="sep"></span><button id="len" aria-pressed="false">English</button></div>
+      <div class="a11y" role="toolbar" aria-label="Accessibility">
+        <button id="fsm" aria-label="Smaller text">A−</button><button id="fbg" aria-label="Larger text" style="font-size:1.15rem">A+</button>
+        <button id="hc" aria-pressed="false" aria-label="High contrast"><i data-lucide="contrast"></i></button>
+      </div>
+      <a class="call" href="tel:333" aria-label="Helpline 333"><i data-lucide="phone-call"></i><em>৩৩৩</em></a>
+      <button class="menu-btn" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i data-lucide="menu"></i></button>
+    </div>
   </div>
+  <nav class="pill" id="nav" aria-label="Main">
+    <a href="index.html"><span data-en="Home">হোম</span></a>
+    <div class="dd" id="dd"><button class="cur" aria-expanded="false" aria-haspopup="true"><span data-en="Services">সেবা</span><i data-lucide="chevron-down"></i></button>
+      <ul id="ddl"></ul></div>
+    <a href="services.html#grs"><span data-en="Complaint">অভিযোগ</span></a>
+    <a href="services.html#news"><span data-en="News">সংবাদ</span></a>
+    <a href="services.html#notice"><span data-en="Notices">নোটিশ</span></a>
+    <a href="services.html#visit"><span data-en="About">পরিচিতি</span></a>
+    <a href="services.html#visit"><span data-en="Contact">যোগাযোগ</span></a>
+  </nav>
+</div></header>
+
+<main id="main" class="wrap">
+  <div class="crumbs"><a href="index.html" data-en="Home">হোম</a><i data-lucide="chevron-right"></i><span id="crumb" data-en="Services">সেবা</span></div>
+  <div class="ptitle"><h1 id="ptitle" data-en="Services and information">সেবা ও তথ্য</h1><div class="bar"></div><p data-en="Pick a picture or search. Each service shows the steps, what to bring, the time and the cost." >ছবিতে চাপ দিন বা খুঁজুন। প্রতিটি সেবায় ধাপ, কী লাগবে, সময় ও খরচ দেখানো আছে।</p></div>
+
+  <section class="find" role="search" aria-label="Search services">
+    <div class="ttl"><i data-lucide="search"></i><span data-en="Find a service">আপনার সেবা খুঁজুন</span></div>
+    <form id="q" onsubmit="return false">
+      <div class="field"><label for="qi" data-en="Service name">সেবার নাম</label>
+        <div class="inp"><input id="qi" type="search" autocomplete="off" placeholder="লিখুন বা বলুন" data-en-ph="Type or speak">
+        <button type="button" class="mic" id="mic" aria-label="Speak"><i data-lucide="mic"></i></button></div></div>
+      <button class="btn" type="submit"><span data-en="Search">খুঁজুন</span></button>
+    </form>
+  </section>
+
   <div class="layout">
     <aside class="side" id="cats" aria-label="Categories"></aside>
     <section>
       <span class="count" id="count" aria-live="polite"></span>
       <article class="detail" id="detail" aria-live="polite"></article>
-      <div class="tiles" id="tiles"></div>
+      <div class="cards g3" id="tiles"></div>
       <div class="help-strip">
-        <b data-en="Can\u2019t find it? Call us.">খুঁজে পাচ্ছেন না? ফোন করুন।</b>
-        <a class="call" href="tel:333"><i data-lucide="phone-call"></i><span><small data-en="Helpline">হেল্পলাইন</small><em>৩৩৩</em></span></a>
+        <b data-en="Can’t find it? Call us.">খুঁজে পাচ্ছেন না? ফোন করুন।</b>
+        <a class="call" href="tel:333" style="background:var(--green);color:#fff"><i data-lucide="phone-call"></i><em>৩৩৩</em></a>
       </div>
     </section>
   </div>
 </main>
+
+<div class="scene" aria-hidden="true"></div>
+<footer><div class="wrap"><div class="row">
+  <a href="tel:333" data-en="Helpline 333">হেল্পলাইন ৩৩৩</a><a href="tel:999" data-en="Emergency 999">জরুরি ৯৯৯</a>
+  <a href="#" data-en="Accessibility">প্রবেশগম্যতা</a><a href="#" data-en="Privacy">গোপনীয়তা</a><a href="#" data-en="Terms">শর্তাবলী</a>
+  <span class="g" data-en="Government of the People’s Republic of Bangladesh">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+  <p class="c" data-en="Old Airport Road, Tejgaon, Dhaka-1215. Redesign concept for the A2I UI Design Challenge; content is sample text.">পুরাতন বিমানবন্দর সড়ক, তেজগাঁও, ঢাকা-১২১৫। এটুআই UI ডিজাইন চ্যালেঞ্জের ধারণা; বিষয়বস্তু নমুনা।</p>
+</div></div></footer>
+
 <script src="js/app.js"></script>
 <script>
 let cat='all', sel=null;
-function list(){const q=document.getElementById('qi').value.trim().toLowerCase();
-  return SERVICES.filter(s=>(cat==='all'||s.cat===cat)&&(!q||(s.bn+s.en+s.dbn+s.den).toLowerCase().includes(q)))}
+const NEWS=[
+ ['২০','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','সেবা সহজ করতে নতুন উদ্যোগ ঘোষণা','New steps announced to simplify services'],
+ ['১৭','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','শীতার্ত মানুষের জন্য কম্বল বিতরণ কর্মসূচি','Blanket distribution for those hit by the cold'],
+ ['১৩','ডিসেম্বর','বিবৃতি','Statement','দুর্যোগ প্রস্তুতি নিয়ে উচ্চপর্যায়ের বৈঠক','High-level meeting on disaster preparedness'],
+ ['০৮','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','অভিযোগ নিষ্পত্তির সময় কমানোর সিদ্ধান্ত','Decision to cut complaint resolution time'],
+ ['০২','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','ডিজিটাল সেবা কেন্দ্র সম্প্রসারণ','Digital service centres to be expanded']];
+const norm=s=>s.toLowerCase();
+function list(){const q=norm(document.getElementById('qi').value.trim());
+  return SERVICES.filter(s=>(cat==='all'||s.cat===cat)&&(!q||norm(s.bn+s.en+s.dbn+s.den).includes(q)))}
+function cardHTML(s){return `<button class="card open${s.id===sel?' sel':''}" data-id="${s.id}"><i data-lucide="${s.ic}" class="ic"></i><h3>${t(s.bn,s.en)}</h3><p>${t(s.dbn,s.den)}</p><span class="go"><i data-lucide="arrow-right"></i></span></button>`}
 function render(){
-  document.getElementById('cats').innerHTML=CATS.map(c=>`<button class="cat" data-c="${c[0]}" aria-pressed="${cat===c[0]}"><i></i>${t(c[1],c[2])}<span class="n">${num(c[0]==='all'?SERVICES.length:SERVICES.filter(s=>s.cat===c[0]).length)}</span></button>`).join('');
-  const L=list();
+  document.getElementById('cats').innerHTML=CATS.map(c=>`<button class="cat" data-c="${c[0]}" aria-pressed="${cat===c[0]}">${t(c[1],c[2])}<span class="n">${num(c[0]==='all'?SERVICES.length:SERVICES.filter(s=>s.cat===c[0]).length)}</span></button>`).join('');
+  const L=list(),cc=CATS.find(c=>c[0]===cat),cur=SERVICES.find(s=>s.id===sel);
   document.getElementById('count').textContent=t(`${num(L.length)}টি সেবা`,`${L.length} services`);
-  document.getElementById('tiles').innerHTML=L.length?L.map(s=>tile(s)).join(''):`<p class="empty">${t('কিছু পাওয়া যায়নি। অন্য শব্দে চেষ্টা করুন বা ৩৩৩ এ ফোন করুন।','Nothing found. Try another word or call 333.')}</p>`;
-  $$('.cat').forEach(b=>b.onclick=()=>{cat=b.dataset.c;history.replaceState(null,'','#'+cat);sel=null;render()});
-  $$('.open').forEach(b=>{b.onclick=()=>{sel=b.dataset.id;render();document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'nearest'})};if(b.dataset.id===sel)b.closest('.tile').classList.add('sel')});
-  drawDetail(); icons();
+  document.getElementById('ptitle').textContent=cur?t(cur.bn,cur.en):(cat==='all'?t('সেবা ও তথ্য','Services and information'):t(cc[1],cc[2]));
+  document.getElementById('crumb').textContent=cur?t(cur.bn,cur.en):t(cc[1],cc[2]);
+  document.title=document.getElementById('ptitle').textContent+' — '+t('প্রধানমন্ত্রীর কার্যালয়','Prime Minister’s Office');
+  document.getElementById('tiles').innerHTML=L.length?L.map(cardHTML).join(''):`<p class="empty">${t('কিছু পাওয়া যায়নি। অন্য শব্দে চেষ্টা করুন বা ৩৩৩ এ ফোন করুন।','Nothing found. Try another word or call 333.')}</p>`;
+  $$('.cat').forEach(b=>b.onclick=()=>{cat=b.dataset.c;sel=null;history.replaceState(null,'','#'+cat);render()});
+  $$('.open').forEach(b=>b.onclick=()=>{sel=b.dataset.id;history.replaceState(null,'','#'+sel);render();document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'nearest'})});
+  drawDetail();icons();
 }
+function rows(a){return `<ul class="nl">${a.map(n=>`<li><a href="#"><i data-lucide="file-text" class="di"></i><span>${t(n[4],n[5])}</span><time>${n[0]} ${n[1]}, ${num(2026)}</time><i data-lucide="download" class="ar"></i></a></li>`).join('')}</ul>`}
 function drawDetail(){
   const d=document.getElementById('detail'),s=SERVICES.find(x=>x.id===sel);
   if(!s){d.classList.remove('open');return}
-  const steps=s.steps.map((x,i)=>`<div><b>${num(i+1)}</b>${t(x[0],x[1])}</div>`).join('');
-  const act=s.tel?`<a class="btn" href="tel:${s.tel}">${icon('phone-call')}${t('এখনই ফোন করুন','Call now')}</a>`:`<a class="btn" href="#">${icon('square-arrow-out-up-right')}${t('আবেদন করুন','Apply now')}</a>`;
-  d.innerHTML=`<div class="d-head c-${s.cat}"><span class="ic">${icon(s.ic)}</span><h2>${t(s.bn,s.en)}</h2><button class="x" id="close" aria-label="${t('বন্ধ করুন','Close')}">${icon('x')}</button></div>
-  <div class="d-body"><div><h3>${t('ধাপগুলো','Steps')}</h3><div class="dsteps">${steps}</div></div>
-  <div class="facts"><h3>${t('জানা দরকার','Good to know')}</h3><dl>
-   <div><dt>${t('যা লাগবে','Bring')}</dt><dd>${t(s.docs[0],s.docs[1])}</dd></div>
-   <div><dt>${t('সময়','Time')}</dt><dd>${t(...s.time)}</dd></div>
-   <div><dt>${t('খরচ','Cost')}</dt><dd>${t(...s.cost)}</dd></div></dl></div></div>
-  <div class="d-actions">${act}</div>`;
-  d.classList.add('open');
-  document.getElementById('close').onclick=()=>{sel=null;render()};
+  const head=`<div class="d-head">${icon(s.ic)}<h2>${t(s.bn,s.en)}</h2><button class="x" id="close" aria-label="${t('বন্ধ করুন','Close')}">${icon('x')}</button></div>`;
+  let body;
+  if(s.id==='news'||s.id==='notice'){body=`<div class="d-list">${rows(s.id==='news'?NEWS:NOTICES)}</div>`}
+  else{
+    const steps=s.steps.map((x,i)=>`<div><b>${num(i+1)}</b>${t(x[0],x[1])}</div>`).join('');
+    const act=s.tel?`<a class="btn" href="tel:${s.tel}">${icon('phone-call')}${t('এখনই ফোন করুন','Call now')}</a>`:`<a class="btn" href="#">${icon('square-arrow-out-up-right')}${t('আবেদন করুন','Apply now')}</a>`;
+    body=`<div class="d-body"><div><h3>${t('ধাপগুলো','Steps')}</h3><div class="dsteps">${steps}</div></div>
+    <div class="facts"><h3>${t('জানা দরকার','Good to know')}</h3><dl><div><dt>${t('যা লাগবে','Bring')}</dt><dd>${t(s.docs[0],s.docs[1])}</dd></div><div><dt>${t('সময়','Time')}</dt><dd>${t(...s.time)}</dd></div><div><dt>${t('খরচ','Cost')}</dt><dd>${t(...s.cost)}</dd></div></dl></div></div>
+    <div class="d-actions">${act}</div>`}
+  d.innerHTML=head+body;d.classList.add('open');
+  document.getElementById('close').onclick=()=>{sel=null;history.replaceState(null,'','#'+cat);render()};
 }
 function sync(){const h=location.hash.slice(1);if(CATS.some(c=>c[0]===h)){cat=h;sel=null}else if(SERVICES.some(s=>s.id===h)){sel=h;cat='all'}}
 function init(){
-  sync(); const p=new URLSearchParams(location.search);
-  if(p.get('q'))document.getElementById('qi').value=p.get('q');
+  sync();const p=new URLSearchParams(location.search);if(p.get('q'))document.getElementById('qi').value=p.get('q');
   document.getElementById('qi').oninput=()=>{sel=null;render()};
   mic(document.getElementById('mic'),document.getElementById('qi'),render);
   window.addEventListener('hashchange',()=>{sync();render()});
-  render();
+  initShell();
 }
 </script>
 </body>
