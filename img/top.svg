@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" preserveAspectRatio="xMaxYMax meet">
+<defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity="1"/></linearGradient></defs><g fill="#fff">
+<circle cx="700" cy="58" r="40" opacity=".13"/>
+<circle cx="700" cy="58" r="58" opacity=".06"/>
+<path d="M0 104 C120 84 230 100 350 88 C470 76 560 98 690 90 C780 84 850 80 900 86 L900 130 L0 130Z" fill="url(#f)" opacity=".1"/>
+<path d="M0 116 C140 104 260 118 400 110 C560 100 700 118 900 108 L900 130 L0 130Z" fill="url(#f)" opacity=".13"/>
+<g opacity=".2" transform="translate(430 66)">
+<path d="M0 34 Q64 54 138 34 L124 46 Q64 58 14 46Z"/>
+<path d="M28 31 Q64 6 100 31Z" opacity=".9"/>
+<rect x="63" y="4" width="3" height="28"/>
+<circle cx="98" cy="10" r="5.5"/><path d="M98 15 L94 31 M98 15 L104 31 M98 19 L113 6" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+<path d="M113 6 L120 48" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<g opacity=".16"><path d="M410 108 Q500 114 590 108" stroke="#fff" stroke-width="2" fill="none"/><path d="M380 118 Q500 124 620 118" stroke="#fff" stroke-width="2" fill="none"/></g>
+<g opacity=".18" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round">
+<path d="M770 40 q8 -8 16 0 q8 -8 16 0"/><path d="M810 24 q6 -6 12 0 q6 -6 12 0"/><path d="M740 22 q5 -5 10 0 q5 -5 10 0"/></g>
+</g></svg>

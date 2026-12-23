@@ -245,3 +245,7 @@ button.card{text-align:left;width:100%;font:inherit;color:inherit}
 .d-actions .btn{width:auto}
 .help-strip{margin-top:24px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--mint);border-radius:8px;padding:18px 22px}
 .help-strip b{font-family:var(--serif);font-size:1.25rem}
+
+/* top-of-page river graphic (tonal, sits in the empty lower-right of the green header) */
+.top{background:var(--green) url(../img/top.svg) no-repeat right bottom/auto 130px}
+@media(max-width:899px){.top{background-size:auto 84px;background-position:right bottom}}
