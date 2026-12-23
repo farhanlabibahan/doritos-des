@@ -264,4 +264,4 @@ html{overflow-x:hidden}
 main:after{width:290px;right:0;background-size:460px 460px;background-position:left center;transform:none}
 @media(max-width:759px){main:after{width:150px;background-size:300px 300px}}
 
-@media(max-width:899px){.scene{height:130px}}
+@media(max-width:899px){.scene{height:130px;background-position:4% bottom}}
