@@ -2,7 +2,7 @@
 
 Redesign of the Prime Minister's Office website for the a2i UI Design Challenge. Plain HTML/CSS/JS, no build step. Content is sample text.
 
-**Live:** https://farhanlabibahan.github.io/pmo-redesign/
+**Live:** https://farhanlabibahan.github.io/doritos-des/
 
 ## Edit
 - `index.html` homepage, `services.html` services/news/notices, `notice.html` detail page
