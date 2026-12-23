@@ -296,3 +296,8 @@ html{overflow-x:hidden}
 .strip:focus-visible{outline:3px solid var(--green);outline-offset:4px}
 @media(max-width:760px){.strip{min-height:96px;padding:0 18px;gap:14px}.strip b{font-size:1.4rem}.strip svg{width:34px;height:34px}.strip .go{width:44px;height:44px}}
 html[data-contrast=high] .strip{background:#00381F}
+
+/* divider + breathing room before notices */
+hr.rule{border:0;border-top:1px solid var(--line);margin:56px 0 0}
+.notices{margin-top:44px}
+.photo img{object-position:50% 50%}
