@@ -165,6 +165,22 @@ function tile(s,cls=''){
   return `<div class="tile c-${s.cat}"><button class="open" data-id="${s.id}"><span class="ic">${icon(s.ic)}</span><span><h3>${t(s.bn,s.en)}</h3></span></button></div>`;
 }
 
+
+/* highlight the current section in the top bar */
+function setActiveNav(){
+  const p=location.pathname.split('/').pop()||'index.html', hash=location.hash.slice(1), q=new URLSearchParams(location.search);
+  let k='home';
+  if(p==='notice.html') k=q.get('type')==='news'?'news':'notice';
+  else if(p==='services.html'){
+    if(hash==='grs'||hash==='info') k=hash==='grs'?'grs':'svc';
+    else if(hash==='news') k='news';
+    else if(hash==='notice') k='notice';
+    else if(['about','charter','portal'].includes(hash)) k='about';
+    else if(hash==='visit') k='contact';
+    else k='svc';
+  }
+  document.querySelectorAll('#nav [data-k]').forEach(el=>{const on=el.dataset.k===k;if(on)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current')});
+}
 /* shared header/footer behaviour for the v2 pages (home + services) */
 function initShell(){
   setFs(fs);
@@ -179,6 +195,8 @@ function initShell(){
   db.onclick=e=>{e.stopPropagation();const o=dd.classList.toggle('open');db.setAttribute('aria-expanded',o)};
   document.addEventListener('click',()=>{dd.classList.remove('open');db.setAttribute('aria-expanded',false)});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'){dd.classList.remove('open');db.setAttribute('aria-expanded',false);db.focus()}});
+  window.addEventListener('hashchange',setActiveNav);
+  setActiveNav();
   setLang(LANG);
 }
 function shellRender(){const u=$('#ddl');if(u)u.innerHTML=CATS.map(c=>`<li><a href="services.html#${c[0]}">${t(c[1],c[2])}</a></li>`).join('')}
