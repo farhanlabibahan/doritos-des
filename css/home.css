@@ -340,3 +340,8 @@ nav.pill>a[aria-current=page],nav.pill>.dd>button[aria-current=page]{font-weight
 .hero{clip-path:inset(0 -100vw 0 -100vw)}
 @media(min-width:900px){.hero .photo{width:500px;margin-right:-10px}.hero{min-height:500px}}
 @media(max-width:899px){.hero .photo{width:min(400px,92vw)}}
+
+.hero .photo .plate{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:max-content;max-width:94%;background:var(--green);color:#fff;padding:12px 26px 14px;text-align:center;border-radius:6px 6px 0 0;box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+.hero .photo .plate b{display:block;font-family:var(--serif);font-size:1.45rem;line-height:1.3;font-weight:800;color:#fff}
+.hero .photo .plate span{display:block;font-size:1rem;color:#E8F3EA;font-weight:500}
+@media(max-width:899px){.hero .photo .plate{padding:9px 18px 11px}.hero .photo .plate b{font-size:1.2rem}}
