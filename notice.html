@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="only light">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>নোটিশ — প্রধানমন্ত্রীর কার্যালয়</title>
+<link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/home.css?v=18">
+<script src="js/lucide.min.js"></script>
+</head>
+<body data-page="services" class="page">
+<a class="skip" href="#main" data-en="Skip to content">মূল অংশে যান</a>
+<header class="top"><div class="wrap">
+  <div class="head">
+    <a class="brand" href="index.html" aria-label="প্রধানমন্ত্রীর কার্যালয়">
+      <img src="img/pm-emblem.svg" alt="">
+      <span><span class="gov" data-en="Government of the People’s Republic of Bangladesh">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+      <span class="name" style="display:block" data-en="Prime Minister’s Office">প্রধানমন্ত্রীর কার্যালয়</span>
+      <span class="sub" data-en="Serving every citizen">প্রতিটি নাগরিকের সেবায়</span></span>
+    </a>
+    <div class="right">
+      <div class="lang" role="group" aria-label="Language"><button id="lbn" aria-pressed="true">বাংলা</button><span class="sep"></span><button id="len" aria-pressed="false">English</button></div>
+      <div class="a11y" role="toolbar" aria-label="Accessibility">
+        <button id="fsm" aria-label="Smaller text">A−</button><button id="fbg" aria-label="Larger text" style="font-size:1.15rem">A+</button>
+        <button id="hc" aria-pressed="false" aria-label="High contrast"><i data-lucide="contrast"></i></button>
+      </div>
+      <a class="call" href="tel:333" aria-label="Helpline 333"><i data-lucide="phone-call"></i><em>৩৩৩</em></a>
+      <button class="menu-btn" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+  <nav class="pill" id="nav" aria-label="Main">
+    <a href="index.html"><span data-en="Home">হোম</span></a>
+    <div class="dd" id="dd"><button class="cur" aria-expanded="false" aria-haspopup="true"><span data-en="Services">সেবা</span><i data-lucide="chevron-down"></i></button>
+      <ul id="ddl"></ul></div>
+    <a href="services.html#grs"><span data-en="Complaint">অভিযোগ</span></a>
+    <a href="services.html#news"><span data-en="News">সংবাদ</span></a>
+    <a href="services.html#notice"><span data-en="Notices">নোটিশ</span></a>
+    <a href="services.html#visit"><span data-en="About">পরিচিতি</span></a>
+    <a href="services.html#visit"><span data-en="Contact">যোগাযোগ</span></a>
+  </nav>
+</div></header>
+
+<main id="main" class="wrap">
+  <div class="crumbs"><a href="index.html" data-en="Home">হোম</a><i data-lucide="chevron-right"></i><a id="cl" href="services.html#notice"></a><i data-lucide="chevron-right"></i><span id="ct"></span></div>
+  <article class="art" id="art" aria-live="polite"></article>
+  <nav class="pn" id="pn" aria-label="Previous and next"></nav>
+  <section class="more-n"><h2 data-en="Other notices">অন্যান্য নোটিশ</h2><div id="others"></div></section>
+</main>
+
+<div class="scene" aria-hidden="true"></div>
+<footer><div class="wrap"><div class="row">
+  <a href="tel:333" data-en="Helpline 333">হেল্পলাইন ৩৩৩</a><a href="tel:999" data-en="Emergency 999">জরুরি ৯৯৯</a>
+  <a href="#" data-en="Accessibility">প্রবেশগম্যতা</a><a href="#" data-en="Privacy">গোপনীয়তা</a><a href="#" data-en="Terms">শর্তাবলী</a>
+  <span class="g" data-en="Government of the People’s Republic of Bangladesh">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+  <p class="c" data-en="Old Airport Road, Tejgaon, Dhaka-1215. Redesign concept for the A2I UI Design Challenge; content is sample text.">পুরাতন বিমানবন্দর সড়ক, তেজগাঁও, ঢাকা-১২১৫। এটুআই UI ডিজাইন চ্যালেঞ্জের ধারণা; বিষয়বস্তু নমুনা।</p>
+</div></div></footer>
+
+<script src="js/app.js"></script>
+<script>
+const q=new URLSearchParams(location.search);
+let type=q.get('type')==='news'?'news':'notice', id=Math.max(0,Math.min(+q.get('id')||0,(type==='news'?NEWS:NOTICES).length-1));
+function render(){
+  const L=type==='news'?NEWS:NOTICES, n=L[id], b=BODY[type][id][LANG==='en'?1:0], ref=REF[type][id];
+  const kind=type==='news'?t('সংবাদ বিজ্ঞপ্তি','Press releases'):t('নোটিশ','Notices');
+  const title=t(n[4],n[5]), date=`${n[0]} ${n[1]}, ${num(2026)}`;
+  document.title=title+' — '+t('প্রধানমন্ত্রীর কার্যালয়','Prime Minister’s Office');
+  const cl=document.getElementById('cl');cl.textContent=kind;cl.href='services.html#'+type;
+  document.getElementById('ct').textContent=title;
+  const refno=t(`প্রধামন্ত্রীর কার্যালয়/${type==='news'?'সংবাদ':'নোটিশ'}/২০২৬/${ref}`.replace('প্রধামন্ত্রীর','প্রধানমন্ত্রীর'),`PMO/${type==='news'?'PR':'NTC'}/2026/${ref.replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d))}`);
+  const fname=`${type==='news'?'press-release':'notice'}-2026-${ref.replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d))}.pdf`;
+  document.getElementById('art').innerHTML=`
+   <header class="art-h"><span class="tag">${t(n[2],n[3])}</span><h1>${title}</h1></header>
+   <div class="meta"><span>${icon('calendar')}${t('প্রকাশের তারিখ','Published')}: ${date}</span><span>${icon('hash')}${t('স্মারক নং','Ref. no.')}: ${refno}</span><span>${icon('landmark')}${t('প্রধানমন্ত্রীর কার্যালয়','Prime Minister’s Office')}</span></div>
+   <div class="art-b">${b.map(p=>`<p>${p}</p>`).join('')}<p class="sig">${t('— প্রধানমন্ত্রীর কার্যালয়','— Prime Minister’s Office')}</p></div>
+   <div class="attach">${icon('file-text')}<div><b>${fname}</b><small>${t('সংযুক্ত ফাইল (নমুনা)','Attached file (demo)')}</small></div><button class="btn" id="dl">${icon('download')}${t('ডাউনলোড','Download')}</button></div>
+   <div class="art-f"><button class="btn alt" id="pr">${icon('printer')}${t('প্রিন্ট','Print')}</button><a class="btn alt" href="services.html#${type}">${icon('arrow-left')}${t('সব '+kind,'All '+kind.toLowerCase())}</a></div>`;
+  document.getElementById('dl').onclick=()=>{const txt=`${title}\n${date}\n${refno}\n\n${b.join('\n\n')}\n\n${t('— প্রধানমন্ত্রীর কার্যালয়','— Prime Minister’s Office')}\n`;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain;charset=utf-8'}));a.download=fname.replace('.pdf','.txt');a.click()};
+  document.getElementById('pr').onclick=()=>print();
+  const pv=id>0?L[id-1]:null,nx=id<L.length-1?L[id+1]:null;
+  document.getElementById('pn').innerHTML=(pv?`<a class="pv" href="notice.html?type=${type}&id=${id-1}">${icon('arrow-left')}<span><small>${t('আগেরটি','Previous')}</small>${t(pv[4],pv[5])}</span></a>`:'<span></span>')+(nx?`<a class="nx" href="notice.html?type=${type}&id=${id+1}">${icon('arrow-right')}<span><small>${t('পরেরটি','Next')}</small>${t(nx[4],nx[5])}</span></a>`:'');
+  document.getElementById('others').innerHTML=`<ul class="nl">${L.map((m,i)=>i===id?'':`<li><a href="notice.html?type=${type}&id=${i}">${icon('file-text').replace('<i ','<i class="di" ')}<span>${t(m[4],m[5])}</span><time>${m[0]} ${m[1]}, ${num(2026)}</time>${icon('arrow-right').replace('<i ','<i class="ar" ')}</a></li>`).join('')}</ul>`;
+  icons();
+}
+function init(){initShell()}
+</script>
+</body>
+</html>

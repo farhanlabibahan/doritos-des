@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>সেবা ও তথ্য — প্রধানমন্ত্রীর কার্যালয়</title>
 <link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/home.css?v=16">
+<link rel="stylesheet" href="css/home.css?v=18">
 <script src="js/lucide.min.js"></script>
 </head>
 <body data-page="services" class="page">
@@ -80,12 +80,6 @@
 <script src="js/app.js"></script>
 <script>
 let cat='all', sel=null;
-const NEWS=[
- ['২০','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','সেবা সহজ করতে নতুন উদ্যোগ ঘোষণা','New steps announced to simplify services'],
- ['১৭','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','শীতার্ত মানুষের জন্য কম্বল বিতরণ কর্মসূচি','Blanket distribution for those hit by the cold'],
- ['১৩','ডিসেম্বর','বিবৃতি','Statement','দুর্যোগ প্রস্তুতি নিয়ে উচ্চপর্যায়ের বৈঠক','High-level meeting on disaster preparedness'],
- ['০৮','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','অভিযোগ নিষ্পত্তির সময় কমানোর সিদ্ধান্ত','Decision to cut complaint resolution time'],
- ['০২','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','ডিজিটাল সেবা কেন্দ্র সম্প্রসারণ','Digital service centres to be expanded']];
 const norm=s=>s.toLowerCase();
 function list(){const q=norm(document.getElementById('qi').value.trim());
   return SERVICES.filter(s=>(cat==='all'||s.cat===cat)&&(!q||norm(s.bn+s.en+s.dbn+s.den).includes(q)))}
@@ -102,13 +96,13 @@ function render(){
   $$('.open').forEach(b=>b.onclick=()=>{sel=b.dataset.id;history.replaceState(null,'','#'+sel);render();document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'nearest'})});
   drawDetail();icons();
 }
-function rows(a){return `<ul class="nl">${a.map(n=>`<li><a href="#"><i data-lucide="file-text" class="di"></i><span>${t(n[4],n[5])}</span><time>${n[0]} ${n[1]}, ${num(2026)}</time><i data-lucide="download" class="ar"></i></a></li>`).join('')}</ul>`}
+function rows(a,type){return `<ul class="nl">${a.map((n,i)=>`<li><a href="notice.html?type=${type}&id=${i}"><i data-lucide="file-text" class="di"></i><span>${t(n[4],n[5])}</span><time>${n[0]} ${n[1]}, ${num(2026)}</time><i data-lucide="arrow-right" class="ar"></i></a></li>`).join('')}</ul>`}
 function drawDetail(){
   const d=document.getElementById('detail'),s=SERVICES.find(x=>x.id===sel);
   if(!s){d.classList.remove('open');return}
   const head=`<div class="d-head">${icon(s.ic)}<h2>${t(s.bn,s.en)}</h2><button class="x" id="close" aria-label="${t('বন্ধ করুন','Close')}">${icon('x')}</button></div>`;
   let body;
-  if(s.id==='news'||s.id==='notice'){body=`<div class="d-list">${rows(s.id==='news'?NEWS:NOTICES)}</div>`}
+  if(s.id==='news'||s.id==='notice'){body=`<div class="d-list">${s.id==='news'?rows(NEWS,'news'):rows(NOTICES,'notice')}</div>`}
   else{
     const steps=s.steps.map((x,i)=>`<div><b>${num(i+1)}</b>${t(x[0],x[1])}</div>`).join('');
     const act=s.tel?`<a class="btn" href="tel:${s.tel}">${icon('phone-call')}${t('এখনই ফোন করুন','Call now')}</a>`:`<a class="btn" href="#">${icon('square-arrow-out-up-right')}${t('আবেদন করুন','Apply now')}</a>`;

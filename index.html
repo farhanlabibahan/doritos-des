@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>প্রধানমন্ত্রীর কার্যালয় — গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</title>
 <link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/home.css?v=16">
+<link rel="stylesheet" href="css/home.css?v=18">
 <script src="js/lucide.min.js"></script>
 </head>
 <body data-page="home">
@@ -88,7 +88,7 @@
 <script src="js/app.js"></script>
 <script>
 function render(){
-  document.getElementById('nl').innerHTML=NOTICES.map(n=>`<li><a href="services.html#notice"><i data-lucide="file-text" class="di"></i><span>${t(n[4],n[5])}</span><time>${n[0]} ${n[1]}, ${num(2026)}</time><i data-lucide="arrow-right" class="ar"></i></a></li>`).join('');
+  document.getElementById('nl').innerHTML=NOTICES.map((n,i)=>`<li><a href="notice.html?type=notice&id=${i}"><i data-lucide="file-text" class="di"></i><span>${t(n[4],n[5])}</span><time>${n[0]} ${n[1]}, ${num(2026)}</time><i data-lucide="arrow-right" class="ar"></i></a></li>`).join('');
   icons();
 }
 function init(){

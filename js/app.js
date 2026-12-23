@@ -60,6 +60,38 @@ const NOTICES = [
   ['১০','ডিসেম্বর','তথ্য','Info','তথ্য অধিকার বার্ষিক প্রতিবেদন প্রকাশিত','RTI annual report published']
 ];
 
+
+/* demo press releases + full text for notices (sample content) */
+const NEWS=[
+ ['২০','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','সেবা সহজ করতে নতুন উদ্যোগ ঘোষণা','New steps announced to simplify services'],
+ ['১৭','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','শীতার্ত মানুষের জন্য কম্বল বিতরণ কর্মসূচি','Blanket distribution for those hit by the cold'],
+ ['১৩','ডিসেম্বর','বিবৃতি','Statement','দুর্যোগ প্রস্তুতি নিয়ে উচ্চপর্যায়ের বৈঠক','High-level meeting on disaster preparedness'],
+ ['০৮','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','অভিযোগ নিষ্পত্তির সময় কমানোর সিদ্ধান্ত','Decision to cut complaint resolution time'],
+ ['০২','ডিসেম্বর','সংবাদ বিজ্ঞপ্তি','Press release','ডিজিটাল সেবা কেন্দ্র সম্প্রসারণ','Digital service centres to be expanded']];
+const BODY={
+ notice:[
+  [['শীতের তীব্রতা বিবেচনা করে দরিদ্র ও অসহায় পরিবারের জন্য শীতকালীন সহায়তার আবেদন আজ থেকে শুরু হয়েছে। আবেদন গ্রহণ চলবে ৩১ ডিসেম্বর ২০২৬ পর্যন্ত।','আবেদনকারীকে জাতীয় পরিচয়পত্র নম্বর ও মোবাইল নম্বরসহ নির্ধারিত ফর্ম পূরণ করতে হবে। কোনো ফি লাগবে না। সহায়তা ইউনিয়ন পরিষদ বা উপজেলা কার্যালয়ের মাধ্যমে বিতরণ করা হবে।'],
+   ['Applications for winter relief for poor and vulnerable families open today, given the severity of the cold. Applications are accepted until 31 December 2026.','Applicants must fill in the form with their national ID and mobile number. There is no fee. Aid will be distributed through the Union Parishad or the Upazila office.']],
+  [['অভিযোগ ব্যবস্থাপনা নির্দেশিকা হালনাগাদ করা হয়েছে। নতুন নির্দেশিকা অনুযায়ী প্রতিটি অভিযোগের জন্য একটি ট্র্যাকিং নম্বর দেওয়া হবে এবং ১৫ কার্যদিবসের মধ্যে ফলাফল জানানো হবে।','সকল দপ্তর নতুন নিয়ম মেনে চলবে। নাগরিকরা অনলাইনে বা ৩৩৩ নম্বরে ফোন করে অভিযোগের অবস্থা জানতে পারবেন।'],
+   ['The complaint handling guidelines have been updated. Every complaint will now get a tracking number and an outcome within 15 working days.','All offices must follow the new rules. Citizens can check the status online or by calling 333.']],
+  [['কার্যালয়ে বিভিন্ন পদে নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশ করা হলো। আগ্রহী প্রার্থীরা অনলাইনে আবেদন করতে পারবেন।','আবেদনের শেষ তারিখ ১৫ জানুয়ারি ২০২৭। যোগ্যতা, বেতনস্কেল ও আবেদনের নিয়ম সংযুক্ত ফাইলে দেওয়া আছে।'],
+   ['A recruitment circular for several posts in the Office has been published. Interested candidates can apply online.','The last date to apply is 15 January 2027. Eligibility, pay scale and how to apply are in the attached file.']],
+  [['তথ্য অধিকার আইনের আওতায় বার্ষিক প্রতিবেদন প্রকাশ করা হয়েছে। প্রতিবেদনে গত বছরের আবেদন, নিষ্পত্তি ও আপিলের তথ্য রয়েছে।','প্রতিবেদনটি সবার জন্য উন্মুক্ত। সংযুক্ত ফাইল থেকে ডাউনলোড করা যাবে।'],
+   ['The annual report under the Right to Information Act has been published. It covers last year’s requests, decisions and appeals.','The report is open to everyone and can be downloaded from the attached file.']]],
+ news:[
+  [['সরকারি সেবা আরও সহজ ও দ্রুত করতে প্রধানমন্ত্রীর কার্যালয় নতুন উদ্যোগ ঘোষণা করেছে। এর আওতায় আবেদন ফর্ম সংক্ষিপ্ত করা হবে এবং সব সেবার তথ্য এক জায়গায় পাওয়া যাবে।','ছবি, কণ্ঠস্বর ও সহজ ভাষা ব্যবহার করে নিরক্ষর ও প্রতিবন্ধী নাগরিকদের সেবা নেওয়া সহজ করা হবে।'],
+   ['The Prime Minister’s Office has announced new steps to make public services easier and faster. Application forms will be shortened and information on all services will be in one place.','Pictures, voice and plain language will help citizens who cannot read and citizens with disabilities.']],
+  [['শীতার্ত মানুষের পাশে দাঁড়াতে সারাদেশে কম্বল বিতরণ কর্মসূচি শুরু হয়েছে। প্রথম ধাপে উত্তরাঞ্চলের জেলাগুলোকে অগ্রাধিকার দেওয়া হয়েছে।','স্থানীয় প্রশাসন তালিকা অনুযায়ী কম্বল পৌঁছে দেবে। সহায়তা পেতে সমস্যা হলে ৩৩৩ নম্বরে জানানো যাবে।'],
+   ['A nationwide blanket distribution programme has begun to support people hit by the cold. Northern districts are the priority in the first phase.','Local administrations will deliver blankets from the list. Anyone with trouble getting aid can call 333.']],
+  [['দুর্যোগ মোকাবিলায় প্রস্তুতি নিয়ে প্রধানমন্ত্রীর সভাপতিত্বে উচ্চপর্যায়ের বৈঠক অনুষ্ঠিত হয়েছে। বৈঠকে আশ্রয়কেন্দ্র, উদ্ধারকারী দল ও সতর্কবার্তা ব্যবস্থার প্রস্তুতি পর্যালোচনা করা হয়।','সংশ্লিষ্ট সব দপ্তরকে আগাম প্রস্তুতি নিশ্চিত করার নির্দেশ দেওয়া হয়েছে।'],
+   ['A high-level meeting chaired by the Prime Minister reviewed disaster preparedness, including shelters, rescue teams and warning systems.','All relevant offices were told to ensure preparations in advance.']],
+  [['অভিযোগ নিষ্পত্তির গড় সময় ২০ কার্যদিবস থেকে কমিয়ে ১৫ কার্যদিবস করার সিদ্ধান্ত নেওয়া হয়েছে।','প্রতিটি অভিযোগের অগ্রগতি এসএমএসে জানানো হবে এবং নির্দিষ্ট সময়ে সমাধান না হলে বিষয়টি উচ্চ পর্যায়ে পাঠানো হবে।'],
+   ['It has been decided to cut the average time to resolve a complaint from 20 to 15 working days.','Progress on every complaint will be sent by SMS, and unresolved cases will go to a higher level.']],
+  [['ইউনিয়ন ও উপজেলা পর্যায়ে ডিজিটাল সেবা কেন্দ্রের সংখ্যা বাড়ানো হবে। এসব কেন্দ্রে অভিযোগ, তথ্য আবেদন ও ভাতার তথ্যসহ বিভিন্ন সেবা পাওয়া যাবে।','কেন্দ্রে সহায়তাকারী থাকবেন, যাতে লেখাপড়া না জানা মানুষও সেবা নিতে পারেন।'],
+   ['More digital service centres will open at union and upazila level, offering complaints, information requests and allowance details.','Helpers will be on hand so that people who cannot read can also use the services.']]]
+};
+const REF={notice:['০১','০২','০৩','০৪'],news:['০১','০২','০৩','০৪','০৫']};
+
 let LANG = localStorage.getItem('lang') || 'bn';
 const t = (bn,en)=> LANG==='en' ? en : bn;
 const bnDigits = s=>String(s).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
