@@ -249,3 +249,17 @@ button.card{text-align:left;width:100%;font:inherit;color:inherit}
 /* top-of-page river graphic (tonal, sits in the empty lower-right of the green header) */
 .top{background:var(--green) url(../img/top.svg) no-repeat right bottom/auto 130px}
 @media(max-width:899px){.top{background-size:auto 84px;background-position:right bottom}}
+
+/* Bengali folk-art backdrop: jamdani lozenge/paisley pattern + alpona (shapla) mandala, very low opacity */
+body{background:#fff url(../img/pattern-jamdani.svg) 0 0/240px 240px repeat;overflow-x:clip}
+main{position:relative}
+main:before{content:"";position:absolute;z-index:-1;pointer-events:none;width:560px;height:560px;left:-170px;top:-60px;background:url(../img/alpona.svg) center/contain no-repeat}
+main:after{content:"";position:absolute;z-index:-1;pointer-events:none;width:460px;height:460px;right:-170px;bottom:40px;background:url(../img/alpona.svg) center/contain no-repeat;transform:rotate(11deg)}
+.page main:before{top:150px;left:-220px}
+@media(max-width:759px){main:before{width:360px;height:360px;left:-130px;top:-20px}main:after{width:300px;height:300px;right:-130px}}
+html[data-contrast=high] body{background:#fff}
+html[data-contrast=high] main:before,html[data-contrast=high] main:after{display:none}
+html{overflow-x:hidden}
+/* keep the corner mandala inside the page box (no overflow) */
+main:after{width:290px;right:0;background-size:460px 460px;background-position:left center;transform:none}
+@media(max-width:759px){main:after{width:150px;background-size:300px 300px}}
