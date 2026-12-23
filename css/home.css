@@ -312,3 +312,14 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:56px 0 0}
 
 nav.pill>.dd>button[aria-current=page]{background:#fff;color:var(--green)}
 nav.pill>a[aria-current=page],nav.pill>.dd>button[aria-current=page]{font-weight:700;box-shadow:inset 0 -4px 0 var(--green-dk)}
+
+/* Bangabhaban as full-width hero background */
+.hero{position:relative;isolation:isolate;padding:56px 0 52px}
+.hero:before{content:"";position:absolute;z-index:-2;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;background:url(../img/bangabhaban-bg.jpg) center 40%/cover no-repeat}
+.hero:after{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.92) 40%,rgba(255,255,255,.55) 70%,rgba(255,255,255,.25) 100%)}
+@media(max-width:899px){.hero:after{background:rgba(255,255,255,.88)}}
+.hero .photo{box-shadow:0 18px 40px -18px rgba(0,0,0,.5);border:4px solid #fff;border-radius:10px;min-height:280px}
+.hero{padding:64px 0 96px}
+.hero:before{background-position:center 62%}
+.hero:after{background:linear-gradient(90deg,rgba(255,255,255,.95) 0%,rgba(255,255,255,.86) 38%,rgba(255,255,255,.3) 62%,rgba(255,255,255,0) 100%),linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 30%)}
+@media(max-width:899px){.hero{padding:36px 0 64px}.hero:after{background:rgba(255,255,255,.8)}}
