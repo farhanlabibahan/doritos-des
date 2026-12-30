@@ -642,3 +642,7 @@ html.nav-sq .mh-burger{border-width:1px}
 .mh-lang.seg button[aria-pressed=true]{background:var(--brand);color:#fff;font-weight:600}
 .mh-lang.seg button[aria-pressed=false]:hover{background:var(--mint-soft);color:var(--brand)}
 .mh-lang.seg button:focus-visible{outline:3px solid var(--mint);outline-offset:1px}
+/* v4.7: breathing room between header line and the pills */
+@media(min-width:900px){.mhero-l{padding-top:40px!important}}
+@media(max-width:899px){.mhero-l{padding-top:24px!important}}
+html.nav-sq .mhero-l{padding-top:40px}
