@@ -614,3 +614,5 @@ html.nav-sm nav.pill{gap:5px}
 html.nav-sm nav.pill>a,html.nav-sm nav.pill>.dd>button{padding:0 11px;font-size:.84rem;min-height:42px;gap:5px}
 html.nav-xs nav.pill{gap:4px}
 html.nav-xs nav.pill>a,html.nav-xs nav.pill>.dd>button{padding:0 8px;font-size:.78rem;min-height:40px;gap:4px}
+/* header separator: thin brand-green line */
+.mh{border-bottom:2px solid var(--brand);box-shadow:none}
