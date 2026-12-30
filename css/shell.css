@@ -308,3 +308,14 @@ footer.cf{margin-top:0}
 @media(min-width:900px){.mhero{min-height:500px}.mhero-l{padding-top:36px}}
 @media(max-width:899px){.mhero-r{height:300px}.mhero-l{padding-top:20px}}
 .gb-bg{opacity:.07}
+
+/* v3.6: taller header */
+.mh{padding-top:20px;padding-bottom:20px}
+.mh-logo img{height:72px}
+.mh-title small{font-size:.86rem}
+.mh-title span{font-size:1.75rem}
+.mh-search input,.mh-lang>button{min-height:48px}
+.mh-acc{top:24px}
+.mh-acc>.mi{width:52px;height:52px}
+.mh-acc>.mi .c{width:42px;height:42px}
+@media(max-width:899px){.mh{padding-top:14px;padding-bottom:14px}.mh-logo img{height:54px}.mh-title span{font-size:1.3rem}.mh-title small{font-size:.7rem}.mh-acc{top:14px}}
