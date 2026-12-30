@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 300" preserveAspectRatio="xMidYMax meet">
+<defs>
+<pattern id="br" width="40" height="8" patternUnits="userSpaceOnUse"><rect width="40" height="8" fill="none"/><path d="M0 7.5H40" stroke="#fff" stroke-width="1.6" opacity=".55"/><path d="M10 0V7.5M30 0V7.5" stroke="#fff" stroke-width="1.2" opacity=".4"/></pattern>
+<g id="palm" fill="#2E5A43"><path d="M-3 0C-3 -60 2 -110 8 -150L12 -150C6 -110 4 -60 5 0z"/><path d="M10 -150C-10 -158 -38 -150 -58 -128C-34 -140 -14 -143 10 -141z"/><path d="M10 -150C-6 -170 -26 -178 -52 -172C-30 -168 -14 -160 10 -144z"/><path d="M10 -150C20 -172 40 -184 66 -182C46 -174 30 -164 10 -144z"/><path d="M10 -150C32 -156 58 -148 76 -128C54 -140 34 -142 10 -141z"/><path d="M10 -150C16 -170 14 -190 6 -206C2 -188 4 -170 8 -146z"/></g>
+</defs>
+<g fill="#2E5A43">
+<!-- ground -->
+<rect x="0" y="292" width="1400" height="8"/>
+<!-- left low wing with semicircular arches -->
+<path fill-rule="evenodd" d="M150 292V196H430V292H398A24 24 0 0 0 350 292H318A24 24 0 0 0 270 292H238A24 24 0 0 0 190 292H150z M200 214h60v18h-60z M320 214h80v18h-80z"/>
+<!-- centre tower mass with big round opening -->
+<path fill-rule="evenodd" d="M430 292V120H640V92H760V120H970V292H430z M700 206m-62 0a62 62 0 1 0 124 0a62 62 0 1 0-124 0 M482 150h64v26h-64z M854 150h64v26h-64z"/>
+<!-- crown block with small circles -->
+<path fill-rule="evenodd" d="M590 92V58H810V92H590z M650 75m-12 0a12 12 0 1 0 24 0a12 12 0 1 0-24 0 M700 75m-12 0a12 12 0 1 0 24 0a12 12 0 1 0-24 0 M750 75m-12 0a12 12 0 1 0 24 0a12 12 0 1 0-24 0"/>
+<!-- right wing with two circles -->
+<path fill-rule="evenodd" d="M970 292V176H1260V292H970z M1038 232m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0 M1118 232m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0 M1198 232m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0"/>
+<!-- far-right low pavilion -->
+<path fill-rule="evenodd" d="M1260 292V228H1340V292H1260z M1280 250h40v42h-40z"/>
+</g>
+<!-- brick coursing -->
+<g fill="url(#br)"><rect x="150" y="196" width="280" height="96"/><rect x="430" y="120" width="540" height="172"/><rect x="590" y="58" width="220" height="34"/><rect x="970" y="176" width="290" height="116"/></g>
+<use href="#palm" transform="translate(70 292) scale(1.15)"/>
+<use href="#palm" transform="translate(1370 292) scale(.95)"/>
+<use href="#palm" transform="translate(112 292) scale(.7)"/>
+</svg>

@@ -7,7 +7,7 @@
 <title>সেবা ও তথ্য — প্রধানমন্ত্রীর কার্যালয়</title>
 <link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/home.css?v=33">
-<link rel="stylesheet" href="css/shell.css?v=2">
+<link rel="stylesheet" href="css/shell.css?v=5">
 <script src="js/lucide.min.js"></script>
 </head>
 <body data-page="services" class="page">
@@ -19,21 +19,17 @@
       <a href="index.html" class="mh-title"><span data-en="Prime Minister’s Office of Bangladesh">প্রধানমন্ত্রীর কার্যালয়, বাংলাদেশ</span><br><span data-en="Official Website">সরকারি ওয়েবসাইট</span></a>
       <button class="mh-burger" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i data-lucide="menu"></i></button>
     </div>
-    <div class="mh-bldg" aria-hidden="true"></div>
     <div class="mh-right">
       <div class="mh-row">
         <form class="mh-search" role="search" action="services.html"><label class="sr" for="hq" data-en="Search">অনুসন্ধান</label><input id="hq" name="q" type="search" placeholder="অনুসন্ধান…" data-en-ph="Search…"><button type="submit" aria-label="Search"><i data-lucide="search"></i></button></form>
         <div class="mh-lang" id="lg"><button type="button" id="lt" aria-haspopup="true" aria-expanded="false"><span id="ltl">বাংলা</span><i data-lucide="chevron-down"></i></button>
           <div class="mh-lm" role="group" aria-label="Language"><button id="lbn" aria-pressed="true">বাংলা</button><button id="len" aria-pressed="false">English</button></div></div>
       </div>
-      <div class="mh-icons" role="toolbar" aria-label="Accessibility and quick links">
-        <button id="fsm" class="mi"><span class="c"><i data-lucide="a-arrow-down"></i></span><span class="l" data-en="Smaller text">ছোট লেখা</span></button>
-        <button id="fbg" class="mi"><span class="c"><i data-lucide="a-arrow-up"></i></span><span class="l" data-en="Larger text">বড় লেখা</span></button>
-        <button id="hc" class="mi" aria-pressed="false"><span class="c"><i data-lucide="contrast"></i></span><span class="l" data-en="Contrast">কনট্রাস্ট</span></button>
-        <a class="mi" href="tel:333"><span class="c"><i data-lucide="phone-call"></i></span><span class="l" data-en="Helpline 333">হেল্পলাইন ৩৩৩</span></a>
-        <a class="mi" href="services.html#help"><span class="c"><i data-lucide="circle-help"></i></span><span class="l" data-en="FAQ">প্রশ্নোত্তর</span></a>
-        <a class="mi" href="services.html#visit"><span class="c"><i data-lucide="mail"></i></span><span class="l" data-en="Contact us">যোগাযোগ</span></a>
-      </div>
+      <div class="mh-acc" id="acc"><button type="button" id="at" class="mi" aria-haspopup="true" aria-expanded="false" aria-controls="ap"><span class="c"><i data-lucide="person-standing"></i></span><span class="l" data-en="Accessibility">প্রবেশগম্যতা</span></button>
+          <div class="ap" id="ap" role="group" aria-label="Accessibility options">
+            <div class="ap-row"><span data-en="Text size">লেখার আকার</span><span class="ap-b"><button id="fsm" aria-label="Smaller text">A−</button><button id="fbg" aria-label="Larger text">A+</button></span></div>
+            <div class="ap-row"><span data-en="High contrast">উচ্চ কনট্রাস্ট</span><button id="hc" class="ap-sw" aria-pressed="false" aria-label="High contrast"><i></i></button></div>
+          </div></div>
     </div>
   </div>
   <nav class="pill" id="nav" aria-label="Main">

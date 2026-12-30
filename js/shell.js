@@ -9,6 +9,18 @@
     document.addEventListener('click',e=>{if(!box.contains(e.target))set(false)});
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('open')){set(false);btn.focus()}});
   }
+  function acc(){
+    const box=document.getElementById('acc'),btn=document.getElementById('at');if(!box)return;
+    const set=o=>{box.classList.toggle('open',o);btn.setAttribute('aria-expanded',o)};
+    btn.addEventListener('click',e=>{e.stopPropagation();set(!box.classList.contains('open'))});
+    document.addEventListener('click',e=>{if(!box.contains(e.target))set(false)});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('open')){set(false);btn.focus()}});
+  }
+  function parallax(){
+    const g=document.getElementById('gb');if(!g||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+    let tk=false;const upd=()=>{tk=false;const y=Math.min(scrollY,700);g.style.transform=`translate3d(${y*.06}px,${y*-.22}px,0)`};
+    addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();
+  }
   const IMGS=[['img/pm2.jpg','50% 30%'],['img/bangabhaban-bg.jpg','50% 55%'],['img/pm2.jpg','20% 40%']];
   let cur=0,timer=null,paused=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
   function slider(){
@@ -33,7 +45,7 @@
     box.addEventListener('focusin',()=>clearInterval(timer));box.addEventListener('focusout',restart);
   }
   document.addEventListener('DOMContentLoaded',()=>setTimeout(()=>{
-    langMenu();slider();ctl();restart();
+    langMenu();acc();parallax();slider();ctl();restart();
     new MutationObserver(slider).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   },0));
 })();
