@@ -346,3 +346,59 @@ html.a-light body,html.a-light .mhero,html.a-light .mhero-r,html.a-light .b-all,
 html.a-light .gb-bg{display:none}
 html.a-link a{text-decoration:underline!important;text-underline-offset:3px}
 html.a-font,html.a-font *{font-family:Arial,'Noto Sans Bengali','Hind Siliguri',sans-serif!important;letter-spacing:.01em}
+
+/* ===== v3.8: less space above the hero nav; buttery menus ===== */
+@media(min-width:900px){.mhero-l{padding-top:16px!important}}
+@media(max-width:899px){.mhero-l{padding-top:10px!important}}
+.mhero{min-height:0}
+@media(min-width:900px){.mhero{min-height:470px}}
+
+:root{--ease:cubic-bezier(.22,1,.36,1);--ease2:cubic-bezier(.4,0,.2,1)}
+/* pills + buttons: smooth hover/press */
+nav.pill>a,nav.pill>.dd>button,.mh-lang>button,.mh-lm button,.a-tog,.ap li button,.mh-search button,.mh-burger,.btn,.strip,.card,.nl a{transition:background-color .22s var(--ease2),border-color .22s var(--ease2),color .22s var(--ease2),box-shadow .25s var(--ease2),transform .25s var(--ease)}
+nav.pill>a:hover,nav.pill>.dd>button:hover{transform:translateY(-1px)}
+nav.pill>a:active,nav.pill>.dd>button:active,.a-tog:active,.ap li button:active{transform:scale(.97)}
+.dd button svg,.mh-lang>button svg{transition:transform .3s var(--ease)}
+.dd.open>button svg,.mh-lang.open>button svg{transform:rotate(180deg)}
+
+/* dropdown (Services) */
+.dd ul,nav.pill .dd ul{display:block!important;visibility:hidden;opacity:0;transform:translateY(-10px) scale(.97);transform-origin:top left;pointer-events:none;transition:opacity .22s var(--ease2),transform .32s var(--ease),visibility 0s linear .32s}
+.dd.open ul,nav.pill .dd.open ul{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:opacity .22s var(--ease2),transform .32s var(--ease),visibility 0s}
+.dd ul li{opacity:0;transform:translateY(-6px);transition:opacity .2s var(--ease2),transform .3s var(--ease)}
+.dd.open ul li{opacity:1;transform:none}
+.dd.open ul li:nth-child(1){transition-delay:.03s}.dd.open ul li:nth-child(2){transition-delay:.06s}.dd.open ul li:nth-child(3){transition-delay:.09s}.dd.open ul li:nth-child(4){transition-delay:.12s}.dd.open ul li:nth-child(5){transition-delay:.15s}.dd.open ul li:nth-child(6){transition-delay:.18s}.dd.open ul li:nth-child(7){transition-delay:.21s}.dd.open ul li:nth-child(8){transition-delay:.24s}
+
+/* language menu */
+.mh-lm{display:block!important;visibility:hidden;opacity:0;transform:translateY(-8px) scale(.97);transform-origin:top right;pointer-events:none;transition:opacity .2s var(--ease2),transform .3s var(--ease),visibility 0s linear .3s}
+.mh-lang.open .mh-lm{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:opacity .2s var(--ease2),transform .3s var(--ease),visibility 0s}
+
+/* accessibility panel slides out from the tab */
+.mh-acc .ap{display:block!important;visibility:hidden;opacity:0;transform:translateX(24px);transform-origin:top right;pointer-events:none;transition:opacity .22s var(--ease2),transform .38s var(--ease),visibility 0s linear .38s}
+.mh-acc.open .ap{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:opacity .22s var(--ease2),transform .38s var(--ease),visibility 0s}
+.ap h2,.ap li{opacity:0;transform:translateX(12px);transition:opacity .22s var(--ease2),transform .35s var(--ease)}
+.mh-acc.open .ap h2,.mh-acc.open .ap li{opacity:1;transform:none}
+.mh-acc.open .ap li:nth-child(1){transition-delay:.05s}.mh-acc.open .ap li:nth-child(2){transition-delay:.08s}.mh-acc.open .ap li:nth-child(3){transition-delay:.11s}.mh-acc.open .ap li:nth-child(4){transition-delay:.14s}.mh-acc.open .ap li:nth-child(5){transition-delay:.17s}.mh-acc.open .ap li:nth-child(6){transition-delay:.2s}.mh-acc.open .ap li:nth-child(7){transition-delay:.23s}.mh-acc.open .ap li:nth-child(8){transition-delay:.26s}.mh-acc.open .ap li:nth-child(9){transition-delay:.29s}
+.a-tog svg{transition:transform .4s var(--ease)}
+.mh-acc.open .a-tog svg{transform:scale(1.12) rotate(-8deg)}
+.mh-acc.open .a-tog{background:#34443B}
+.ap li button svg{transition:transform .25s var(--ease)}
+.ap li button:hover svg{transform:scale(1.15)}
+html{scroll-behavior:smooth}
+/* smooth theme/filter switch */
+html,body,.mhero,.mhero-r,.mh,.band{transition:background-color .35s var(--ease2),filter .35s var(--ease2)}
+
+/* mobile menus: height + fade instead of display toggle */
+@media(max-width:899px){
+  nav.pill,.mh nav.pill{display:flex!important;max-height:0;overflow:hidden;opacity:0;margin:0!important;pointer-events:none;transition:max-height .42s var(--ease),opacity .25s var(--ease2),margin .3s var(--ease)}
+  nav.pill.open,.mh nav.pill.open{max-height:900px;opacity:1;pointer-events:auto;margin:0 0 24px!important}
+  .mh nav.pill.open{margin:12px 0 0!important}
+  .dd ul,nav.pill .dd ul{display:block!important;visibility:visible;max-height:0;overflow:hidden;padding:0!important;margin:0!important;transform:none;opacity:0;transition:max-height .38s var(--ease),opacity .22s var(--ease2),padding .3s var(--ease),margin .3s var(--ease)}
+  .dd.open ul,nav.pill .dd.open ul{max-height:700px;opacity:1;padding:6px!important;margin:4px 0!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.mh-acc .ap{position:absolute!important;right:100%;top:0;margin:0}
+.mh-acc{width:64px;height:64px}
+@media(max-width:899px){.mh-acc{width:52px;height:52px}}
+.mhero-l{justify-content:flex-start!important}
+@media(min-width:900px){.mhero-l{padding-top:14px!important}}
+nav.pill .dd ul a,.dd ul a{color:var(--ink)!important}

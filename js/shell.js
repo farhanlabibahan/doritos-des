@@ -11,7 +11,7 @@
   }
   function acc(){
     const box=document.getElementById('acc'),btn=document.getElementById('at'),panel=document.getElementById('ap');if(!box)return;
-    const set=o=>{box.classList.toggle('open',o);panel.hidden=!o;btn.setAttribute('aria-expanded',o)};
+    const set=o=>{box.classList.toggle('open',o);panel.setAttribute('aria-hidden',!o);if(o)panel.removeAttribute('inert');else panel.setAttribute('inert','');btn.setAttribute('aria-expanded',o)};set(false);
     btn.addEventListener('click',e=>{e.stopPropagation();set(!box.classList.contains('open'))});
     document.addEventListener('click',e=>{if(!box.contains(e.target))set(false)});
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('open')){set(false);btn.focus()}});
