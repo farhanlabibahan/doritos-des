@@ -575,3 +575,17 @@ nav.pill>a,nav.pill>.dd>button,.mh-title,.mh-search input,.mh-lang,.mi,.ap,.qt b
 .who b{font-family:var(--f-ui);font-weight:600}
 html[lang=en] .slide .cap h2{text-transform:none}
 html.a-font,html.a-font *{font-family:Arial,'Hind Siliguri',sans-serif!important}
+
+/* ===== v4.3: nav pills stay on ONE line; if they don't fit, collapse to the menu button ===== */
+nav.pill{flex-wrap:nowrap!important}
+nav.pill>a,nav.pill>.dd>button{white-space:nowrap;flex:none}
+html.nav-sq .mh-burger{display:grid;place-items:center;width:46px;height:46px;border:1.5px solid var(--brand);border-radius:50%;background:#fff;margin-left:6px;flex:none}
+html.nav-sq nav.pill,html.nav-sq .mh nav.pill{display:flex!important;flex-direction:column;align-items:stretch;flex-wrap:nowrap!important;max-height:0;overflow:hidden;opacity:0;margin:0!important;pointer-events:none;transition:max-height .42s var(--ease),opacity .25s var(--ease2),margin .3s var(--ease)}
+html.nav-sq nav.pill.open,html.nav-sq .mh nav.pill.open{max-height:900px;opacity:1;pointer-events:auto;margin:0 0 20px!important}
+html.nav-sq nav.pill>a,html.nav-sq nav.pill>.dd>button{width:100%;justify-content:flex-start;border-radius:12px}
+html.nav-sq .dd ul,html.nav-sq nav.pill .dd ul{position:static;display:block!important;visibility:visible;max-height:0;overflow:hidden;padding:0!important;margin:0!important;transform:none;opacity:0;box-shadow:none;border:0;background:var(--mint-soft);transition:max-height .38s var(--ease),opacity .22s var(--ease2),padding .3s var(--ease),margin .3s var(--ease)}
+html.nav-sq .dd.open ul,html.nav-sq nav.pill .dd.open ul{max-height:700px;opacity:1;padding:6px!important;margin:4px 0!important}
+html.nav-sq .mhero-l{padding-top:14px}
+html.nav-sq .mh-burger i,html.nav-sq .mh-burger svg{width:22px;height:22px}
+.mhero-l,.mhero-r{min-width:0}
+.mhero-l nav.pill{width:100%}

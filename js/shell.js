@@ -54,6 +54,15 @@
   function hover(){const box=$('.mhero-r');if(!box)return;
     ['mouseenter','focusin'].forEach(e=>box.addEventListener(e,()=>hold=true));
     ['mouseleave','focusout'].forEach(e=>box.addEventListener(e,()=>hold=false));}
+  function fitNav(){
+    const nav=document.getElementById('nav'),R=document.documentElement;if(!nav)return;
+    const wide=matchMedia('(min-width:900px)').matches;
+    R.classList.remove('nav-sq');
+    if(wide){
+      nav.classList.remove('open');
+      if(nav.scrollWidth>nav.clientWidth+1)R.classList.add('nav-sq');
+    }
+  }
   function reveal(){
     const els=document.querySelectorAll('main>.band .sh,main>.band .nh,main>.band .qgrid>li,main>.band .card,main>.band .find,main>.band .strip,main>.band .nl li');
     if(!('IntersectionObserver' in window)){return}
@@ -61,7 +70,7 @@
     els.forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%7)*55+'ms';io.observe(el)});
   }
   document.addEventListener('DOMContentLoaded',()=>setTimeout(()=>{reveal();
-    langMenu();acc();parallax();slider();hover();start();
+    langMenu();acc();fitNav();addEventListener('resize',fitNav);document.fonts&&document.fonts.ready.then(fitNav);new MutationObserver(()=>setTimeout(fitNav,0)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});parallax();slider();hover();start();
     new MutationObserver(slider).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   },0));
 })();
