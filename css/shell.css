@@ -617,3 +617,15 @@ html.nav-xs nav.pill>a,html.nav-xs nav.pill>.dd>button{padding:0 8px;font-size:.
 /* header separator: thin brand-green line */
 .mh{border-bottom:2px solid var(--brand);box-shadow:none}
 .mh{border-bottom:1px solid var(--brand)}
+
+/* ===== v4.5: hover like pmo.gov.my: pill fills dark, text turns white ===== */
+nav.pill>a,nav.pill>.dd>button{transition:background-color .25s var(--ease2),color .25s var(--ease2),border-color .25s var(--ease2),transform .25s var(--ease)}
+nav.pill>a:hover,nav.pill>.dd>button:hover,nav.pill>.dd.open>button{background:var(--brand);border-color:var(--brand);color:#fff;transform:none}
+nav.pill>a[aria-current=page]:hover,nav.pill>.dd>button[aria-current=page]:hover{background:var(--brand);color:#fff}
+nav.pill .dd ul a:hover,.dd ul a:hover{background:var(--brand)!important;color:#fff!important}
+.mh-lm button:hover{background:var(--brand);color:#fff}
+.mh-lm button[aria-pressed=true]:hover:after{color:#fff}
+.ap li button:hover{background:var(--brand);color:#fff}
+.ap li button:hover svg{transform:none}
+html.nav-sq nav.pill>a:hover,html.nav-sq nav.pill>.dd>button:hover{background:var(--brand);color:#fff}
+nav.pill>a:focus-visible,nav.pill>.dd>button:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
