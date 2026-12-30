@@ -535,3 +535,23 @@ footer.cf{background:var(--brand)}
 }
 .gb-bg{height:230px}
 footer.cf{background:#10231B}
+
+/* v4.1: shorter hero */
+@media(min-width:900px){
+  .mhero{min-height:0}
+  .mhero-l{padding:14px 40px 70px!important}
+  .mhero-r{min-height:0;height:auto}
+  .mq{gap:18px;margin-top:20px}
+  .mhero .qm{width:56px;height:42px}
+  .mhero blockquote{font-size:clamp(1.6rem,2.5vw,2.3rem);line-height:1.35}
+  .gb-bg{height:150px}
+  .slide .cap{padding:0 36px 32px}
+  .slide .cap h2{font-size:clamp(1.4rem,2.2vw,2rem)}
+}
+@media(max-width:899px){.mhero-r{height:240px;min-height:0}.mhero-l{padding-bottom:56px!important}.gb-bg{height:100px}}
+@media(min-width:900px){.gb-bg{left:auto;right:0;width:min(66%,520px);height:130px;background-position:right bottom}}
+@media(max-width:899px){.gb-bg{left:auto;right:0;width:70%;background-position:right bottom}}
+@media(min-width:900px){.gb-bg{left:0;right:auto;width:50%;height:140px;background-position:right 24px bottom}}
+@media(max-width:899px){.gb-bg{left:0;right:auto;width:100%;background-position:right 12px bottom}}
+@media(min-width:900px){.gb-bg{height:104px;width:46%;background-position:right 20px bottom}}
+@media(max-width:899px){.gb-bg{display:none}}
