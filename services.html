@@ -8,7 +8,7 @@
 <link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/home.css?v=33">
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.7.2/css/all.css" crossorigin="anonymous">
-<link rel="stylesheet" href="css/shell.css?v=49">
+<link rel="stylesheet" href="css/shell.css?v=50">
 <script src="js/lucide.min.js"></script>
 </head>
 <body data-page="services" class="page">
@@ -46,7 +46,7 @@
     <a href="index.html" data-k="home"><i class="fa-solid fa-house ni" aria-hidden="true"></i><span data-en="Home">হোম</span></a>
     <div class="dd" id="dd"><button data-k="svc" aria-expanded="false" aria-haspopup="true"><i class="fa-solid fa-table-cells-large ni" aria-hidden="true"></i><span data-en="Services">সেবা</span><i data-lucide="chevron-down"></i></button>
       <ul id="ddl"></ul></div>
-    <a href="services.html#grs" data-k="grs"><i class="fa-solid fa-circle-exclamation ni" aria-hidden="true"></i><span data-en="Complaint">অভিযোগ</span></a>
+    <a href="complaint.html" data-k="grs"><i class="fa-solid fa-circle-exclamation ni" aria-hidden="true"></i><span data-en="Complaint">অভিযোগ</span></a>
     <a href="services.html#news" data-k="news"><i class="fa-solid fa-newspaper ni" aria-hidden="true"></i><span data-en="News">সংবাদ</span></a>
     <a href="services.html#notice" data-k="notice"><i class="fa-solid fa-bell ni" aria-hidden="true"></i><span data-en="Notices">নোটিশ</span></a>
     <a href="services.html#about" data-k="about"><i class="fa-solid fa-landmark ni" aria-hidden="true"></i><span data-en="About">পরিচিতি</span></a>
@@ -125,7 +125,7 @@ function drawDetail(){
   if(s.id==='news'||s.id==='notice'){body=`<div class="d-list">${s.id==='news'?rows(NEWS,'news'):rows(NOTICES,'notice')}</div>`}
   else{
     const steps=s.steps.map((x,i)=>`<div><b>${num(i+1)}</b>${t(x[0],x[1])}</div>`).join('');
-    const act=s.tel?`<a class="btn" href="tel:${s.tel}">${icon('phone-call')}${t('এখনই ফোন করুন','Call now')}</a>`:`<a class="btn" href="#">${icon('square-arrow-out-up-right')}${t('আবেদন করুন','Apply now')}</a>`;
+    const act=s.tel?`<a class="btn" href="tel:${s.tel}">${icon('phone-call')}${t('এখনই ফোন করুন','Call now')}</a>`:`<a class="btn" href="${s.id==='grs'?'complaint.html':'#'}">${icon('square-arrow-out-up-right')}${t('আবেদন করুন','Apply now')}</a>`;
     body=`<div class="d-body"><div><h3>${t('ধাপগুলো','Steps')}</h3><div class="dsteps">${steps}</div></div>
     <div class="facts"><h3>${t('জানা দরকার','Good to know')}</h3><dl><div><dt>${t('যা লাগবে','Bring')}</dt><dd>${t(s.docs[0],s.docs[1])}</dd></div><div><dt>${t('সময়','Time')}</dt><dd>${t(...s.time)}</dd></div><div><dt>${t('খরচ','Cost')}</dt><dd>${t(...s.cost)}</dd></div></dl></div></div>
     <div class="d-actions">${act}</div>`}

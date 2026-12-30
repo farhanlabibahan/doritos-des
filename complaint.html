@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="only light">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>অভিযোগ জানান — প্রধানমন্ত্রীর কার্যালয়</title>
+<link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/home.css?v=33">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.7.2/css/all.css" crossorigin="anonymous">
+<link rel="stylesheet" href="css/shell.css?v=50">
+<link rel="stylesheet" href="css/complaint.css?v=2">
+<script src="js/lucide.min.js"></script>
+</head>
+<body data-page="services" class="page">
+<a class="skip" href="#main" data-en="Skip to content">মূল অংশে যান</a>
+<header class="mh">
+  <div class="mh-grid">
+    <div class="mh-brand">
+      <a href="index.html" class="mh-logo" aria-label="প্রধানমন্ত্রীর কার্যালয়"><img src="img/pm-emblem.svg" alt=""></a>
+      <a href="index.html" class="mh-title"><small data-en="Government of the People’s Republic of Bangladesh">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</small><span data-en="Prime Minister’s Office">প্রধানমন্ত্রীর কার্যালয়</span></a>
+      <button class="mh-burger" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i data-lucide="menu"></i></button>
+    </div>
+    <div class="mh-right">
+      <div class="mh-row">
+        <form class="mh-search" role="search" action="services.html"><label class="sr" for="hq" data-en="Search">অনুসন্ধান</label><input id="hq" name="q" type="search" placeholder="অনুসন্ধান…" data-en-ph="Search…"><button type="submit" aria-label="Search"><i data-lucide="search"></i></button></form>
+        <div class="mh-lang seg" id="lg" role="group" aria-label="Language"><button type="button" id="lbn" aria-pressed="true">বাংলা</button><button type="button" id="len" aria-pressed="false">EN</button></div>
+      </div>
+      <div class="mh-acc" id="acc"><button type="button" id="at" class="a-tog" aria-haspopup="true" aria-expanded="false" aria-controls="ap" aria-label="Accessibility tools"><i data-lucide="person-standing"></i></button>
+          <div class="ap" id="ap" role="group" aria-label="Accessibility tools">
+            <h2 data-en="Accessibility Tools">প্রবেশগম্যতা সরঞ্জাম</h2>
+            <ul>
+              <li><button id="fbg"><i data-lucide="zoom-in"></i><span data-en="Increase Text">লেখা বড় করুন</span></button></li>
+              <li><button id="fsm"><i data-lucide="zoom-out"></i><span data-en="Decrease Text">লেখা ছোট করুন</span></button></li>
+              <li><button id="a-gray" aria-pressed="false"><i data-lucide="barcode"></i><span data-en="Grayscale">ধূসর রঙ</span></button></li>
+              <li><button id="hc" aria-pressed="false"><i data-lucide="contrast"></i><span data-en="High Contrast">উচ্চ কনট্রাস্ট</span></button></li>
+              <li><button id="a-neg" aria-pressed="false"><i data-lucide="eye"></i><span data-en="Negative Contrast">বিপরীত কনট্রাস্ট</span></button></li>
+              <li><button id="a-light" aria-pressed="false"><i data-lucide="lightbulb"></i><span data-en="Light Background">সাদা পটভূমি</span></button></li>
+              <li><button id="a-link" aria-pressed="false"><i data-lucide="link"></i><span data-en="Links Underline">লিংকে দাগ</span></button></li>
+              <li><button id="a-font" aria-pressed="false"><i data-lucide="type"></i><span data-en="Readable Font">পড়ার উপযোগী ফন্ট</span></button></li>
+              <li><button id="a-reset"><i data-lucide="rotate-ccw"></i><span data-en="Reset">রিসেট</span></button></li>
+            </ul>
+          </div></div>
+    </div>
+  </div>
+  <nav class="pill" id="nav" aria-label="Main">
+    <a href="index.html" data-k="home"><i class="fa-solid fa-house ni" aria-hidden="true"></i><span data-en="Home">হোম</span></a>
+    <div class="dd" id="dd"><button data-k="svc" aria-expanded="false" aria-haspopup="true"><i class="fa-solid fa-table-cells-large ni" aria-hidden="true"></i><span data-en="Services">সেবা</span><i data-lucide="chevron-down"></i></button>
+      <ul id="ddl"></ul></div>
+    <a href="complaint.html" data-k="grs"><i class="fa-solid fa-circle-exclamation ni" aria-hidden="true"></i><span data-en="Complaint">অভিযোগ</span></a>
+    <a href="services.html#news" data-k="news"><i class="fa-solid fa-newspaper ni" aria-hidden="true"></i><span data-en="News">সংবাদ</span></a>
+    <a href="services.html#notice" data-k="notice"><i class="fa-solid fa-bell ni" aria-hidden="true"></i><span data-en="Notices">নোটিশ</span></a>
+    <a href="services.html#about" data-k="about"><i class="fa-solid fa-landmark ni" aria-hidden="true"></i><span data-en="About">পরিচিতি</span></a>
+    <a href="services.html#visit" data-k="contact"><i class="fa-solid fa-phone ni" aria-hidden="true"></i><span data-en="Contact">যোগাযোগ</span></a>
+  </nav>
+</header>
+<main id="main" class="cp">
+ <div class="wrap">
+  <div class="crumbs"><a href="index.html" data-en="Home">হোম</a><i data-lucide="chevron-right"></i><span aria-current="page" data-en="Make a complaint">অভিযোগ জানান</span></div>
+  <header class="cp-h"><h1 data-en="Make a complaint">অভিযোগ জানান</h1><p data-en="Tell us what went wrong. You will get a tracking number, and we reply within 15 working days.">কী সমস্যা হয়েছে, জানান। আপনি একটি ট্র্যাকিং নম্বর পাবেন এবং ১৫ কার্যদিবসের মধ্যে উত্তর পাবেন।</p></header>
+
+  <ol class="steps" aria-label="Steps">
+    <li class="on" data-s="1"><span>১</span><b data-en="Fill the form">ফর্ম পূরণ করুন</b></li>
+    <li data-s="2"><span>২</span><b data-en="Get tracking number">ট্র্যাকিং নম্বর নিন</b></li>
+    <li data-s="3"><span>৩</span><b data-en="See the result">ফলাফল জানুন</b></li>
+  </ol>
+
+  <div class="cp-grid">
+   <section class="cp-card" id="formcard" aria-labelledby="fh">
+    <form id="cf" novalidate>
+     <h2 id="fh" data-en="1. What is it about?">১. কী নিয়ে অভিযোগ?</h2>
+     <fieldset class="ctypes"><legend class="sr" data-en="Type of complaint">অভিযোগের ধরন</legend><label class="ct"><input type="radio" name="ctype" value="0" required><span class="ci"><i data-lucide="banknote"></i></span><b data-en="Bribery or corruption">ঘুষ বা দুর্নীতি</b></label><label class="ct"><input type="radio" name="ctype" value="1"><span class="ci"><i data-lucide="timer"></i></span><b data-en="Delay in service">সেবায় দেরি</b></label><label class="ct"><input type="radio" name="ctype" value="2"><span class="ci"><i data-lucide="user-x"></i></span><b data-en="Rude behaviour">খারাপ ব্যবহার</b></label><label class="ct"><input type="radio" name="ctype" value="3"><span class="ci"><i data-lucide="file-warning"></i></span><b data-en="Wrong or missing information">ভুল বা অসম্পূর্ণ তথ্য</b></label><label class="ct"><input type="radio" name="ctype" value="4"><span class="ci"><i data-lucide="help-circle"></i></span><b data-en="Something else">অন্য বিষয়</b></label></fieldset>
+     <p class="err" id="e-type" role="alert" hidden data-en="Please pick one.">একটি বেছে নিন।</p>
+
+     <h2 data-en="2. Tell us what happened">২. কী ঘটেছে, লিখুন</h2>
+     <div class="fld"><label for="cd" data-en="Your complaint">আপনার অভিযোগ</label>
+      <div class="inp area"><textarea id="cd" rows="5" maxlength="1000" placeholder="যেমন: কোন দপ্তরে, কবে, কী হয়েছে" data-en-ph="e.g. which office, when, what happened"></textarea>
+       <button type="button" class="mic" id="cmic" aria-label="Speak"><i data-lucide="mic"></i></button></div>
+      <div class="hint"><span data-en="You can speak instead of typing.">টাইপ না করে বলতেও পারেন।</span><span id="cc">০/১০০০</span></div>
+      <p class="err" id="e-d" role="alert" hidden data-en="Please write a few words (at least 10 letters).">কয়েকটি শব্দ লিখুন (কমপক্ষে ১০ অক্ষর)।</p></div>
+     <div class="fld"><label for="cf1" data-en="Photo or document (optional)">ছবি বা কাগজ (ঐচ্ছিক)</label>
+      <label class="file" for="cf1"><i data-lucide="paperclip"></i><span id="fn" data-en="Choose a file">ফাইল বেছে নিন</span></label><input id="cf1" type="file" accept="image/*,.pdf"></div>
+
+     <h2 data-en="3. How can we reach you?">৩. কীভাবে যোগাযোগ করব?</h2>
+     <div class="two">
+      <div class="fld"><label for="cn" data-en="Your name">আপনার নাম</label><div class="inp"><input id="cn" autocomplete="name"></div><p class="err" id="e-n" role="alert" hidden data-en="Please write your name.">নাম লিখুন।</p></div>
+      <div class="fld"><label for="cm" data-en="Mobile number">মোবাইল নম্বর</label><div class="inp"><input id="cm" inputmode="numeric" autocomplete="tel" placeholder="01XXXXXXXXX"></div><p class="err" id="e-m" role="alert" hidden data-en="Enter an 11-digit number starting with 01.">০১ দিয়ে শুরু ১১ অঙ্কের নম্বর দিন।</p></div>
+     </div>
+     <label class="chk"><input type="checkbox" id="ca"><span data-en="Keep my name private from the office I am complaining about.">যে দপ্তরের বিরুদ্ধে অভিযোগ, তাদের কাছে আমার নাম গোপন রাখুন।</span></label>
+     <button class="btn big" type="submit"><i data-lucide="send"></i><span data-en="Send complaint">অভিযোগ পাঠান</span></button>
+    </form>
+
+    <div id="ok" class="ok" hidden tabindex="-1">
+      <div class="ok-i"><i data-lucide="check"></i></div>
+      <h2 data-en="Your complaint is sent">আপনার অভিযোগ পাঠানো হয়েছে</h2>
+      <p data-en="Save this tracking number. You can use it to check the result.">এই ট্র্যাকিং নম্বরটি রেখে দিন। এটি দিয়ে ফলাফল দেখতে পারবেন।</p>
+      <div class="tn"><b id="tno">—</b><button type="button" id="copy" class="ghost"><i data-lucide="copy"></i><span data-en="Copy">কপি</span></button></div>
+      <p class="muted" data-en="We also send it to your mobile by SMS (demo).">একই নম্বর আপনার মোবাইলে এসএমএস করা হবে (ডেমো)।</p>
+      <div class="ok-a"><button class="btn" id="again" type="button"><span data-en="Send another">আরেকটি পাঠান</span></button><button class="ghost" id="trk" type="button"><i data-lucide="search"></i><span data-en="Track it">ট্র্যাক করুন</span></button></div>
+    </div>
+   </section>
+
+   <aside class="cp-side">
+    <section class="cp-card" id="trackcard" aria-labelledby="th">
+     <h2 id="th"><i data-lucide="scan-search"></i><span data-en="Track a complaint">অভিযোগের অবস্থা দেখুন</span></h2>
+     <form id="tf" novalidate><div class="fld"><label for="tn" data-en="Tracking number">ট্র্যাকিং নম্বর</label><div class="inp"><input id="tn" placeholder="PMO-2026-000000" autocomplete="off"></div><p class="err" id="e-t" role="alert" hidden data-en="Enter a tracking number like PMO-2026-123456.">PMO-2026-123456 এর মতো নম্বর দিন।</p></div>
+      <button class="btn" type="submit"><span data-en="Check status">অবস্থা দেখুন</span></button></form>
+     <ol class="tl" id="tl" hidden></ol>
+    </section>
+    <section class="cp-card help"><h2><i data-lucide="phone-call"></i><span data-en="Prefer to talk?">কথা বলতে চান?</span></h2><p data-en="Call the free helpline any day, 9 am to 9 pm.">প্রতিদিন সকাল ৯টা থেকে রাত ৯টা, বিনামূল্যে ফোন করুন।</p><a class="btn" href="tel:333"><i data-lucide="phone"></i><em>৩৩৩</em></a></section>
+   </aside>
+  </div>
+ </div>
+</main>
+<div class="scene" aria-hidden="true"></div>
+<footer class="cf">
+  <div class="cf-bar">
+    <div class="cf-soc"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.9 3.9 2.37 7.15 2.22 8.42 2.17 8.8 2.2 12 2.2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-9.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.36 5.78L17.75 3zm-1.08 16.16h1.7L7.4 4.74H5.58l11.09 14.42z"/></svg></a><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42A2.5 2.5 0 0 0 2.42 7.2C2 8.77 2 12 2 12s0 3.23.42 4.81a2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77C22 15.23 22 12 22 12s0-3.23-.42-4.81zM10 15V9l5.2 3L10 15z"/></svg></a></div>
+    <nav class="cf-links" aria-label="Footer">
+      <a href="#" data-en="Privacy Statement">গোপনীয়তা নীতি</a><a href="#" data-en="Terms of Use">ব্যবহারের শর্ত</a><a href="#" data-en="Accessibility">প্রবেশগম্যতা</a><a href="services.html#help" data-en="Help">সহায়তা</a>
+    </nav>
+    <a class="cf-mark" href="index.html"><b data-en="Bangladesh">বাংলাদেশ</b><span data-en="Government of the People’s Republic">গণপ্রজাতন্ত্রী সরকার</span></a>
+  </div>
+  <p class="cf-c" data-en="Prime Minister’s Office, Old Airport Road, Tejgaon, Dhaka-1215. Redesign concept for the A2I UI Design Challenge; content is sample text. Photos: Press Information Department (public domain), Wikimedia Commons.">প্রধানমন্ত্রীর কার্যালয়, পুরাতন বিমানবন্দর সড়ক, তেজগাঁও, ঢাকা-১২১৫। এটুআই UI ডিজাইন চ্যালেঞ্জের ধারণা; বিষয়বস্তু নমুনা। ছবি: তথ্য অধিদফতর (পাবলিক ডোমেইন), উইকিমিডিয়া কমন্স।</p>
+</footer>
+
+
+<script>function init(){initShell()}</script>
+<script src="js/app.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/complaint.js"></script>
+</body>
+</html>

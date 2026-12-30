@@ -106,7 +106,7 @@ function applyStatic(){
 }
 
 function chrome(page){
-  const tabs = [['index.html','house','হোম','Home','home'],['services.html','layout-grid','সেবা','Services','services'],['services.html#grs','message-square-warning','অভিযোগ','Complaint','x1'],['services.html#pub','newspaper','সংবাদ','News','x2']];
+  const tabs = [['index.html','house','হোম','Home','home'],['services.html','layout-grid','সেবা','Services','services'],['complaint.html','message-square-warning','অভিযোগ','Complaint','x1'],['services.html#pub','newspaper','সংবাদ','News','x2']];
   document.body.insertAdjacentHTML('afterbegin',`
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gG" gradientUnits="userSpaceOnUse" x1="0" y1="24" x2="24" y2="0"><stop offset="0" stop-color="#00441f"/><stop offset=".45" stop-color="#008A3E"/><stop offset=".75" stop-color="#3aa74f"/><stop offset="1" stop-color="#00642c"/></linearGradient><linearGradient id="gR" gradientUnits="userSpaceOnUse" x1="0" y1="24" x2="24" y2="0"><stop offset="0" stop-color="#6a0d15"/><stop offset=".5" stop-color="#9C1822"/><stop offset="1" stop-color="#c8302f"/></linearGradient></defs></svg>
   <a class="skip" href="#main" data-en="Skip to content">মূল অংশে যান</a>
@@ -114,7 +114,7 @@ function chrome(page){
     <a class="brand" href="index.html"><img class="logo" src="img/pm-emblem.svg" alt=""><b data-en="Prime Minister\u2019s Office">প্রধানমন্ত্রীর কার্যালয়</b></a>
     <nav class="main" aria-label="Main">
       <a href="services.html" ${page==='services'?'aria-current="page"':''}><span data-en="Services">সেবা</span></a>
-      <a href="services.html#grs"><span data-en="Complaint">অভিযোগ</span></a>
+      <a href="complaint.html"><span data-en="Complaint">অভিযোগ</span></a>
       <a href="services.html#pub"><span data-en="News">সংবাদ</span></a>
       <a href="services.html#about"><span data-en="About">পরিচিতি</span></a>
     </nav>
@@ -170,6 +170,7 @@ function tile(s,cls=''){
 function setActiveNav(){
   const p=location.pathname.split('/').pop()||'index.html', hash=location.hash.slice(1), q=new URLSearchParams(location.search);
   let k='home';
+  if(p==='complaint.html')k='grs';
   if(p==='notice.html') k=q.get('type')==='news'?'news':'notice';
   else if(p==='services.html'){
     if(hash==='grs'||hash==='info') k=hash==='grs'?'grs':'svc';
