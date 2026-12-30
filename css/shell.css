@@ -589,3 +589,22 @@ html.nav-sq .mhero-l{padding-top:14px}
 html.nav-sq .mh-burger i,html.nav-sq .mh-burger svg{width:22px;height:22px}
 .mhero-l,.mhero-r{min-width:0}
 .mhero-l nav.pill{width:100%}
+
+
+/* ===== v4.4: English typography matched to pmo.gov.my (Poppins throughout; Cinzel not used) ===== */
+:root{--f-quote:'Poppins','Hind Siliguri',system-ui,sans-serif;--f-ui:'Poppins','Hind Siliguri',system-ui,sans-serif;--serif:'Poppins','Hind Siliguri',system-ui,sans-serif;--sans:'Poppins','Hind Siliguri',system-ui,sans-serif}
+.mhero blockquote{font-family:var(--f-ui);font-weight:300;letter-spacing:0}
+html[lang=en] .mhero blockquote{text-transform:uppercase;line-height:1.28;font-size:clamp(1.7rem,2.9vw,2.7rem)}
+.sh h2,.nh h2{font-family:var(--f-ui);font-weight:700;letter-spacing:.01em;text-transform:uppercase}
+html[lang=bn] .sh h2,html[lang=bn] .nh h2{font-weight:700;text-transform:none;letter-spacing:0}
+.who b{font-weight:600;text-transform:uppercase;letter-spacing:.02em}
+.mh-title,.mh-title span{font-family:var(--f-ui)}
+html[lang=en] .mh-title span{text-transform:uppercase;font-weight:300;letter-spacing:.02em;font-size:1.45rem}
+html[lang=en] .mh-title small{text-transform:uppercase;font-weight:300;letter-spacing:.03em}
+nav.pill>a,nav.pill>.dd>button{font-weight:400;font-size:.98rem}
+nav.pill>a[aria-current=page],nav.pill>.dd>button[aria-current=page]{font-weight:600}
+.mh-search input{font-weight:300}
+.slide .cap h2{font-weight:700;line-height:1.08;letter-spacing:-.015em}
+.slide .cap small{font-weight:400;letter-spacing:.02em;text-transform:uppercase;color:#fff;font-size:1rem}
+html[lang=en] .qt b,html[lang=en] .mi .l{font-weight:400}
+html[lang=en] .b-main .card h3{font-weight:600}
