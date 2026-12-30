@@ -320,3 +320,29 @@ footer.cf{margin-top:0}
 .mh-acc>.mi .c{width:42px;height:42px}
 @media(max-width:899px){.mh{padding-top:14px;padding-bottom:14px}.mh-logo img{height:54px}.mh-title span{font-size:1.3rem}.mh-title small{font-size:.7rem}.mh-acc{top:14px}}
 body,.b-main,.scene{background:#fff}
+
+/* v3.7: accessibility tools panel (Pojo-style): square tab on the right edge opens a list */
+.mh-acc{position:fixed;top:24px;right:0;transform:none;z-index:100;display:flex;align-items:flex-start;gap:0}
+.mh-acc .a-tog{width:64px;height:64px;display:grid;place-items:center;background:var(--dark);color:#fff;border:2px solid #fff;border-right:0;border-radius:8px 0 0 8px;box-shadow:0 8px 22px -8px rgba(0,0,0,.45);flex:none;padding:0;min-height:0}
+.mh-acc .a-tog svg{width:34px;height:34px}
+.mh-acc .a-tog:hover{background:#34443B}
+.mh-acc .a-tog:focus-visible{outline:3px solid var(--sage);outline-offset:2px}
+.mh-acc .ap{position:static;display:none;transform:none;width:280px;max-height:calc(100vh - 40px);overflow:auto;background:#fff;border:2px solid var(--dark);border-right:0;border-radius:0 0 0 8px;box-shadow:-10px 14px 30px -12px rgba(0,0,0,.35);padding:0 0 10px;margin-top:0}
+.mh-acc.open .ap{display:block}
+.ap h2{font-size:1.15rem;font-weight:700;padding:16px 22px 10px;color:var(--ink);line-height:1.4}
+.ap ul{list-style:none;padding:0}
+.ap li button{display:flex;align-items:center;gap:14px;width:100%;min-height:48px;padding:0 22px;text-align:left;font-size:1rem;color:var(--ink)}
+.ap li button svg{width:22px;height:22px;flex:none}
+.ap li button:hover{background:var(--sage-soft)}
+.ap li button[aria-pressed=true]{background:var(--sage-soft);font-weight:700;box-shadow:inset 4px 0 0 var(--sage)}
+.ap li button:focus-visible{outline:3px solid var(--green);outline-offset:-3px}
+.mh{padding-right:96px}
+@media(max-width:899px){.mh{padding-right:78px}.mh-acc{top:14px}.mh-acc .a-tog{width:52px;height:52px}.mh-acc .ap{width:236px}}
+/* tool effects */
+html.a-gray{filter:grayscale(1)}
+html.a-neg{filter:invert(1) hue-rotate(180deg)}
+html.a-neg img{filter:invert(1) hue-rotate(180deg)}
+html.a-light body,html.a-light .mhero,html.a-light .mhero-r,html.a-light .b-all,html.a-light .mh{background:#fff!important}
+html.a-light .gb-bg{display:none}
+html.a-link a{text-decoration:underline!important;text-underline-offset:3px}
+html.a-font,html.a-font *{font-family:Arial,'Noto Sans Bengali','Hind Siliguri',sans-serif!important;letter-spacing:.01em}

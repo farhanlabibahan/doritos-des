@@ -10,11 +10,23 @@
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('open')){set(false);btn.focus()}});
   }
   function acc(){
-    const box=document.getElementById('acc'),btn=document.getElementById('at');if(!box)return;
-    const set=o=>{box.classList.toggle('open',o);btn.setAttribute('aria-expanded',o)};
+    const box=document.getElementById('acc'),btn=document.getElementById('at'),panel=document.getElementById('ap');if(!box)return;
+    const set=o=>{box.classList.toggle('open',o);panel.hidden=!o;btn.setAttribute('aria-expanded',o)};
     btn.addEventListener('click',e=>{e.stopPropagation();set(!box.classList.contains('open'))});
     document.addEventListener('click',e=>{if(!box.contains(e.target))set(false)});
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('open')){set(false);btn.focus()}});
+    const R=document.documentElement,K='a11y';
+    const opts={'a-gray':'a-gray','a-neg':'a-neg','a-light':'a-light','a-link':'a-link','a-font':'a-font'};
+    let st=JSON.parse(localStorage.getItem(K)||'{}');
+    const paint=()=>Object.keys(opts).forEach(id=>{const on=!!st[id];R.classList.toggle(opts[id],on);const b=document.getElementById(id);if(b)b.setAttribute('aria-pressed',on)});
+    Object.keys(opts).forEach(id=>document.getElementById(id).addEventListener('click',()=>{
+      st[id]=!st[id];
+      if(id==='a-gray'&&st[id])st['a-neg']=false; if(id==='a-neg'&&st[id])st['a-gray']=false;
+      localStorage.setItem(K,JSON.stringify(st));paint()}));
+    document.getElementById('a-reset').addEventListener('click',()=>{
+      st={};localStorage.removeItem(K);paint();setFs(1);
+      const hc=document.getElementById('hc');if(hc.getAttribute('aria-pressed')==='true')hc.click();});
+    paint();
   }
   function parallax(){
     const g=document.getElementById('gb');if(!g||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;

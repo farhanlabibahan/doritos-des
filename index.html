@@ -7,7 +7,7 @@
 <title>প্রধানমন্ত্রীর কার্যালয় — গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</title>
 <link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/home.css?v=33">
-<link rel="stylesheet" href="css/shell.css?v=13">
+<link rel="stylesheet" href="css/shell.css?v=14">
 <script src="js/lucide.min.js"></script>
 </head>
 <body data-page="home">
@@ -25,10 +25,20 @@
         <div class="mh-lang" id="lg"><button type="button" id="lt" aria-haspopup="true" aria-expanded="false"><span id="ltl">বাংলা</span><i data-lucide="chevron-down"></i></button>
           <div class="mh-lm" role="group" aria-label="Language"><button id="lbn" aria-pressed="true">বাংলা</button><button id="len" aria-pressed="false">English</button></div></div>
       </div>
-      <div class="mh-acc" id="acc"><button type="button" id="at" class="mi" aria-haspopup="true" aria-expanded="false" aria-controls="ap"><span class="c"><i data-lucide="person-standing"></i></span><span class="l" data-en="Accessibility">প্রবেশগম্যতা</span></button>
-          <div class="ap" id="ap" role="group" aria-label="Accessibility options">
-            <div class="ap-row"><span data-en="Text size">লেখার আকার</span><span class="ap-b"><button id="fsm" aria-label="Smaller text">A−</button><button id="fbg" aria-label="Larger text">A+</button></span></div>
-            <div class="ap-row"><span data-en="High contrast">উচ্চ কনট্রাস্ট</span><button id="hc" class="ap-sw" aria-pressed="false" aria-label="High contrast"><i></i></button></div>
+      <div class="mh-acc" id="acc"><button type="button" id="at" class="a-tog" aria-haspopup="true" aria-expanded="false" aria-controls="ap" aria-label="Accessibility tools"><i data-lucide="person-standing"></i></button>
+          <div class="ap" id="ap" role="group" aria-label="Accessibility tools" hidden>
+            <h2 data-en="Accessibility Tools">প্রবেশগম্যতা সরঞ্জাম</h2>
+            <ul>
+              <li><button id="fbg"><i data-lucide="zoom-in"></i><span data-en="Increase Text">লেখা বড় করুন</span></button></li>
+              <li><button id="fsm"><i data-lucide="zoom-out"></i><span data-en="Decrease Text">লেখা ছোট করুন</span></button></li>
+              <li><button id="a-gray" aria-pressed="false"><i data-lucide="barcode"></i><span data-en="Grayscale">ধূসর রঙ</span></button></li>
+              <li><button id="hc" aria-pressed="false"><i data-lucide="contrast"></i><span data-en="High Contrast">উচ্চ কনট্রাস্ট</span></button></li>
+              <li><button id="a-neg" aria-pressed="false"><i data-lucide="eye"></i><span data-en="Negative Contrast">বিপরীত কনট্রাস্ট</span></button></li>
+              <li><button id="a-light" aria-pressed="false"><i data-lucide="lightbulb"></i><span data-en="Light Background">সাদা পটভূমি</span></button></li>
+              <li><button id="a-link" aria-pressed="false"><i data-lucide="link"></i><span data-en="Links Underline">লিংকে দাগ</span></button></li>
+              <li><button id="a-font" aria-pressed="false"><i data-lucide="type"></i><span data-en="Readable Font">পড়ার উপযোগী ফন্ট</span></button></li>
+              <li><button id="a-reset"><i data-lucide="rotate-ccw"></i><span data-en="Reset">রিসেট</span></button></li>
+            </ul>
           </div></div>
     </div>
   </div>
