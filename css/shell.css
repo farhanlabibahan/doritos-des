@@ -402,3 +402,5 @@ html,body,.mhero,.mhero-r,.mh,.band{transition:background-color .35s var(--ease2
 .mhero-l{justify-content:flex-start!important}
 @media(min-width:900px){.mhero-l{padding-top:14px!important}}
 nav.pill .dd ul a,.dd ul a{color:var(--ink)!important}
+.mhero,.mhero-r{background:#fff}
+.gb-bg{opacity:.08}
