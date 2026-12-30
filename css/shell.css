@@ -430,7 +430,7 @@ html[data-contrast=high] .qt{border-color:#000}
 
 /* ======================= v4: premium pass =======================
    One deep brand green (ink) + one mint accent. Big light type, flat surfaces, fewer borders, more air. */
-:root{--brand:#123F30;--ink:#10231B;--ink2:#4B5B53;--mint:#9ADBC0;--mint-soft:#E7F4EE;--line:#E4EAE6;--sage:#123F30;--sage-line:#C8D4CC;--sage-soft:#EAF3EE;--dark:#10231B}
+:root{--brand:#123F30;--ink:#10231B;--ink2:#4B5B53;--accent:#9ADBC0;--mint:#E7F4EE;--mint-soft:#E7F4EE;--line:#E4EAE6;--sage:#123F30;--sage-line:#C8D4CC;--sage-soft:#EAF3EE;--dark:#10231B}
 html{font-size:16px}
 body{letter-spacing:.003em}
 .mh{border-bottom:1px solid var(--line);box-shadow:none}
@@ -452,12 +452,12 @@ nav.pill>a[aria-current=page],nav.pill>.dd>button[aria-current=page]{background:
 .mhero blockquote{font-size:clamp(1.9rem,3.1vw,3rem);line-height:1.38;font-weight:300;color:var(--brand);letter-spacing:-.005em;max-width:17em}
 .mq{gap:30px;margin-top:28px}
 .who b{font-size:1.05rem;letter-spacing:.06em;color:var(--brand);position:relative;padding-top:18px}
-.who b:before{content:"";position:absolute;left:0;top:0;width:44px;height:3px;background:var(--mint)}
+.who b:before{content:"";position:absolute;left:0;top:0;width:44px;height:3px;background:var(--accent)}
 .who span{color:var(--ink2)}
 .mhero-r{min-height:520px}
 .slide:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,15,0) 35%,rgba(8,20,15,.78) 100%);pointer-events:none}
 .slide .cap{z-index:2;padding:0 48px 48px}
-.slide .cap small{font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mint)}
+.slide .cap small{font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
 .slide .cap h2{font-size:clamp(1.6rem,2.7vw,2.6rem);line-height:1.22;font-weight:800;text-transform:none;letter-spacing:-.01em;max-width:18em}
 .slide img{transform:scale(1.04);transition:transform 6s linear}
 .slide.on img{transform:scale(1.12)}
@@ -473,7 +473,7 @@ main>.band:first-child{border-top:0}
 .sh,.nh{flex-direction:column;align-items:center;text-align:center;gap:10px;margin-bottom:44px}
 .sh .no,.nh .no{display:none}
 .sh h2,.nh h2{font-size:clamp(1.9rem,3vw,2.6rem);font-weight:800;letter-spacing:-.01em;color:var(--brand);line-height:1.2;position:relative;padding-bottom:18px;margin:0}
-.sh h2:after,.nh h2:after{content:"";position:absolute;left:50%;bottom:0;width:56px;height:3px;background:var(--mint);transform:translateX(-50%)}
+.sh h2:after,.nh h2:after{content:"";position:absolute;left:50%;bottom:0;width:56px;height:3px;background:var(--accent);transform:translateX(-50%)}
 .sh p{font-size:1.05rem;color:var(--ink2);max-width:34em}
 .nh{position:relative}
 .nh h2{justify-content:center;margin:0}
@@ -487,7 +487,7 @@ main>.band:first-child{border-top:0}
 .qt:hover{background:transparent;transform:translateY(-4px);border:0}
 .qi{width:72px;height:72px;background:var(--brand);color:#fff;border:0;margin-bottom:12px}
 .qi svg{width:30px;height:30px;stroke-width:1.6}
-.qt:hover .qi{background:var(--mint);color:var(--brand);transform:scale(1.07)}
+.qt:hover .qi{background:var(--accent);color:var(--brand);transform:scale(1.07)}
 .qt b{font-size:1.05rem;font-weight:600;color:var(--brand)}
 .qt small{display:none}
 
@@ -497,7 +497,7 @@ main>.band:first-child{border-top:0}
 .find input{background:#fff}
 
 /* main service cards: flat with a mint top rule */
-.b-main .card{border:0;border-top:3px solid var(--mint);border-radius:0 0 12px 12px;background:#fff;box-shadow:0 18px 40px -26px rgba(16,35,27,.4);padding:30px 28px;min-height:210px}
+.b-main .card{border:0;border-top:3px solid var(--accent);border-radius:0 0 12px 12px;background:#fff;box-shadow:0 18px 40px -26px rgba(16,35,27,.4);padding:30px 28px;min-height:210px}
 .b-main .card:hover{border-top-color:var(--brand);transform:translateY(-6px);box-shadow:0 26px 46px -24px rgba(16,35,27,.5)}
 .card svg.ic{color:var(--brand);width:46px;height:46px;stroke-width:1.5}
 .card h3{color:var(--brand);font-size:1.5rem}
@@ -628,7 +628,7 @@ nav.pill .dd ul a:hover,.dd ul a:hover{background:var(--brand)!important;color:#
 .ap li button:hover{background:var(--brand);color:#fff}
 .ap li button:hover svg{transform:none}
 html.nav-sq nav.pill>a:hover,html.nav-sq nav.pill>.dd>button:hover{background:var(--brand);color:#fff}
-nav.pill>a:focus-visible,nav.pill>.dd>button:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+nav.pill>a:focus-visible,nav.pill>.dd>button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 
 
 /* ===== v4.6: thin 1px outlines (as pmo.gov.my); BN | EN as a pivot switch ===== */
@@ -641,7 +641,7 @@ html.nav-sq .mh-burger{border-width:1px}
 .mh-lang.seg button{min-height:0;min-width:56px;padding:0 14px;border-radius:999px;background:transparent;color:var(--brand);font-weight:500;font-size:.85rem;text-transform:none;display:inline-flex;align-items:center;justify-content:center;transition:background-color .3s var(--ease2),color .3s var(--ease2)}
 .mh-lang.seg button[aria-pressed=true]{background:var(--brand);color:#fff;font-weight:600}
 .mh-lang.seg button[aria-pressed=false]:hover{background:var(--mint-soft);color:var(--brand)}
-.mh-lang.seg button:focus-visible{outline:3px solid var(--mint);outline-offset:1px}
+.mh-lang.seg button:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
 /* v4.7: breathing room between header line and the pills */
 @media(min-width:900px){.mhero-l{padding-top:40px!important}}
 @media(max-width:899px){.mhero-l{padding-top:24px!important}}
@@ -678,3 +678,11 @@ html.nav-xs nav.pill i.ni{font-size:.82em}
 /* v5.1: hero height identical in Bangla and English (desktop) */
 @media(min-width:1200px){.mhero{min-height:650px!important}}
 @media(min-width:900px) and (max-width:1199px){.mhero{min-height:600px!important}}
+
+/* inner pages: calm tints (not the mint accent) */
+.d-head,.art-h,.help-strip,.attach{background:#EEF5F1}
+.d-head h2,.art-h h1,.ptitle h1{color:var(--brand)}
+.d-body h3,.facts dt{color:var(--brand)}
+.dsteps div{background:#F3F7F5}
+.crumbs a{color:var(--brand)}
+.cat[aria-pressed=true]{background:#EAF3EE;box-shadow:inset 4px 0 0 var(--brand)}
