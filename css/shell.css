@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@500;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Poppins:wght@300;400;500;600;700;800&family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@500;700;800&display=swap');
 
 /* ===== shell v3: off-white + mild sage. Green is an accent (borders, icons, links), never a solid block. =====
    Header + hero follow pmo.gov.my; footer follows pm.gc.ca. Text pairs checked >= 7:1 where body text. */
@@ -555,3 +555,23 @@ footer.cf{background:#10231B}
 @media(max-width:899px){.gb-bg{left:0;right:auto;width:100%;background-position:right 12px bottom}}
 @media(min-width:900px){.gb-bg{height:104px;width:46%;background-position:right 20px bottom}}
 @media(max-width:899px){.gb-bg{display:none}}
+
+
+/* ===== v4.2 type system =====
+   Montserrat  : large quotation; large uppercase headings (Light)
+   Poppins     : navigation + general UI text; news headlines in SemiBold/Bold
+   Hind Siliguri is the Bangla fallback (Latin faces have no Bengali glyphs). */
+:root{--f-quote:'Montserrat','Hind Siliguri',system-ui,sans-serif;--f-ui:'Poppins','Hind Siliguri',system-ui,sans-serif;--sans:'Poppins','Hind Siliguri',system-ui,sans-serif;--serif:'Montserrat','Hind Siliguri',system-ui,sans-serif}
+body,button,input,textarea,select{font-family:var(--f-ui)}
+.mhero blockquote{font-family:var(--f-quote);font-weight:300}
+.sh h2,.nh h2{font-family:var(--f-quote);font-weight:300;text-transform:uppercase;letter-spacing:.04em}
+.slide .cap h2,.nl a span,.pn a,.art-h h1,.b-main .card h3,.strip b{font-family:var(--f-ui)}
+.slide .cap h2{font-weight:700}
+.nl a>span:not(.ar){font-weight:600}
+.art-h h1{font-weight:700}
+.b-main .card h3,.strip b{font-weight:600}
+nav.pill>a,nav.pill>.dd>button,.mh-title,.mh-search input,.mh-lang,.mi,.ap,.qt b{font-family:var(--f-ui)}
+.mh-title span{font-weight:700}
+.who b{font-family:var(--f-ui);font-weight:600}
+html[lang=en] .slide .cap h2{text-transform:none}
+html.a-font,html.a-font *{font-family:Arial,'Hind Siliguri',sans-serif!important}
