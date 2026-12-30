@@ -57,14 +57,15 @@
   function fitNav(){
     const nav=document.getElementById('nav'),R=document.documentElement;if(!nav)return;
     const wide=matchMedia('(min-width:900px)').matches;
-    R.classList.remove('nav-sq','nav-sm','nav-xs');
+    R.classList.remove('nav-sq','nav-sm','nav-xs','nav-ni');
     if(!wide)return;
     nav.classList.remove('open');
     const fits=()=>nav.scrollWidth<=nav.clientWidth+1;
     if(fits())return;
     R.classList.add('nav-sm');if(fits())return;
     R.classList.add('nav-xs');if(fits())return;
-    R.classList.remove('nav-sm','nav-xs');R.classList.add('nav-sq');
+    R.classList.add('nav-ni');if(fits())return;
+    R.classList.remove('nav-sm','nav-xs','nav-ni');R.classList.add('nav-sq');
   }
   function reveal(){
     const els=document.querySelectorAll('main>.band .sh,main>.band .nh,main>.band .qgrid>li,main>.band .card,main>.band .find,main>.band .strip,main>.band .nl li');

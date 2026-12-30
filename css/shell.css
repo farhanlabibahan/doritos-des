@@ -655,3 +655,16 @@ html.nav-sq .mhero-l{padding-top:40px}
   html.nav-sm:not(.nav-sq) .mhero-l nav.pill{gap:8px}
   html.nav-xs:not(.nav-sq) .mhero-l nav.pill{gap:5px}
 }
+
+/* nav pill icons */
+nav.pill .ni{width:1.15em;height:1.15em;stroke-width:1.7;flex:none}
+nav.pill>.dd>button .ni{width:1.15em;height:1.15em}
+nav.pill>.dd>button svg.lucide:last-child{width:14px;height:14px}
+html.nav-sm nav.pill .ni{width:1.05em;height:1.05em}
+html.nav-ni nav.pill .ni{display:none}
+
+@media(min-width:900px){.mhero-l{padding-left:28px!important;padding-right:28px!important}}
+@media(min-width:1200px){.mhero{grid-template-columns:1.22fr .78fr}}
+html.nav-sm nav.pill>a,html.nav-sm nav.pill>.dd>button{padding:0 10px;font-size:.83rem}
+html.nav-xs nav.pill>a,html.nav-xs nav.pill>.dd>button{padding:0 8px;font-size:.78rem}
+html.nav-xs nav.pill .ni{width:1em;height:1em}
