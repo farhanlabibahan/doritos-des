@@ -33,15 +33,20 @@
     let tk=false;const upd=()=>{tk=false;const y=Math.min(scrollY,700);g.style.transform=`translate3d(${y*.06}px,${y*-.22}px,0)`};
     addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();
   }
-  const IMGS=[['img/pm2.jpg','50% 30%'],['img/sangsad.jpg','50% 40%'],['img/bangabhaban-bg.jpg','50% 55%'],['img/pm.jpg','50% 25%']];
+  const SL=[
+   ['img/slides/s1.jpg','50% 45%','৩০ নভেম্বর ২০২৬','30 Nov 2026','মন্ত্রিপরিষদ বৈঠকে প্রধানমন্ত্রীর সভাপতিত্ব','Prime Minister presides over the cabinet meeting'],
+   ['img/slides/s2.jpg','40% 60%','২৬ নভেম্বর ২০২৬','26 Nov 2026','মালয়েশিয়াগামী কর্মীদের সঙ্গে প্রধানমন্ত্রী','Prime Minister with Malaysia-bound workers'],
+   ['img/slides/s3.jpg','50% 55%','২৪ নভেম্বর ২০২৬','24 Nov 2026','যৌথ সামরিক মহড়ার অংশগ্রহণকারীদের সঙ্গে','With participants of the joint military exercise'],
+   ['img/slides/s4.jpg','45% 40%','১৬ নভেম্বর ২০২৬','16 Nov 2026','শিক্ষক ও শিক্ষার্থীদের সঙ্গে প্রধানমন্ত্রী','Prime Minister with teachers and students'],
+   ['img/slides/s5.jpg','60% 55%','২৭ অক্টোবর ২০২৬','27 Oct 2026','টোকিওতে প্রধানমন্ত্রীকে গার্ড অব অনার','Guard of honour for the Prime Minister in Tokyo'],
+   ['img/slides/s6.jpg','55% 50%','১১ মে ২০২৬','11 May 2026','বিজিএমইএ প্রতিনিধিদলের সঙ্গে সাক্ষাৎ','Meeting with the BGMEA delegation']];
   let cur=0,timer=null,hold=false;
   const still=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
   function slider(){
-    const wrap=$('#slides');if(!wrap||typeof NEWS==='undefined')return;
+    const wrap=$('#slides');if(!wrap)return;
     const en=document.documentElement.lang==='en';
-    const items=NEWS.slice(0,IMGS.length);
-    wrap.innerHTML=items.map((n,i)=>`<a class="slide${i===cur?' on':''}" href="notice.html?type=news&id=${i}" aria-hidden="${i===cur?'false':'true'}" tabindex="${i===cur?0:-1}">
-      <img src="${IMGS[i][0]}" alt="" style="object-position:${IMGS[i][1]}">
+    wrap.innerHTML=SL.map((n,i)=>`<a class="slide${i===cur?' on':''}" href="services.html#news" aria-hidden="${i===cur?'false':'true'}" tabindex="${i===cur?0:-1}">
+      <img src="${n[0]}" alt="${en?n[5]:n[4]}" style="object-position:${n[1]}"${i?' loading="lazy"':''}>
       <div class="cap"><small>${en?n[3]:n[2]}</small><h2>${en?n[5]:n[4]}</h2></div></a>`).join('');
   }
   function show(i){const sl=document.querySelectorAll('#slides .slide');if(!sl.length)return;cur=(i+sl.length)%sl.length;sl.forEach((e,k)=>{const on=k===cur;e.classList.toggle('on',on);e.setAttribute('aria-hidden',!on);e.tabIndex=on?0:-1})}
