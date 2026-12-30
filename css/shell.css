@@ -648,3 +648,10 @@ html.nav-sq .mh-burger{border-width:1px}
 html.nav-sq .mhero-l{padding-top:40px}
 /* v4.8: pills span the full left column, spacing distributed evenly */
 @media(min-width:900px){html:not(.nav-sq) .mhero-l nav.pill{justify-content:space-between;gap:6px}}
+/* v4.9: pills centred in the left column with a slightly larger fixed gap (replaces the spread) */
+@media(min-width:900px){html:not(.nav-sq) .mhero-l nav.pill{justify-content:center;gap:12px}}
+@media(min-width:900px){
+  html:not(.nav-sq) .mhero-l nav.pill{gap:10px}
+  html.nav-sm:not(.nav-sq) .mhero-l nav.pill{gap:8px}
+  html.nav-xs:not(.nav-sq) .mhero-l nav.pill{gap:5px}
+}
