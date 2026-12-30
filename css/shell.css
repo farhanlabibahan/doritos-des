@@ -668,3 +668,8 @@ html.nav-ni nav.pill .ni{display:none}
 html.nav-sm nav.pill>a,html.nav-sm nav.pill>.dd>button{padding:0 10px;font-size:.83rem}
 html.nav-xs nav.pill>a,html.nav-xs nav.pill>.dd>button{padding:0 8px;font-size:.78rem}
 html.nav-xs nav.pill .ni{width:1em;height:1em}
+
+/* filled (Font Awesome solid) nav icons */
+nav.pill i.ni{font-size:.95em;width:auto;height:auto;line-height:1;display:inline-block}
+html.nav-sm nav.pill i.ni{font-size:.88em}
+html.nav-xs nav.pill i.ni{font-size:.82em}
