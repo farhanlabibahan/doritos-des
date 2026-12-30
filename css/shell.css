@@ -421,3 +421,8 @@ nav.pill .dd ul a,.dd ul a{color:var(--ink)!important}
 .qt small{font-size:.82rem;color:var(--ink2);line-height:1.3}
 html[data-contrast=high] .qt{border-color:#000}
 @media(max-width:559px){.qgrid li:last-child{grid-column:1/-1}.qgrid li:last-child .qt{min-height:120px}}
+
+/* gap between search and language button */
+.mh-row{gap:12px}
+.mh-search input{border-right:1px solid #C9CFC6;border-radius:4px}
+.mh-lang>button{border-radius:4px}
