@@ -1,25 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 300" preserveAspectRatio="xMidYMax meet">
-<defs>
-<pattern id="br" width="40" height="8" patternUnits="userSpaceOnUse"><rect width="40" height="8" fill="none"/><path d="M0 7.5H40" stroke="#fff" stroke-width="1.6" opacity=".55"/><path d="M10 0V7.5M30 0V7.5" stroke="#fff" stroke-width="1.2" opacity=".4"/></pattern>
-<g id="palm" fill="#2E5A43"><path d="M-3 0C-3 -60 2 -110 8 -150L12 -150C6 -110 4 -60 5 0z"/><path d="M10 -150C-10 -158 -38 -150 -58 -128C-34 -140 -14 -143 10 -141z"/><path d="M10 -150C-6 -170 -26 -178 -52 -172C-30 -168 -14 -160 10 -144z"/><path d="M10 -150C20 -172 40 -184 66 -182C46 -174 30 -164 10 -144z"/><path d="M10 -150C32 -156 58 -148 76 -128C54 -140 34 -142 10 -141z"/><path d="M10 -150C16 -170 14 -190 6 -206C2 -188 4 -170 8 -146z"/></g>
-</defs>
-<g fill="#2E5A43">
-<!-- ground -->
-<rect x="0" y="292" width="1400" height="8"/>
-<!-- left low wing with semicircular arches -->
-<path fill-rule="evenodd" d="M150 292V196H430V292H398A24 24 0 0 0 350 292H318A24 24 0 0 0 270 292H238A24 24 0 0 0 190 292H150z M200 214h60v18h-60z M320 214h80v18h-80z"/>
-<!-- centre tower mass with big round opening -->
-<path fill-rule="evenodd" d="M430 292V120H640V92H760V120H970V292H430z M700 206m-62 0a62 62 0 1 0 124 0a62 62 0 1 0-124 0 M482 150h64v26h-64z M854 150h64v26h-64z"/>
-<!-- crown block with small circles -->
-<path fill-rule="evenodd" d="M590 92V58H810V92H590z M650 75m-12 0a12 12 0 1 0 24 0a12 12 0 1 0-24 0 M700 75m-12 0a12 12 0 1 0 24 0a12 12 0 1 0-24 0 M750 75m-12 0a12 12 0 1 0 24 0a12 12 0 1 0-24 0"/>
-<!-- right wing with two circles -->
-<path fill-rule="evenodd" d="M970 292V176H1260V292H970z M1038 232m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0 M1118 232m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0 M1198 232m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0"/>
-<!-- far-right low pavilion -->
-<path fill-rule="evenodd" d="M1260 292V228H1340V292H1260z M1280 250h40v42h-40z"/>
-</g>
-<!-- brick coursing -->
-<g fill="url(#br)"><rect x="150" y="196" width="280" height="96"/><rect x="430" y="120" width="540" height="172"/><rect x="590" y="58" width="220" height="34"/><rect x="970" y="176" width="290" height="116"/></g>
-<use href="#palm" transform="translate(70 292) scale(1.15)"/>
-<use href="#palm" transform="translate(1370 292) scale(.95)"/>
-<use href="#palm" transform="translate(112 292) scale(.7)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 300" preserveAspectRatio="xMinYMax meet" fill="none" stroke="#123F30" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 292H1400" stroke-width="2.5"/>
+<path d="M150 292V196H430V292"/>
+<path d="M150 196H430M150 214H430"/>
+<path d="M190 292V268a24 24 0 0 1 48 0V292M270 292V268a24 24 0 0 1 48 0V292M350 292V268a24 24 0 0 1 48 0V292"/>
+<rect x="200" y="226" width="60" height="18"/><rect x="320" y="226" width="80" height="18"/>
+<path d="M430 292V120H590V92H810V120H970V292"/>
+<path d="M430 120H970M430 138H970"/>
+<rect x="482" y="156" width="64" height="26"/><rect x="854" y="156" width="64" height="26"/>
+<circle cx="700" cy="214" r="64" fill="#9ADBC0" fill-opacity=".38" stroke-width="2.4"/>
+<path d="M590 92V58H810V92"/><path d="M590 58H810"/>
+<circle cx="650" cy="75" r="12" fill="#9ADBC0" fill-opacity=".55"/><circle cx="700" cy="75" r="12" fill="#9ADBC0" fill-opacity=".55"/><circle cx="750" cy="75" r="12" fill="#9ADBC0" fill-opacity=".55"/>
+<path d="M970 292V176H1260V292"/><path d="M970 176H1260M970 194H1260"/>
+<circle cx="1038" cy="238" r="30"/><circle cx="1118" cy="238" r="30"/><circle cx="1198" cy="238" r="30"/>
+<path d="M1260 292V228H1340V292"/><path d="M1280 292V254a20 20 0 0 1 40 0V292"/>
+<g stroke-width="1" opacity=".45"><path d="M440 250H640M760 250H960M440 268H640M760 268H960M980 206H1260M160 206H420"/></g>
+<g stroke-width="2"><path d="M80 292C78 240 84 190 92 140"/><path d="M92 140C70 130 44 134 26 152M92 140C80 120 60 112 36 114M92 140C106 120 126 114 148 118M92 140C112 138 134 146 148 166M92 140C96 122 94 106 88 92"/>
+<path d="M1376 292C1374 250 1378 210 1384 172"/><path d="M1384 172C1366 164 1344 168 1330 182M1384 172C1374 156 1358 150 1340 152M1384 172C1396 156 1412 152 1430 156M1384 172C1398 172 1416 180 1428 196"/></g>
 </svg>

@@ -54,7 +54,13 @@
   function hover(){const box=$('.mhero-r');if(!box)return;
     ['mouseenter','focusin'].forEach(e=>box.addEventListener(e,()=>hold=true));
     ['mouseleave','focusout'].forEach(e=>box.addEventListener(e,()=>hold=false));}
-  document.addEventListener('DOMContentLoaded',()=>setTimeout(()=>{
+  function reveal(){
+    const els=document.querySelectorAll('main>.band .sh,main>.band .nh,main>.band .qgrid>li,main>.band .card,main>.band .find,main>.band .strip,main>.band .nl li');
+    if(!('IntersectionObserver' in window)){return}
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%7)*55+'ms';io.observe(el)});
+  }
+  document.addEventListener('DOMContentLoaded',()=>setTimeout(()=>{reveal();
     langMenu();acc();parallax();slider();hover();start();
     new MutationObserver(slider).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   },0));
