@@ -284,3 +284,18 @@ footer.cf{margin-top:0}
 @media(max-width:899px){.mh-title{font-size:1.15rem}.mhero{padding-top:16px}}
 .sl-ctl{right:84px}
 @media(max-width:899px){.sl-ctl{right:8px;left:8px}.mh-title{font-size:1.25rem}}
+
+/* v3.4: government line in header, accessibility button top-right, off-white hero, control-free carousel */
+.mh-title{display:flex;flex-direction:column;gap:2px}
+.mh-title small{font-size:.74rem;font-weight:500;color:var(--ink2);letter-spacing:.01em;line-height:1.2}
+.mh-title span{font-size:1.45rem}
+.mh{padding-right:92px}
+.mh-acc{top:10px;right:16px;transform:none}
+.mh-acc>.mi{width:48px;height:48px}
+.mh-acc>.mi .c{width:38px;height:38px}
+.ap{top:calc(100% + 8px);right:0;transform:none}
+@media(max-width:899px){.mh{padding-right:68px}.mh-acc{top:8px;right:8px;bottom:auto}.ap{top:calc(100% + 8px);bottom:auto;width:250px}.mh-title span{font-size:1.2rem}.mh-title small{font-size:.66rem}}
+.mhero{background:#FCFBF8}
+.mhero-r{background:#FCFBF8}
+.gb-bg{opacity:.06}
+.slide .cap{padding-bottom:30px}
