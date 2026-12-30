@@ -646,3 +646,5 @@ html.nav-sq .mh-burger{border-width:1px}
 @media(min-width:900px){.mhero-l{padding-top:40px!important}}
 @media(max-width:899px){.mhero-l{padding-top:24px!important}}
 html.nav-sq .mhero-l{padding-top:40px}
+/* v4.8: pills span the full left column, spacing distributed evenly */
+@media(min-width:900px){html:not(.nav-sq) .mhero-l nav.pill{justify-content:space-between;gap:6px}}
