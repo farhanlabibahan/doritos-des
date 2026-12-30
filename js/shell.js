@@ -2,7 +2,7 @@
 (function(){
   const $=(s,r=document)=>r.querySelector(s);
   function langMenu(){
-    const box=$('#lg'),btn=$('#lt');if(!box)return;
+    const box=$('#lg'),btn=$('#lt');if(!box||!btn)return;
     const set=o=>{box.classList.toggle('open',o);btn.setAttribute('aria-expanded',o)};
     btn.addEventListener('click',e=>{e.stopPropagation();set(!box.classList.contains('open'))});
     box.querySelectorAll('.mh-lm button').forEach(b=>b.addEventListener('click',()=>set(false)));

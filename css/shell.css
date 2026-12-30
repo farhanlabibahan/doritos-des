@@ -629,3 +629,16 @@ nav.pill .dd ul a:hover,.dd ul a:hover{background:var(--brand)!important;color:#
 .ap li button:hover svg{transform:none}
 html.nav-sq nav.pill>a:hover,html.nav-sq nav.pill>.dd>button:hover{background:var(--brand);color:#fff}
 nav.pill>a:focus-visible,nav.pill>.dd>button:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+
+
+/* ===== v4.6: thin 1px outlines (as pmo.gov.my); BN | EN as a pivot switch ===== */
+nav.pill>a,nav.pill>.dd>button{border-width:1px}
+nav.pill>a[aria-current=page],nav.pill>.dd>button[aria-current=page]{border-width:1px}
+.mh-search input{border-width:1px}
+.mh-acc .a-tog{border-width:1px}
+html.nav-sq .mh-burger{border-width:1px}
+.mh-lang.seg{display:inline-flex;align-items:stretch;min-height:44px;padding:3px;border:1px solid var(--brand);border-radius:999px;background:#fff;gap:2px;position:relative}
+.mh-lang.seg button{min-height:0;min-width:56px;padding:0 14px;border-radius:999px;background:transparent;color:var(--brand);font-weight:500;font-size:.85rem;text-transform:none;display:inline-flex;align-items:center;justify-content:center;transition:background-color .3s var(--ease2),color .3s var(--ease2)}
+.mh-lang.seg button[aria-pressed=true]{background:var(--brand);color:#fff;font-weight:600}
+.mh-lang.seg button[aria-pressed=false]:hover{background:var(--mint-soft);color:var(--brand)}
+.mh-lang.seg button:focus-visible{outline:3px solid var(--mint);outline-offset:1px}
