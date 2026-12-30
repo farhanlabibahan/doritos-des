@@ -7,26 +7,33 @@
 <title>সেবা ও তথ্য — প্রধানমন্ত্রীর কার্যালয়</title>
 <link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/home.css?v=33">
+<link rel="stylesheet" href="css/shell.css?v=2">
 <script src="js/lucide.min.js"></script>
 </head>
 <body data-page="services" class="page">
 <a class="skip" href="#main" data-en="Skip to content">মূল অংশে যান</a>
-<header class="top"><div class="wrap">
-  <div class="head">
-    <a class="brand" href="index.html" aria-label="প্রধানমন্ত্রীর কার্যালয়">
-      <img src="img/pm-emblem.svg" alt="">
-      <span><span class="gov" data-en="Government of the People’s Republic of Bangladesh">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
-      <span class="name" style="display:block" data-en="Prime Minister’s Office">প্রধানমন্ত্রীর কার্যালয়</span>
-      <span class="sub" data-en="Serving every citizen">প্রতিটি নাগরিকের সেবায়</span></span>
-    </a>
-    <div class="right">
-      <div class="lang" role="group" aria-label="Language"><button id="lbn" aria-pressed="true">বাংলা</button><span class="sep"></span><button id="len" aria-pressed="false">English</button></div>
-      <div class="a11y" role="toolbar" aria-label="Accessibility">
-        <button id="fsm" aria-label="Smaller text">A−</button><button id="fbg" aria-label="Larger text" style="font-size:1.15rem">A+</button>
-        <button id="hc" aria-pressed="false" aria-label="High contrast"><i data-lucide="contrast"></i></button>
+<header class="mh">
+  <div class="mh-grid">
+    <div class="mh-brand">
+      <a href="index.html" class="mh-logo" aria-label="প্রধানমন্ত্রীর কার্যালয়"><img src="img/pm-emblem.svg" alt=""></a>
+      <a href="index.html" class="mh-title"><span data-en="Prime Minister’s Office of Bangladesh">প্রধানমন্ত্রীর কার্যালয়, বাংলাদেশ</span><br><span data-en="Official Website">সরকারি ওয়েবসাইট</span></a>
+      <button class="mh-burger" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i data-lucide="menu"></i></button>
+    </div>
+    <div class="mh-bldg" aria-hidden="true"></div>
+    <div class="mh-right">
+      <div class="mh-row">
+        <form class="mh-search" role="search" action="services.html"><label class="sr" for="hq" data-en="Search">অনুসন্ধান</label><input id="hq" name="q" type="search" placeholder="অনুসন্ধান…" data-en-ph="Search…"><button type="submit" aria-label="Search"><i data-lucide="search"></i></button></form>
+        <div class="mh-lang" id="lg"><button type="button" id="lt" aria-haspopup="true" aria-expanded="false"><span id="ltl">বাংলা</span><i data-lucide="chevron-down"></i></button>
+          <div class="mh-lm" role="group" aria-label="Language"><button id="lbn" aria-pressed="true">বাংলা</button><button id="len" aria-pressed="false">English</button></div></div>
       </div>
-      <a class="call" href="tel:333" aria-label="Helpline 333"><i data-lucide="phone-call"></i><em>৩৩৩</em></a>
-      <button class="menu-btn" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i data-lucide="menu"></i></button>
+      <div class="mh-icons" role="toolbar" aria-label="Accessibility and quick links">
+        <button id="fsm" class="mi"><span class="c"><i data-lucide="a-arrow-down"></i></span><span class="l" data-en="Smaller text">ছোট লেখা</span></button>
+        <button id="fbg" class="mi"><span class="c"><i data-lucide="a-arrow-up"></i></span><span class="l" data-en="Larger text">বড় লেখা</span></button>
+        <button id="hc" class="mi" aria-pressed="false"><span class="c"><i data-lucide="contrast"></i></span><span class="l" data-en="Contrast">কনট্রাস্ট</span></button>
+        <a class="mi" href="tel:333"><span class="c"><i data-lucide="phone-call"></i></span><span class="l" data-en="Helpline 333">হেল্পলাইন ৩৩৩</span></a>
+        <a class="mi" href="services.html#help"><span class="c"><i data-lucide="circle-help"></i></span><span class="l" data-en="FAQ">প্রশ্নোত্তর</span></a>
+        <a class="mi" href="services.html#visit"><span class="c"><i data-lucide="mail"></i></span><span class="l" data-en="Contact us">যোগাযোগ</span></a>
+      </div>
     </div>
   </div>
   <nav class="pill" id="nav" aria-label="Main">
@@ -39,7 +46,8 @@
     <a href="services.html#about" data-k="about"><span data-en="About">পরিচিতি</span></a>
     <a href="services.html#visit" data-k="contact"><span data-en="Contact">যোগাযোগ</span></a>
   </nav>
-</div></header>
+</header>
+
 
 <main id="main" class="wrap">
   <div class="crumbs"><a href="index.html" data-en="Home">হোম</a><i data-lucide="chevron-right"></i><span id="crumb" data-en="Services">সেবা</span></div>
@@ -63,21 +71,27 @@
       <div class="cards g3" id="tiles"></div>
       <div class="help-strip">
         <b data-en="Can’t find it? Call us.">খুঁজে পাচ্ছেন না? ফোন করুন।</b>
-        <a class="call" href="tel:333" style="background:var(--green);color:#fff"><i data-lucide="phone-call"></i><em>৩৩৩</em></a>
+        <a class="call" href="tel:333"><i data-lucide="phone-call"></i><em>৩৩৩</em></a>
       </div>
     </section>
   </div>
 </main>
 
 <div class="scene" aria-hidden="true"></div>
-<footer><div class="wrap"><div class="row">
-  <a href="tel:333" data-en="Helpline 333">হেল্পলাইন ৩৩৩</a><a href="tel:999" data-en="Emergency 999">জরুরি ৯৯৯</a>
-  <a href="#" data-en="Accessibility">প্রবেশগম্যতা</a><a href="#" data-en="Privacy">গোপনীয়তা</a><a href="#" data-en="Terms">শর্তাবলী</a>
-  <span class="g" data-en="Government of the People’s Republic of Bangladesh">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
-  <p class="c" data-en="Old Airport Road, Tejgaon, Dhaka-1215. Redesign concept for the A2I UI Design Challenge; content is sample text.">পুরাতন বিমানবন্দর সড়ক, তেজগাঁও, ঢাকা-১২১৫। এটুআই UI ডিজাইন চ্যালেঞ্জের ধারণা; বিষয়বস্তু নমুনা।</p>
-</div></div></footer>
+<footer class="cf">
+  <div class="cf-bar">
+    <div class="cf-soc"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.9 3.9 2.37 7.15 2.22 8.42 2.17 8.8 2.2 12 2.2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-9.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.36 5.78L17.75 3zm-1.08 16.16h1.7L7.4 4.74H5.58l11.09 14.42z"/></svg></a><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42A2.5 2.5 0 0 0 2.42 7.2C2 8.77 2 12 2 12s0 3.23.42 4.81a2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77C22 15.23 22 12 22 12s0-3.23-.42-4.81zM10 15V9l5.2 3L10 15z"/></svg></a></div>
+    <nav class="cf-links" aria-label="Footer">
+      <a href="#" data-en="Privacy Statement">গোপনীয়তা নীতি</a><a href="#" data-en="Terms of Use">ব্যবহারের শর্ত</a><a href="#" data-en="Accessibility">প্রবেশগম্যতা</a><a href="services.html#help" data-en="Help">সহায়তা</a>
+    </nav>
+    <a class="cf-mark" href="index.html"><b data-en="Bangladesh">বাংলাদেশ</b><span data-en="Government of the People’s Republic">গণপ্রজাতন্ত্রী সরকার</span></a>
+  </div>
+  <p class="cf-c" data-en="Prime Minister’s Office, Old Airport Road, Tejgaon, Dhaka-1215. Redesign concept for the A2I UI Design Challenge; content is sample text. Photo: Bangabhaban by Aashaa, CC BY-SA 4.0, Wikimedia Commons.">প্রধানমন্ত্রীর কার্যালয়, পুরাতন বিমানবন্দর সড়ক, তেজগাঁও, ঢাকা-১২১৫। এটুআই UI ডিজাইন চ্যালেঞ্জের ধারণা; বিষয়বস্তু নমুনা। ছবি: বঙ্গভবন, Aashaa, CC BY-SA 4.0, উইকিমিডিয়া কমন্স।</p>
+</footer>
+
 
 <script src="js/app.js"></script>
+<script src="js/shell.js"></script>
 <script>
 let cat='all', sel=null;
 const norm=s=>s.toLowerCase();

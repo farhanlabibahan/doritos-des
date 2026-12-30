@@ -187,7 +187,7 @@ function initShell(){
   const hc=$('#hc'),setHc=on=>{document.documentElement.dataset.contrast=on?'high':'';hc.setAttribute('aria-pressed',on);localStorage.setItem('hc',on?1:'')};
   hc.onclick=()=>setHc(hc.getAttribute('aria-pressed')!=='true');setHc(!!localStorage.getItem('hc'));
   $('#fsm').onclick=()=>setFs(fs-.1);$('#fbg').onclick=()=>setFs(fs+.1);
-  const setLang=l=>{LANG=l;localStorage.setItem('lang',l);$('#lbn').setAttribute('aria-pressed',l==='bn');$('#len').setAttribute('aria-pressed',l==='en');applyStatic();shellRender();window.render&&window.render();icons()};
+  const setLang=l=>{LANG=l;localStorage.setItem('lang',l);$('#lbn').setAttribute('aria-pressed',l==='bn');const ltl=$('#ltl');if(ltl)ltl.textContent=l==='bn'?'বাংলা':'English';$('#len').setAttribute('aria-pressed',l==='en');applyStatic();shellRender();window.render&&window.render();icons()};
   window.setLang=setLang;
   $('#lbn').onclick=()=>setLang('bn');$('#len').onclick=()=>setLang('en');
   const mb=$('#mb'),nav=$('#nav');mb.onclick=()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
