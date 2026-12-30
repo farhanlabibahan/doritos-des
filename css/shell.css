@@ -675,3 +675,6 @@ html.nav-sm nav.pill i.ni{font-size:.88em}
 html.nav-xs nav.pill i.ni{font-size:.82em}
 /* v5: carousel is always exactly half the hero (50%) */
 @media(min-width:900px){.mhero,.mhero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.mhero-l{padding-left:24px!important;padding-right:24px!important}}
+/* v5.1: hero height identical in Bangla and English (desktop) */
+@media(min-width:1200px){.mhero{min-height:650px!important}}
+@media(min-width:900px) and (max-width:1199px){.mhero{min-height:600px!important}}
