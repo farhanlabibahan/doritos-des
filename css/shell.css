@@ -3,7 +3,7 @@
 /* ===== shell v3: off-white + mild sage. Green is an accent (borders, icons, links), never a solid block. =====
    Header + hero follow pmo.gov.my; footer follows pm.gc.ca. Text pairs checked >= 7:1 where body text. */
 :root{
-  --paper:#F7F5EF; --cream:#F7F5EF; --card:#FCFBF7; --line:#DCE2D6;
+  --paper:#FFFFFF; --cream:#FFFFFF; --card:#FFFFFF; --line:#DCE2D6;
   --sage:#7F9F86; --sage-line:#B7C9BA; --sage-soft:#E6EDE3; --mint:#E6EDE3;
   --green:#2E5A43; --green-dk:#234634;
   --ink:#1F2A24; --ink2:#46534B; --dark:#1F2A24;
@@ -319,3 +319,4 @@ footer.cf{margin-top:0}
 .mh-acc>.mi{width:52px;height:52px}
 .mh-acc>.mi .c{width:42px;height:42px}
 @media(max-width:899px){.mh{padding-top:14px;padding-bottom:14px}.mh-logo img{height:54px}.mh-title span{font-size:1.3rem}.mh-title small{font-size:.7rem}.mh-acc{top:14px}}
+body,.b-main,.scene{background:#fff}
