@@ -273,3 +273,14 @@ main>.band:first-child{border-top:1px solid var(--sage-line)}
 footer.cf{margin-top:0}
 @media(max-width:760px){main>.band{padding:30px 0}.sh h2,.nh h2{font-size:1.3rem}.sh p{display:none}.no{width:34px;height:34px}}
 .mhero{border-bottom:1px solid var(--line)}
+
+/* v3.3: bigger bold title, header separated by a sage border, hero starts below it */
+.mh-title{font-size:1.45rem;font-weight:800;text-transform:none;letter-spacing:0;line-height:1.2;color:var(--ink)}
+.mh{border-bottom:3px solid var(--sage);box-shadow:0 6px 14px -10px rgba(31,42,36,.35)}
+.mh-logo img{height:50px}
+.mhero{padding-top:28px;border-top:0}
+.mhero-r{margin-top:0}
+@media(min-width:900px){.mhero{padding:28px 0 0}.mhero-r{margin-right:0}}
+@media(max-width:899px){.mh-title{font-size:1.15rem}.mhero{padding-top:16px}}
+.sl-ctl{right:84px}
+@media(max-width:899px){.sl-ctl{right:8px;left:8px}.mh-title{font-size:1.25rem}}
