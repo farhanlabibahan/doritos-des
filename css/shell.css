@@ -673,3 +673,5 @@ html.nav-xs nav.pill .ni{width:1em;height:1em}
 nav.pill i.ni{font-size:.95em;width:auto;height:auto;line-height:1;display:inline-block}
 html.nav-sm nav.pill i.ni{font-size:.88em}
 html.nav-xs nav.pill i.ni{font-size:.82em}
+/* v5: carousel is always exactly half the hero (50%) */
+@media(min-width:900px){.mhero,.mhero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.mhero-l{padding-left:24px!important;padding-right:24px!important}}
