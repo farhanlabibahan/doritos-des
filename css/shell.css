@@ -299,3 +299,12 @@ footer.cf{margin-top:0}
 .mhero-r{background:#FCFBF8}
 .gb-bg{opacity:.06}
 .slide .cap{padding-bottom:30px}
+
+/* v3.5: header and hero clearly different; carousel fills the whole right half */
+.mh{background:#fff}
+.mhero,.mhero-r{background:#F2EFE6}
+.mhero{padding:0!important;align-items:stretch}
+.mhero-r{height:auto;min-height:0;margin:0;align-self:stretch}
+@media(min-width:900px){.mhero{min-height:500px}.mhero-l{padding-top:36px}}
+@media(max-width:899px){.mhero-r{height:300px}.mhero-l{padding-top:20px}}
+.gb-bg{opacity:.07}
