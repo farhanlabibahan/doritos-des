@@ -1066,3 +1066,34 @@ nav.pill>a.notice-cta .nc-tx small{display:none}
   .mhero-r{background:#fff!important;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 22%),linear-gradient(180deg,transparent 0%,#000 8%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 22%),linear-gradient(180deg,transparent 0%,#000 8%);mask-composite:intersect}
   .mhero-r .pm-por{mix-blend-mode:normal!important;-webkit-mask-image:none!important;mask-image:none!important}
 }
+
+/* v125: hero height follows the window so the quick links are visible on first load */
+@media(min-width:900px){
+  .mhero{height:clamp(400px,calc(100vh - 330px),580px)!important;min-height:0!important}
+  .mhero .mq .qm{width:44px;margin-bottom:6px}
+  .mhero blockquote{font-size:clamp(1.25rem,1.9vw,2rem)!important}
+  .b-quick{padding-top:22px!important;padding-bottom:26px!important}
+  .mhero-r .pm-por{object-position:50% 8%}
+}
+@media(min-width:900px){
+  .mhero{height:clamp(380px,calc(100vh - 372px),560px)!important}
+  .mhero blockquote{font-size:clamp(1.15rem,1.6vw,1.75rem)!important;line-height:1.42!important}
+  .mhero .mq .qm{width:36px}
+  .mhero-l{padding-top:0!important}
+  .mhero .mq .who-sign{margin-top:6px!important}
+  .b-quick .sh{margin-bottom:6px!important}.b-quick .sh h2{font-size:1.6rem!important}
+  .b-quick .qi{width:58px!important;height:58px!important;margin-bottom:6px!important}
+  .b-quick .qi svg{width:26px;height:26px}
+  .b-quick{padding-top:12px!important;padding-bottom:14px!important}
+  .qt b{font-size:.95rem}
+}
+@media(min-width:900px){
+  .mhero{height:clamp(400px,calc(100vh - 335px),560px)!important}
+  .mhero .mq .who-sign{margin-top:-14px!important}
+  .mhero-l{padding-bottom:18px!important;overflow:visible}
+}
+@media(min-width:900px){
+  .mhero .mq{max-width:none!important;width:100%}
+  html[lang=en] .mhero blockquote{font-size:clamp(1rem,1.3vw,1.45rem)!important;line-height:1.4!important}
+  .mhero blockquote{max-width:640px}
+}
