@@ -1231,3 +1231,9 @@ body[data-page=home]::before{transform:translate3d(0,var(--px,0px),0);will-chang
 
 /* v143: quote icon raised above the text's top line */
 @media(min-width:641px){.mhero .mq .qm{margin-top:-14px!important}}
+
+/* v144: quote nudged left, name nudged right */
+@media(min-width:900px){
+  .mhero .mq{transform:translateX(-60px)}
+  .mhero .mq .who{transform:translateX(120px)}
+}
