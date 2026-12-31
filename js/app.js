@@ -192,11 +192,10 @@ function initShell(){
   window.setLang=setLang;
   $('#lbn').onclick=()=>setLang('bn');$('#len').onclick=()=>setLang('en');
   const mb=$('#mb'),nav=$('#nav');mb.onclick=()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
-  const dds=[...document.querySelectorAll('.dd')];
-  const closeAll=(except)=>dds.forEach(d=>{if(d!==except){d.classList.remove('open');const b=d.querySelector('button');if(b)b.setAttribute('aria-expanded',false)}});
-  dds.forEach(d=>{const b=d.querySelector('button');b.onclick=e=>{e.stopPropagation();closeAll(d);const o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)}});
-  document.addEventListener('click',()=>closeAll());
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){const o=dds.find(d=>d.classList.contains('open'));closeAll();if(o)o.querySelector('button').focus()}});
+  const dd=$('#dd'),db=dd.querySelector('button');
+  db.onclick=e=>{e.stopPropagation();const o=dd.classList.toggle('open');db.setAttribute('aria-expanded',o)};
+  document.addEventListener('click',()=>{dd.classList.remove('open');db.setAttribute('aria-expanded',false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){dd.classList.remove('open');db.setAttribute('aria-expanded',false);db.focus()}});
   window.addEventListener('hashchange',setActiveNav);
   setActiveNav();
   setLang(LANG);
