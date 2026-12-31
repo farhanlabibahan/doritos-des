@@ -966,3 +966,6 @@ html[lang=en] .lt h3{text-transform:uppercase}
 
 /* v103: memorial nudged back left a bit (was 110px) */
 @media(min-width:900px){.gb-bg{left:40px!important}}
+
+/* v104: memorial sits a bit lower (its faded base runs 24px past the hero bottom) */
+@media(min-width:900px){.gb-bg{bottom:-24px!important}}
