@@ -8,7 +8,7 @@
 <link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/home.css?v=33">
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.7.2/css/all.css" crossorigin="anonymous">
-<link rel="stylesheet" href="css/shell.css?v=171">
+<link rel="stylesheet" href="css/shell.css?v=173">
 <script src="js/lucide.min.js"></script>
 </head>
 <body data-page="home">
@@ -23,7 +23,7 @@
     </div>
     <div class="mh-right">
       <div class="mh-row">
-        <form class="mh-search" role="search" action="services.html"><label class="sr" for="hq" data-en="Search">অনুসন্ধান</label><input id="hq" name="q" type="search" placeholder="অনুসন্ধান…" data-en-ph="Search…"><button type="submit" aria-label="Search"><i data-lucide="search"></i></button></form>
+        <form class="mh-search" role="search" action="services.html"><label class="sr" for="hq" data-en="Search">অনুসন্ধান</label><input id="hq" name="q" type="search" placeholder="অনুসন্ধান…" data-en-ph="Search…"><button type="button" class="mh-mic" id="hmic" aria-label="Voice search" data-en-label="Voice search"><i data-lucide="mic"></i></button><button type="submit" aria-label="Search"><i data-lucide="search"></i></button></form>
         <div class="mh-lang seg" id="lg" role="group" aria-label="Language"><button type="button" id="lbn" aria-pressed="true">বাংলা</button><button type="button" id="len" aria-pressed="false">EN</button></div>
       </div>
       <div class="mh-acc" id="acc"><button type="button" id="at" class="a-tog" aria-haspopup="true" aria-expanded="false" aria-controls="ap" aria-label="Accessibility tools"><i data-lucide="person-standing"></i></button>
@@ -131,6 +131,7 @@ function render(){
   icons();
 }
 function init(){
+  (function(){const m=document.getElementById('hmic'),i=document.getElementById('hq'),f=document.querySelector('.mh-search');if(m&&i)mic(m,i,()=>f.submit())})();
   initShell();
 }
 </script>

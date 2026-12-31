@@ -1309,3 +1309,16 @@ body[data-page=home]::before{filter:grayscale(1) contrast(1.1)}
 @media(min-width:900px){
   html.nav-wrap .mhero-l nav.pill{flex-wrap:wrap!important;height:auto!important;row-gap:8px;display:flex!important}
 }
+
+/* v172: header search — bold text, mic button for voice input */
+.mh-search input{font-weight:700!important}
+.mh-search input::placeholder{font-weight:700;color:#4b5f57;opacity:1}
+.mh-search .mh-mic{width:44px;height:100%;border:0;background:transparent;color:var(--brand);display:grid;place-items:center;cursor:pointer;flex:none}
+.mh-search .mh-mic:hover{background:var(--mint)}
+.mh-search .mh-mic.live{background:var(--mint);color:#c0392b;animation:micPulse 1.2s ease-in-out infinite}
+@keyframes micPulse{50%{opacity:.55}}
+@media(min-width:900px){.mh-search{width:300px!important}}
+@media(max-width:899px){.mh-search .mh-mic{display:none}.mh-search.open .mh-mic{display:grid}}
+.mh-search .mh-mic{position:absolute!important;right:44px!important;top:0;bottom:0;width:42px!important;height:auto!important}
+.mh-search input{padding-right:94px!important}
+@media(max-width:899px){.mh-search.open .mh-mic{position:static!important;width:44px!important;height:44px!important}}
