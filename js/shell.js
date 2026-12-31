@@ -1,6 +1,17 @@
 /* header language menu + hero news slider (shared shell behaviour) */
 (function(){
   const $=(s,r=document)=>r.querySelector(s);
+
+  function mSearch(){
+    const f=document.querySelector('.mh-search');if(!f||f.dataset.ms)return;f.dataset.ms=1;
+    const b=f.querySelector('button'),i=f.querySelector('input'),mq=matchMedia('(max-width:760px)');
+    const close=()=>{f.classList.remove('open');b.setAttribute('aria-expanded','false')};
+    b.setAttribute('aria-expanded','false');
+    b.addEventListener('click',e=>{if(!mq.matches)return;if(!f.classList.contains('open')){e.preventDefault();f.classList.add('open');b.setAttribute('aria-expanded','true');setTimeout(()=>i.focus(),50)}else if(!i.value.trim()){e.preventDefault();close()}});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&f.classList.contains('open')){close();b.focus()}});
+    document.addEventListener('click',e=>{if(f.classList.contains('open')&&!f.contains(e.target))close()});
+    mq.addEventListener('change',close);
+  }
   function langMenu(){
     const box=$('#lg'),btn=$('#lt');if(!box||!btn)return;
     const set=o=>{box.classList.toggle('open',o);btn.setAttribute('aria-expanded',o)};
@@ -74,7 +85,7 @@
     els.forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%7)*55+'ms';io.observe(el)});
   }
   document.addEventListener('DOMContentLoaded',()=>setTimeout(()=>{reveal();
-    langMenu();acc();fitNav();addEventListener('resize',fitNav);document.fonts&&document.fonts.ready.then(fitNav);new MutationObserver(()=>setTimeout(fitNav,0)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});parallax();slider();hover();start();
+    langMenu();mSearch();acc();fitNav();addEventListener('resize',fitNav);document.fonts&&document.fonts.ready.then(fitNav);new MutationObserver(()=>setTimeout(fitNav,0)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});parallax();slider();hover();start();
     new MutationObserver(slider).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   },0));
 })();

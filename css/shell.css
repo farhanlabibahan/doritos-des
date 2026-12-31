@@ -798,3 +798,16 @@ html.nav-sq .mnav-in{padding:0 12px}
   body.page .help-strip{padding:20px 18px;margin-top:24px}
   .cp-card{padding:20px 16px}
 }
+
+/* v65: phone header, search is only a magnifying-glass button; tap to open the field */
+@media(max-width:760px){
+  .mh-right,.mh-row{position:relative}
+  .mh-row{gap:10px;align-items:center;justify-content:flex-start}
+  .mh-search{flex:none;width:48px;height:48px}
+  .mh-search input{position:absolute;right:0;top:0;width:0;min-width:0;padding:0;border:0;opacity:0;pointer-events:none;transition:width .35s var(--ease),opacity .2s var(--ease2),padding .3s var(--ease)}
+  .mh-search button{position:static;width:48px;height:48px;border:1px solid var(--brand);border-radius:50%;color:var(--brand);background:#fff;z-index:2}
+  .mh-search button:hover,.mh-search.open button{background:var(--brand);color:#fff}
+  .mh-search.open{position:absolute;left:0;right:0;width:auto;z-index:5;background:#fff}
+  .mh-search.open input{position:static;flex:1;width:100%;opacity:1;pointer-events:auto;padding:0 18px;border:1px solid #CBD5CF;border-radius:999px;min-height:48px;margin-right:8px;order:-1}
+  .mh-search.open button{flex:none}
+}
