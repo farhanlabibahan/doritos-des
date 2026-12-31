@@ -1247,3 +1247,11 @@ body[data-page=home]::before{transform:translate3d(0,var(--px,0px),0);will-chang
 @media(max-width:899px){.mhero-p .plate{left:calc(100% - 10px)}}
 @media(max-width:640px){.mhero-p .plate{left:auto;right:-6px;bottom:8px;padding-left:10px!important;background:rgba(255,255,255,.85)!important;border-radius:0 8px 8px 0}.mhero-p .plate b{font-size:1.05rem}.mhero-p .plate span{font-size:.85rem}}
 @media(min-width:900px){.mhero .mq{transform:translateX(-60px)}}
+
+/* v147: name + designation as a letter-style sign-off, right-aligned under the quote */
+.mhero-p .plate{display:none!important}
+.mhero .mq .who{display:block!important;grid-column:2!important;grid-row:2;text-align:right!important;transform:none!important;margin-top:22px!important;padding:0!important}
+.mhero .mq .who b{display:block;font-size:1.3rem}
+.mhero .mq .who b::before{display:none!important}
+.mhero .mq .who span{display:block;font-size:1rem;color:#4b5f57}
+@media(max-width:640px){.mhero .mq .who{grid-column:1!important;grid-row:3}}
