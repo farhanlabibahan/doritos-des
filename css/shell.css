@@ -1140,3 +1140,13 @@ body[data-page=home]::before{transform:translate3d(0,var(--px,0px),0);will-chang
   .mhero-l .who b{font-size:1.25rem;letter-spacing:.01em}
   .mhero-l .who span{font-size:.98rem;letter-spacing:.02em}
 }
+
+/* v132: portrait on plain white, shorter */
+.mhero-p{background:transparent!important;border-radius:0!important}
+.mhero-p img{filter:none!important}
+@media(min-width:900px){
+  .mhero{height:auto!important;min-height:0!important;grid-template-rows:auto!important;align-items:center}
+  .mhero-p{height:460px!important;align-self:end}
+  .mhero-l{min-height:0!important;padding-top:0!important;padding-bottom:0!important}
+}
+@media(max-width:899px){.mhero-p{height:280px!important}}
