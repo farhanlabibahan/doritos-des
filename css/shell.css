@@ -1033,3 +1033,6 @@ nav.pill>a.notice-cta .nc-tx small{display:none}
 .mhero .mq .who-sign{display:block!important;text-align:right!important;margin:18px 0 0!important;padding:0!important;background:none;border:0;max-width:100%}
 .mhero .mq .who-sign b{display:block;font-size:1.25rem;color:var(--brand)}
 .mhero .mq .who-sign span{display:block;font-size:.98rem;color:#4b5f57}
+.mhero .mq .who-sign{margin-top:-8px!important;transform:translateX(-40px)}
+@media(max-width:899px){.mhero .mq .who-sign{transform:none;margin-top:0!important}}
+.mhero .mq .who-sign b::before,.mhero .mq .who-sign::before,.mhero .mq .who-sign::after{display:none!important}
