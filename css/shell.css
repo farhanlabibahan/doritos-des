@@ -1011,3 +1011,9 @@ body[data-page=home]::before{opacity:.3}
 /* v112: memorial artwork removed from the hero */
 .gb-bg{display:none!important}
 body[data-page=home]::before{opacity:.2}
+
+/* v114: pill nav sits in its own row on top of the hero (home) */
+.navbar-top{padding:22px 32px 0;background:transparent}
+.navbar-top .mnav{margin:0;padding:0}
+@media(min-width:900px){.mhero-r{margin-top:0!important;height:100%!important;margin-top:22px!important;height:calc(100% - 22px)!important}.mhero-l{padding-top:20px}}
+@media(max-width:899px){.navbar-top{padding:0}}
