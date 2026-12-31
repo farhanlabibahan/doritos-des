@@ -1373,3 +1373,6 @@ body[data-page=services] .find form .btn{height:46px!important;min-height:46px!i
 @media(max-width:860px){
   body[data-page=services] .find form .inp,body[data-page=services] .find form .inp input,body[data-page=services] .find form .btn{height:44px!important;min-height:44px!important}
 }
+/* v182: contact block keeps its top gap on inner pages (home stays tight) */
+body:not([data-page=home]) .contact-us{padding-top:56px!important}
+@media(max-width:600px){body:not([data-page=home]) .contact-us{padding-top:40px!important}}
