@@ -824,3 +824,10 @@ html.nav-sq .mnav-in{padding:0 12px}
 /* v68: accessibility tab sits lower on the right edge (below the header line) */
 .mh-acc{top:132px}
 @media(max-width:899px){.mh-acc{top:156px}}
+
+/* v69: phone header, hamburger, magnifier and EN/বাংলা all sit on the right */
+@media(max-width:899px){.mh{padding-right:16px}}
+@media(max-width:760px){
+  .mh-brand .mh-burger,.mh-burger{margin-left:auto}
+  .mh-row{justify-content:flex-end}
+}
