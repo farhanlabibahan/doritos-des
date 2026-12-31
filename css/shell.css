@@ -811,3 +811,12 @@ html.nav-sq .mnav-in{padding:0 12px}
   .mh-search.open input{position:static;flex:1;width:100%;opacity:1;pointer-events:auto;padding:0 18px;border:1px solid #CBD5CF;border-radius:999px;min-height:48px;margin-right:8px;order:-1}
   .mh-search.open button{flex:none}
 }
+
+/* v66: phone, the BN/EN pivot collapses to ONE button that shows the language you can switch to */
+@media(max-width:760px){
+  .mh-lang.seg{padding:0;gap:0;min-height:48px;border:1px solid var(--brand);border-radius:999px;background:#fff}
+  .mh-lang.seg button[aria-pressed=true]{display:none}
+  .mh-lang.seg button[aria-pressed=false]{min-width:64px;min-height:46px;padding:0 20px;background:#fff;color:var(--brand);font-weight:600;font-size:.9rem;border-radius:999px}
+  .mh-lang.seg button[aria-pressed=false]:hover,.mh-lang.seg button[aria-pressed=false]:active{background:var(--brand);color:#fff}
+}
+@media(max-width:760px){html[lang=en] .mh-title span{font-size:1.02rem;line-height:1.2;letter-spacing:.01em}html[lang=en] .mh-title small{font-size:.6rem}}
