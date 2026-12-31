@@ -760,3 +760,10 @@ footer.cf .cf-bar{min-height:72px}
 .b-find .find .btn{background:var(--brand);color:#fff;border:1px solid var(--brand);border-radius:999px;min-height:52px;padding:0 34px;font-weight:500}
 .b-find .find .btn:hover{background:#0B2D22;color:#fff}
 @media(max-width:760px){.b-find .find{padding:18px 16px}}
+
+/* v60: menu pills sit the same distance below the header as on the home page (40px) */
+.mnav{border-bottom:0}
+.mnav-in{padding:40px 32px 24px}
+html.nav-sq .mnav-in,.mnav-in{--x:0}
+@media(max-width:899px){.mnav-in{padding:0 12px}}
+html.nav-sq .mnav-in{padding:0 12px}
