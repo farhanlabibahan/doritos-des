@@ -972,3 +972,9 @@ html[lang=en] .lt h3{text-transform:uppercase}
 
 /* v105: more fade, a touch lower (fade reaches near-zero at the hero's bottom edge) */
 @media(min-width:900px){.gb-bg{bottom:-36px!important}}
+
+/* v106: PM profile photo beside the name */
+.who-av{display:flex!important;align-items:center;gap:16px}
+.who-av p{margin:0}.who-av b,.who-av span{display:block}
+.who-av .av{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 12%;border:3px solid #fff;box-shadow:0 0 0 2px var(--accent);flex:none;background:var(--mint)}
+.who-av b::before,.who-av::before{display:none!important}
