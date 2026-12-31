@@ -1106,3 +1106,7 @@ nav.pill>a.notice-cta,.notice-cta{box-shadow:none!important}
 .notice-cta .nc-ic{background:transparent!important;color:#fff!important}
 .notice-cta .nc-dot{display:none!important}
 nav.pill>a.notice-cta{padding:3px 16px 3px 8px}
+
+/* v126: Notice button spacing — bell snug to the text, even padding */
+nav.pill>a.notice-cta{padding:0 18px!important;gap:8px!important;min-height:42px}
+nav.pill>a.notice-cta .nc-ic{width:auto!important;height:auto!important;font-size:1rem}
