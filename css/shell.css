@@ -694,3 +694,14 @@ html:not(.nav-sq):not(.nav-xs) .mhero-l nav.pill>a,html:not(.nav-sq):not(.nav-xs
 html:not(.nav-sq):not(.nav-xs) nav.pill>a[aria-current=page],html:not(.nav-sq):not(.nav-xs) nav.pill>.dd>button[aria-current=page],
 html:not(.nav-sq):not(.nav-xs) .mh nav.pill>a[aria-current=page],html:not(.nav-sq):not(.nav-xs) .mh nav.pill>.dd>button[aria-current=page]{font-weight:600}
 html:not(.nav-sq) .mh nav.pill{gap:5px}
+
+/* ===== v52: menu bar sits BELOW the header (inner pages), not inside it ===== */
+.mnav{background:#fff;border-bottom:1px solid var(--line)}
+.mnav-in{max-width:1400px;margin:0 auto;padding:12px 32px}
+.mnav nav.pill{margin:0!important}
+.mnav nav.pill>a,.mnav nav.pill>.dd>button{background:#fff}
+html:not(.nav-sq) .mnav nav.pill{justify-content:center}
+html.nav-sq .mnav{border:0}
+html.nav-sq .mnav-in{padding:0 12px}
+html.nav-sq .mnav nav.pill.open{margin:0 0 14px!important;padding-top:12px;border-top:1px solid var(--line)}
+@media(max-width:899px){.mnav-in{padding:0 12px}}
