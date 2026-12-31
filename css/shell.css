@@ -1053,3 +1053,9 @@ nav.pill>a.notice-cta .nc-tx small{display:none}
 @media(min-width:900px){
   .mhero-r{-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 45%),linear-gradient(180deg,transparent 0%,#000 14%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 45%),linear-gradient(180deg,transparent 0%,#000 14%);mask-composite:intersect}
 }
+
+/* v123: portrait fully clean — no blend, no mask over the face or shoulders; only the empty background at the far left is feathered */
+@media(min-width:900px){
+  .mhero-r{-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 16%),linear-gradient(180deg,transparent 0%,#000 8%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 16%),linear-gradient(180deg,transparent 0%,#000 8%);mask-composite:intersect}
+  .mhero-r .pm-por{-webkit-mask-image:none!important;mask-image:none!important;mix-blend-mode:normal!important;filter:none!important}
+}
