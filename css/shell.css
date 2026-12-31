@@ -901,3 +901,9 @@ html[lang=en] .lt h3{text-transform:uppercase}
 .lt-pin svg{width:15px;height:15px}
 .lt li:nth-child(odd) .lt-pin{right:-50px}
 @media(max-width:860px){.lt:before{left:15px}.lt-pin,.lt li:nth-child(odd) .lt-pin,.lt li:nth-child(even) .lt-pin{left:-43px;width:26px;height:26px}}
+
+/* v79: phone, no centre line / pins; cards fill the width */
+@media(max-width:860px){
+  .lt{padding-left:0}
+  .lt:before,.lt-pin{display:none!important}
+}
