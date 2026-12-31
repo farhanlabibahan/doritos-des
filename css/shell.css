@@ -820,3 +820,7 @@ html.nav-sq .mnav-in{padding:0 12px}
   .mh-lang.seg button[aria-pressed=false]:hover,.mh-lang.seg button[aria-pressed=false]:active{background:var(--brand);color:#fff}
 }
 @media(max-width:760px){html[lang=en] .mh-title span{font-size:1.02rem;line-height:1.2;letter-spacing:.01em}html[lang=en] .mh-title small{font-size:.6rem}}
+
+/* v68: accessibility tab sits lower on the right edge (below the header line) */
+.mh-acc{top:132px}
+@media(max-width:899px){.mh-acc{top:156px}}
