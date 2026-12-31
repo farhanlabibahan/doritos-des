@@ -947,3 +947,6 @@ html[lang=en] .lt h3{text-transform:uppercase}
 
 /* v95: hero photo left radius = notice cards (10px) */
 @media(min-width:900px){.mhero-r,.mhero-r #slides,.mhero-r .slide{border-radius:10px 0 0 10px}}
+
+/* v96: no line under the hero */
+.mhero{border-bottom:0!important;box-shadow:none!important}
