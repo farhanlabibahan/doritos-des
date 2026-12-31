@@ -1328,3 +1328,10 @@ body[data-page=home]::before{filter:grayscale(1) contrast(1.1)}
 /* v175: tighter gap above সর্বশেষ */
 @media(min-width:861px){.b-main{padding-bottom:36px!important}.b-not{padding-top:36px!important}}
 @media(max-width:860px){.b-main{padding-bottom:24px!important}.b-not{padding-top:24px!important}}
+
+/* v176: যোগাযোগ heading styled like the other section headings; top space removed */
+.contact-us{padding-top:8px!important;background:transparent}
+.contact-us h2{font-family:var(--f-ui)!important;font-weight:700!important;text-transform:none!important;letter-spacing:0!important;font-size:clamp(1.9rem,3vw,2.6rem)!important;color:var(--brand);padding-bottom:18px;margin:0 0 32px!important}
+html[lang=en] .contact-us h2{text-transform:uppercase!important;letter-spacing:.02em!important}
+.b-not{padding-bottom:24px!important}
+@media(max-width:600px){.contact-us{padding-top:4px!important}.contact-us h2{margin-bottom:24px!important}}
