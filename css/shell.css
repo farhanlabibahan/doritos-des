@@ -831,3 +831,30 @@ html.nav-sq .mnav-in{padding:0 12px}
   .mh-brand .mh-burger,.mh-burger{margin-left:auto}
   .mh-row{justify-content:flex-end}
 }
+
+/* v70: phone header in ONE line: logo + title on the left; EN, magnifier, hamburger on the right */
+@media(max-width:760px){
+  .mh{padding:10px 16px}
+  .mh-grid{display:flex!important;align-items:center;gap:6px;flex-wrap:nowrap}
+  .mh-brand,.mh-right,.mh-row{display:contents}
+  .mh-logo{order:1;flex:none}.mh-logo img{height:46px;width:auto}
+  .mh-title{order:2;flex:1 1 auto;min-width:0;margin-left:6px}
+  .mh-title small{font-size:.58rem;line-height:1.2}
+  .mh-title span{font-size:1.02rem;line-height:1.2}
+  .mh-lang{order:3;flex:none}
+  .mh-search{order:4;flex:none;width:44px;height:44px}
+  .mh-burger{order:5;flex:none;margin-left:0;width:44px;height:44px;border:0;background:transparent}
+  .mh-search button{width:44px;height:44px;border:0;background:transparent;color:var(--brand)}
+  .mh-search button:hover,.mh-search.open button{background:var(--mint-soft);color:var(--brand)}
+  .mh-lang.seg{min-height:44px}
+  .mh-lang.seg button[aria-pressed=false]{min-width:52px;min-height:42px;padding:0 14px;font-size:.85rem}
+  .mh-search.open{position:absolute;left:16px;right:16px;top:50%;transform:translateY(-50%);width:auto;height:48px;background:#fff;z-index:6}
+  .mh-search.open button{border:1px solid var(--brand);border-radius:50%}
+  html[lang=en] .mh-title span{font-size:.95rem}
+}
+
+/* v71: phone, smaller hero quote */
+@media(max-width:760px){
+  .mhero blockquote{font-size:1.25rem!important;line-height:1.5!important;letter-spacing:0}
+  html[lang=en] .mhero blockquote{font-size:1.12rem!important;line-height:1.4!important}
+}
