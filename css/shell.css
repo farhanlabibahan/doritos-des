@@ -933,3 +933,11 @@ html[lang=en] .lt h3{text-transform:uppercase}
 
 /* v91: hero photo starts 40px below the header (aligned with the menu pills), same bottom edge */
 @media(min-width:900px){.mhero-r{margin-top:40px;height:calc(100% - 40px)}}
+
+/* v92: slight rounding on the hero photo */
+@media(min-width:900px){.mhero-r{border-radius:14px;overflow:hidden}.mhero-r #slides,.mhero-r .slide{border-radius:14px}}
+
+/* v93: no underline on the hero photo caption when hovering; zoom grows from the top so the Kalima plaque in slide 1 is never cut */
+.slide:hover .cap h2,.slide:hover .cap,.slide:focus-visible .cap h2{text-decoration:none!important}
+.slide,.slide:hover{text-decoration:none}
+.slide img{transform-origin:50% 0}

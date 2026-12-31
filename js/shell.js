@@ -45,7 +45,7 @@
     addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();
   }
   const SL=[
-   ['img/slides/s1.jpg','50% 45%','৩০ নভেম্বর ২০২৬','30 Nov 2026','মন্ত্রিপরিষদ বৈঠকে প্রধানমন্ত্রীর সভাপতিত্ব','Prime Minister presides over the cabinet meeting'],
+   ['img/slides/s1.jpg','50% 0%','৩০ নভেম্বর ২০২৬','30 Nov 2026','মন্ত্রিপরিষদ বৈঠকে প্রধানমন্ত্রীর সভাপতিত্ব','Prime Minister presides over the cabinet meeting'],
    ['img/slides/s2.jpg','40% 60%','২৬ নভেম্বর ২০২৬','26 Nov 2026','মালয়েশিয়াগামী কর্মীদের সঙ্গে প্রধানমন্ত্রী','Prime Minister with Malaysia-bound workers'],
    ['img/slides/s3.jpg','50% 55%','২৪ নভেম্বর ২০২৬','24 Nov 2026','যৌথ সামরিক মহড়ার অংশগ্রহণকারীদের সঙ্গে','With participants of the joint military exercise'],
    ['img/slides/s4.jpg','45% 40%','১৬ নভেম্বর ২০২৬','16 Nov 2026','শিক্ষক ও শিক্ষার্থীদের সঙ্গে প্রধানমন্ত্রী','Prime Minister with teachers and students'],
