@@ -1167,3 +1167,22 @@ body[data-page=home]::before{transform:translate3d(0,var(--px,0px),0);will-chang
 .mhero-p img{padding-bottom:0!important;height:calc(100% + 30px)!important;max-height:none}
 @media(min-width:900px){.navbar-top{padding-bottom:20px}}
 .mhero-p img{height:100%!important;padding-top:28px!important;box-sizing:border-box;margin-bottom:0}
+
+/* v136: full-bleed hero stage — mint band, figure stands on its bottom edge, quote + name on the right */
+.mhero .mq .who{display:block!important}
+.mhero-p .plate{display:none!important}
+.mhero{background:linear-gradient(180deg,#f4faf7 0%,#e3f1ea 100%)!important;border-bottom:4px solid var(--accent)!important}
+.mhero-p{background:transparent!important;border-radius:0!important;margin:0!important;overflow:visible!important}
+.mhero-p:before{content:"";position:absolute;left:50%;bottom:-70px;width:min(460px,90%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 38%,#fff 0%,#e9f5ef 62%,#d3e9dd 100%);transform:translateX(-50%);z-index:0}
+.mhero-p img{padding:0!important;height:100%!important;object-position:50% 100%;filter:drop-shadow(0 10px 18px rgba(18,63,48,.12))!important}
+.mhero .who b{display:block;font-size:1.35rem;color:var(--brand)}
+.mhero .who span{font-size:1rem;color:#4b5f57}
+@media(min-width:900px){
+  .mhero{align-items:end!important;overflow:hidden}
+  .mhero-p{height:500px!important;align-self:end;justify-self:center;width:100%}
+  .mhero-l{align-self:center;padding-top:0!important}
+  .navbar-top{padding-bottom:0}
+  .mhero blockquote{font-size:clamp(1.7rem,2.5vw,2.6rem)!important}
+}
+@media(max-width:899px){.mhero-p{height:340px!important;margin:0!important}.mhero-l{padding-top:24px!important}}
+@media(max-width:899px){.mhero-p{overflow:hidden!important;border-bottom:3px solid var(--accent)}.mhero-p:before{bottom:-120px}}
