@@ -1099,3 +1099,10 @@ nav.pill>a.notice-cta:hover{background:var(--brand)!important;color:#fff!importa
 nav.pill>a.notice-cta .nc-ic{width:34px;height:34px;font-size:.95rem}
 nav.pill>a.notice-cta .nc-tx strong{font-size:.95rem;font-weight:700}
 nav.pill>a.notice-cta .nc-ar{display:none}
+
+/* v125: Notice button — plain deep green, no mint ring/circle, no red dot */
+nav.pill>a.notice-cta,.notice-cta{box-shadow:none!important}
+.notice-cta:hover{box-shadow:none!important}
+.notice-cta .nc-ic{background:transparent!important;color:#fff!important}
+.notice-cta .nc-dot{display:none!important}
+nav.pill>a.notice-cta{padding:3px 16px 3px 8px}
