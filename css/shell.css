@@ -1129,3 +1129,4 @@ body[data-page=home] .b-quick{background:#fff!important;position:relative;z-inde
 /* v137: new cutout (tarekka, background removed) */
 @media(min-width:900px){.mhero-r .pm-por{aspect-ratio:1246/1087!important;object-fit:contain!important;object-position:50% 100%!important}}
 @media(min-width:900px){.mhero-r .pm-por{-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 93%,rgba(0,0,0,.55) 100%)!important;mask-image:linear-gradient(180deg,#000 0%,#000 93%,rgba(0,0,0,.55) 100%)!important}}
+@media(min-width:900px){.mhero-r .pm-por{-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 96%,rgba(0,0,0,.8) 100%)!important;mask-image:linear-gradient(180deg,#000 0%,#000 96%,rgba(0,0,0,.8) 100%)!important}}
