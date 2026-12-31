@@ -1120,3 +1120,9 @@ body[data-page=home] .b-quick{background:#fff!important;position:relative;z-inde
   .mhero-r .pm-por{transform:translateX(-90px)}
   .mhero .mq{transform:translateX(60px)}
 }
+/* v136: background-free cutout portrait */
+@media(min-width:900px){
+  .mhero-r{background:transparent!important}
+  .mhero-r .pm-por{aspect-ratio:1147/1371;object-fit:contain!important;object-position:50% 100%!important;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 84%,transparent 100%)!important;mask-image:linear-gradient(180deg,#000 0%,#000 84%,transparent 100%)!important;transform:translateX(-90px)}
+}
+@media(max-width:899px){.mhero-r{background:transparent!important}.mhero-r .pm-por{object-fit:contain;object-position:50% 100%}}
