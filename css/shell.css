@@ -1356,3 +1356,21 @@ body[data-page=home]::before{transform:translate3d(0,var(--px,0px),0);will-chang
   .wq{background:#fff!important;box-shadow:0 14px 30px -18px rgba(18,63,48,.35)!important;border:1px solid var(--line)}
   .mhero .wq .mq .who{margin-top:14px!important}
 }
+
+/* v160: photo at its original proportions, starting behind the pill row; dark side overlays */
+.mhero:before{height:auto!important;aspect-ratio:940/563;background:url(../img/hero-pm.jpg) center top/100% 100% no-repeat!important}
+.mhero:after{content:"";grid-area:1/1;position:relative;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.45) 14%,rgba(0,0,0,0) 32%,rgba(0,0,0,0) 68%,rgba(0,0,0,.45) 86%,rgba(0,0,0,.78) 100%)}
+.wq{z-index:3}
+@media(min-width:900px){
+  .navbar-top{position:relative;z-index:8;height:80px;padding:22px 0 0!important}
+  .mhero{margin-top:-80px!important}
+  .mhero-p{display:none!important}
+}
+@media(max-width:899px){.mhero:before{height:auto!important;aspect-ratio:940/563;background-size:100% 100%!important;background-position:center top!important}}
+.mhero:after{align-self:stretch;justify-self:stretch;height:100%!important;min-height:100%}
+@media(min-width:900px){
+  .mhero{z-index:0!important;isolation:isolate}
+  .navbar-top{z-index:20!important}
+  .navbar-top .mnav,.navbar-top nav{position:relative;z-index:21}
+}
+.navbar-top nav.pill>a:not(.notice-cta),.navbar-top nav.pill>.dd>button{background:#fff!important;border-color:#fff!important}
