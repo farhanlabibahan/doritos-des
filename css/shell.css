@@ -969,3 +969,6 @@ html[lang=en] .lt h3{text-transform:uppercase}
 
 /* v104: memorial sits a bit lower (its faded base runs 24px past the hero bottom) */
 @media(min-width:900px){.gb-bg{bottom:-24px!important}}
+
+/* v105: more fade, a touch lower (fade reaches near-zero at the hero's bottom edge) */
+@media(min-width:900px){.gb-bg{bottom:-36px!important}}
