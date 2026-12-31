@@ -13,3 +13,8 @@ Redesign of the Prime Minister's Office website for the a2i UI Design Challenge.
 - Carousel photos: Press Information Department, public domain, via Wikimedia Commons
 - Rice plant vector: freesvg.org (public domain)
 - Follows the ICT Division's Digital Service and Web Designing Guideline for Inclusive Accessibility 2022
+
+
+## Image credits
+- Carousel photos: Press Information Department, Bangladesh (public domain), via Wikimedia Commons.
+- Bangabhaban photo: Aashaa, CC BY-SA 4.0, via Wikimedia Commons.

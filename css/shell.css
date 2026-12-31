@@ -742,3 +742,5 @@ html[lang=en] .contact-us address p:nth-child(3){text-transform:uppercase}
 /* v57: emblem sits under the contact heading, never squeezed; footer wordmark removed */
 .cu-logo{display:block;width:64px;height:auto;aspect-ratio:501/607;object-fit:contain;margin:0 auto 14px}
 .contact-us{padding-bottom:56px}
+
+footer.cf .cf-bar{min-height:72px}
