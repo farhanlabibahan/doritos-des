@@ -119,14 +119,14 @@ function list(){const q=norm(document.getElementById('qi').value.trim());
   return SERVICES.filter(s=>(cat==='all'||s.cat===cat)&&(!q||norm(s.bn+s.en+s.dbn+s.den).includes(q)))}
 function cardHTML(s){return `<button class="card open${s.id===sel?' sel':''}" data-id="${s.id}"><i data-lucide="${s.ic}" class="ic"></i><h3>${t(s.bn,s.en)}</h3><p>${t(s.dbn,s.den)}</p><span class="go"><i data-lucide="arrow-right"></i></span></button>`}
 function render(){
-  document.getElementById('cats').innerHTML=CATS.map(c=>`<button class="cat" data-c="${c[0]}" aria-pressed="${cat===c[0]}">${t(c[1],c[2])}<span class="n">${num(c[0]==='all'?SERVICES.length:SERVICES.filter(s=>s.cat===c[0]).length)}</span></button>`).join('');
+  document.getElementById('cats').innerHTML=CATS.filter(c=>c[0]!=='all').map(c=>`<button class="cat" data-c="${c[0]}" aria-pressed="${cat===c[0]}">${t(c[1],c[2])}<span class="n">${num(c[0]==='all'?SERVICES.length:SERVICES.filter(s=>s.cat===c[0]).length)}</span></button>`).join('');
   const L=list(),cc=CATS.find(c=>c[0]===cat),cur=SERVICES.find(s=>s.id===sel);
   document.getElementById('count').textContent=t(`${num(L.length)}টি সেবা`,`${L.length} services`);
   document.getElementById('ptitle').textContent=cur?t(cur.bn,cur.en):(cat==='all'?t('সেবা ও তথ্য','Services and information'):t(cc[1],cc[2]));
   document.getElementById('crumb').textContent=cur?t(cur.bn,cur.en):t(cc[1],cc[2]);
   document.title=document.getElementById('ptitle').textContent+' — '+t('প্রধানমন্ত্রীর কার্যালয়','Prime Minister’s Office');
   document.getElementById('tiles').innerHTML=L.length?L.map(cardHTML).join(''):`<p class="empty">${t('কিছু পাওয়া যায়নি। অন্য শব্দে চেষ্টা করুন বা ৩৩৩ এ ফোন করুন।','Nothing found. Try another word or call 333.')}</p>`;
-  $$('.cat').forEach(b=>b.onclick=()=>{cat=b.dataset.c;sel=null;history.replaceState(null,'','#'+cat);render()});
+  $$('.cat').forEach(b=>b.onclick=()=>{cat=(cat===b.dataset.c)?'all':b.dataset.c;sel=null;history.replaceState(null,'','#'+cat);render()});
   $$('.open').forEach(b=>b.onclick=()=>{sel=b.dataset.id;history.replaceState(null,'','#'+sel);render();document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'nearest'})});
   drawDetail();icons();setActiveNav();
 }

@@ -1394,3 +1394,12 @@ body:not([data-page=home]) .contact-us{padding-top:56px!important}
   body[data-page=services] .mnav nav.pill>.dd>button{width:auto!important}
   body[data-page=services] .mnav nav.pill>a,body[data-page=services] .mnav nav.pill>.dd>button{padding:0 22px!important}
 }
+
+/* v186: Services menu — exactly the same size and spacing as the Home pills */
+@media(min-width:900px){
+  body[data-page=services] .mnav-in{padding:16px 32px 4px!important}
+  body[data-page=services] .mnav nav.pill{display:flex!important;justify-content:flex-start!important;width:auto!important;gap:10px!important}
+  body[data-page=services] .mnav nav.pill>a,body[data-page=services] .mnav nav.pill>.dd{flex:0 0 auto!important}
+  body[data-page=services] .mnav nav.pill>.dd>button{width:auto!important}
+  body[data-page=services] .mnav nav.pill>a,body[data-page=services] .mnav nav.pill>.dd>button{padding:0 16px!important;gap:8px!important;font-size:1.02rem!important;font-weight:700!important;min-height:48px!important;height:48px}
+}
