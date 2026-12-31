@@ -724,3 +724,12 @@ html.nav-sq .mnav-in{padding:0 12px}
 .cu-l a:hover{color:var(--brand);text-decoration:underline;text-underline-offset:4px}
 html[lang=en] .contact-us address p:nth-child(3){text-transform:uppercase}
 @media(max-width:600px){.contact-us{padding:40px 16px 28px}}
+
+/* v55: footer base line = gov logo + name, then the credits; paddy scene removed */
+.scene{display:none!important}
+.cf-c{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;padding:22px 28px 26px}
+.cf-gov{display:inline-flex;align-items:center;gap:14px;text-align:left}
+.cf-gov img{width:52px;height:52px;border-radius:50%;background:#fff;padding:4px;flex:none}
+.cf-gov b{display:block;font-family:var(--f-ui);font-weight:600;font-size:1.05rem;color:#fff;line-height:1.3}
+.cf-gov em{display:block;font-style:normal;font-size:.9rem;color:#D5DCD6;margin-top:2px}
+.cf-c p{margin:0;font-size:.8rem;color:#C9D2CB;max-width:60em}
