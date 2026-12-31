@@ -89,3 +89,8 @@
     new MutationObserver(slider).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   },0));
 })();
+
+/* parallax: background drifts at ~7% of scroll speed */
+(function(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;let t=false;
+ const upd=()=>{t=false;const y=Math.min(window.scrollY*-0.07,0);document.documentElement.style.setProperty('--px',Math.max(y,-260).toFixed(1)+'px')};
+ addEventListener('scroll',()=>{if(!t){t=true;requestAnimationFrame(upd)}},{passive:true});upd()})();
