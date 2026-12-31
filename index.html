@@ -8,7 +8,7 @@
 <link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/home.css?v=33">
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.7.2/css/all.css" crossorigin="anonymous">
-<link rel="stylesheet" href="css/shell.css?v=75">
+<link rel="stylesheet" href="css/shell.css?v=77">
 <script src="js/lucide.min.js"></script>
 </head>
 <body data-page="home">
@@ -95,9 +95,10 @@
   </section>
 </div></div>
 <div class="band b-not" id="s4"><div class="wrap">
-  <section class="notices" aria-labelledby="nt">
-    <div class="nh"><span class="no">৪</span><h2 id="nt"><i data-lucide="bell"></i><span data-en="Notices">নোটিশ</span></h2><a href="services.html#notice"><span data-en="View all">সব দেখুন</span><i data-lucide="arrow-right"></i></a></div>
-    <ul class="nl" id="nl"></ul>
+  <section class="latest" aria-labelledby="nt">
+    <h2 id="nt" class="lt-h" data-en="Latest">সর্বশেষ</h2>
+    <ol class="lt" id="lt"></ol>
+    <a class="lt-all" href="services.html#news"><span data-en="View all">সব দেখুন</span><i data-lucide="arrow-right"></i></a>
   </section>
 </div></div>
 </main>
@@ -129,7 +130,9 @@
 <script src="js/shell.js"></script>
 <script>
 function render(){
-  document.getElementById('nl').innerHTML=NOTICES.map((n,i)=>`<li><a href="notice.html?type=notice&id=${i}"><i data-lucide="file-text" class="di"></i><span>${t(n[4],n[5])}</span><time>${n[0]} ${n[1]}, ${num(2026)}</time><i data-lucide="arrow-right" class="ar"></i></a></li>`).join('');
+  const bd=s=>+String(s).replace(/[০-৯]/g,c=>'০১২৩৪৫৬৭৮৯'.indexOf(c));
+  const items=[...NEWS.map((n,i)=>({n,i,k:'news'})),...NOTICES.map((n,i)=>({n,i,k:'notice'}))].sort((a,b)=>bd(b.n[0])-bd(a.n[0])).slice(0,6);
+  document.getElementById('lt').innerHTML=items.map(o=>{const n=o.n;return `<li><a href="notice.html?type=${o.k}&id=${o.i}"><span class="lt-pin" aria-hidden="true"><i data-lucide="newspaper"></i></span><article class="lt-c"><time>${n[0]} ${n[1]} ${num(2026)}</time><h3>${t(n[4],n[5])}</h3><span class="lt-tag">${t(n[2],n[3])}</span></article></a></li>`}).join('');
   icons();
 }
 function init(){
