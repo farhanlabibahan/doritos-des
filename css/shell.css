@@ -1120,3 +1120,23 @@ body[data-page=home]::before{transform:translate3d(0,var(--px,0px),0);will-chang
 
 /* v129: hero photo starts flush at the top of the hero (no gap above it) */
 @media(min-width:900px){.mhero-r{margin-top:0!important;height:100%!important}}
+
+/* v130: hero = official portrait on the left, quote on the right (carousel retired) */
+.mhero-p{margin:0;position:relative;overflow:hidden;background:linear-gradient(180deg,#dcefe6 0%,#c4e3d4 55%,#a8d6c0 100%);display:flex;align-items:flex-end;justify-content:center;min-height:0}
+.mhero-p:after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgba(18,63,48,0) 0%,rgba(18,63,48,.0) 100%);pointer-events:none}
+.mhero-p img{display:block;width:100%;height:100%;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 18px 24px rgba(18,63,48,.18))}
+@media(min-width:900px){
+  .mhero{grid-template-columns:minmax(0,5fr) minmax(0,7fr)!important}
+  .mhero-p{grid-column:1;grid-row:1;border-radius:0 14px 14px 0;height:100%}
+  .mhero-l{grid-column:2;grid-row:1;padding-left:64px!important;padding-right:64px!important;display:flex;align-items:center}
+  .mhero-l .mq{width:100%}
+}
+@media(max-width:899px){
+  .mhero-p{order:-1;height:340px;border-radius:0}
+  .mhero-l{order:1}
+}
+@media(min-width:900px){
+  .navbar-top{padding-bottom:16px}
+  .mhero-l .who b{font-size:1.25rem;letter-spacing:.01em}
+  .mhero-l .who span{font-size:.98rem;letter-spacing:.02em}
+}
