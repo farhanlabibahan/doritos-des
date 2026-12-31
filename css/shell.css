@@ -956,3 +956,6 @@ html[lang=en] .lt h3{text-transform:uppercase}
 @media(min-width:900px){.gb-bg{left:0!important;right:auto!important;bottom:0!important;width:50%!important;height:auto!important;aspect-ratio:3/1;background-position:center bottom!important}}
 @media(max-width:899px){.gb-bg{display:block!important;left:0!important;right:0!important;bottom:0!important;width:100%!important;height:130px!important;background-position:center bottom!important}}
 @media(max-width:899px){.gb-bg{display:none!important}}
+
+/* v99: memorial artwork cropped from the bottom and faded out smoothly */
+@media(min-width:900px){.gb-bg{background:url(../img/martyrs-memorial-faded.webp) center bottom/100% auto no-repeat!important;left:-30px!important;width:calc(100% + 60px)!important;max-width:820px;height:auto!important;aspect-ratio:1920/473;bottom:0!important}}
