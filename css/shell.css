@@ -916,3 +916,6 @@ html[lang=en] .lt h3{text-transform:uppercase}
 /* v82: taller desktop header, flags a bit lower */
 @media(min-width:900px){.mh{padding-top:30px;padding-bottom:30px}.mh-acc{top:150px}}
 @media(min-width:1000px){.mh-flags{top:calc(50% + 8px)}}
+
+/* v83: flag stand sits ON the header's green bottom border (transparent margin of the artwork compensated) */
+@media(min-width:1000px){.mh-flags{top:auto;bottom:-5px;transform:translateX(-50%)}}
