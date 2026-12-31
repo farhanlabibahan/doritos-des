@@ -1220,3 +1220,11 @@ body[data-page=home]::before{transform:translate3d(0,var(--px,0px),0);will-chang
 .mhero-p{border-radius:0!important;border:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important;width:min(420px,70%)!important;height:330px!important;margin-top:20px!important}
 .mhero-p img{object-fit:contain!important;object-position:50% 0!important;height:100%!important;width:100%!important;-webkit-mask-image:linear-gradient(#000 62%,transparent 98%);mask-image:linear-gradient(#000 62%,transparent 98%)}
 @media(max-width:899px){.mhero-p{width:min(300px,80%)!important;height:260px!important}}
+
+/* v142: no fade on the portrait; quote mark sits at the far left of the quote */
+.mhero-p img{-webkit-mask-image:none!important;mask-image:none!important}
+.mhero .mq{display:grid!important;grid-template-columns:auto minmax(0,1fr);column-gap:28px;align-items:start;max-width:1040px;text-align:left}
+.mhero .mq .qm{grid-column:1;grid-row:1;margin:6px 0 0!important;display:block;width:58px;height:auto}
+.mhero .mq blockquote{grid-column:2;grid-row:1;text-align:left!important;margin:0!important;max-width:none}
+.mhero .mq .who{grid-column:1/-1;grid-row:2;text-align:center}
+@media(max-width:640px){.mhero .mq{grid-template-columns:1fr;column-gap:0}.mhero .mq .qm{grid-column:1;width:40px;margin-bottom:10px!important}.mhero .mq blockquote{grid-column:1;grid-row:2}.mhero .mq .who{grid-row:3}}
