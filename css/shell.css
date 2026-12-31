@@ -1165,3 +1165,24 @@ body[data-page=home] .b-quick{background:#fff!important;position:relative;z-inde
   .mhero-l nav.pill{width:min(900px,calc(100vw - 140px));max-width:none}
   .mhero-r{overflow:hidden}
 }
+
+/* v146: search moves from the header into the pill row (desktop); row dragged left */
+.hero-search{display:none}
+@media(min-width:900px){
+  .mh-search{display:none!important}
+  .mhero-l{padding-left:0!important}
+  .mhero-l nav.pill{margin-left:12px;width:auto!important;flex:none}
+  .mhero-l>nav.pill,.mhero-l>.hero-search{position:relative;z-index:30}
+  .mhero-l{position:relative}
+  .hero-search{display:flex;position:absolute;top:22px;left:calc(12px + 760px);height:48px;width:250px;background:#fff;border:1px solid var(--brand);border-radius:999px;overflow:hidden;z-index:31}
+  .hero-search input{flex:1;min-width:0;border:0;background:transparent;padding:0 6px 0 18px;font:inherit;font-size:1rem;color:var(--brand);outline:0}
+  .hero-search button{width:48px;border:0;background:transparent;color:var(--brand);display:grid;place-items:center;cursor:pointer}
+  .hero-search:focus-within{box-shadow:0 0 0 3px var(--accent)}
+}
+@media(min-width:900px){
+  :root{--nw:min(760px,calc(100vw - 420px))}
+  .mhero-l nav.pill{width:var(--nw)!important;margin-left:12px}
+  .hero-search{left:calc(12px + var(--nw) + 14px)!important;top:22px!important;width:230px}
+}
+@media(min-width:900px){.mhero-l>.hero-search{position:absolute!important}}
+@media(min-width:900px){html.nav-sq .hero-search{left:16px!important}}
