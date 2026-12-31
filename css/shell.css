@@ -1290,3 +1290,13 @@ body[data-page=home]::before{filter:grayscale(1) contrast(1.1)}
   .mh-acc{top:134px!important;height:48px!important;width:56px!important}
   .mh-acc .a-tog{height:48px!important;width:56px!important}
 }
+
+/* v167: quote bolder and larger */
+@media(min-width:900px){
+  .mhero blockquote{font-weight:600!important;font-size:clamp(1.35rem,2vw,2.15rem)!important;line-height:1.42!important}
+  html[lang=en] .mhero blockquote{font-weight:600!important;font-size:clamp(1.1rem,1.5vw,1.65rem)!important}
+  .mhero blockquote{max-width:700px}
+}
+@media(max-width:899px){.mhero blockquote{font-weight:600!important;font-size:1.3rem!important}}
+@media(min-width:900px){.mhero-l nav.pill{width:min(960px,calc(100vw - 140px))!important}}
+@media(min-width:900px){.mhero-l nav.pill{justify-content:flex-start!important}}
