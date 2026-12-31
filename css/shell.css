@@ -972,3 +972,10 @@ html[lang=en] .lt h3{text-transform:uppercase}
 
 /* v105: more fade, a touch lower (fade reaches near-zero at the hero's bottom edge) */
 @media(min-width:900px){.gb-bg{bottom:-36px!important}}
+
+/* v106: Latest section, parliament artwork as a pale background (like the Malaysian PMO site) */
+.b-not{position:relative;overflow:hidden;isolation:isolate}
+.b-not:before{content:"";position:absolute;inset:0;z-index:-1;background:url(../img/parliament-bg.webp) center 58%/min(1180px,96%) auto no-repeat;pointer-events:none}
+.b-not .wrap{position:relative;z-index:1}
+@media(max-width:860px){.b-not:before{display:none}}
+.b-not:before{opacity:.55;background-position:center 50%;background-size:min(1240px,98%) auto}
