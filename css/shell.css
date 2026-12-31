@@ -1337,3 +1337,22 @@ html[lang=en] .contact-us h2{text-transform:uppercase!important;letter-spacing:.
 @media(max-width:600px){.contact-us{padding-top:4px!important}.contact-us h2{margin-bottom:24px!important}}
 /* v177: bold office name in the contact block */
 .contact-us .cu-name{font-weight:700!important;font-size:1.2rem;color:var(--brand)}
+
+/* v178: Services page — no header search; the page search is wide, the button small */
+body[data-page=services] .mh-search{display:none!important}
+body[data-page=services] .find{display:flex!important;grid-template-columns:none;justify-content:center;padding:18px 20px!important;background:rgba(243,247,245,.9)}
+body[data-page=services] .find form{display:flex!important;align-items:center;gap:12px;flex-wrap:nowrap;width:100%;max-width:none;margin:0}
+body[data-page=services] .find form .field{flex:1 1 auto;min-width:0}
+body[data-page=services] .find form .inp{width:100%}
+body[data-page=services] .find form .inp input{height:56px;font-size:1.15rem;padding-left:22px;padding-right:56px;border-radius:999px;width:100%}
+body[data-page=services] .find form .btn{flex:none;height:44px;min-height:0;padding:0 22px;font-size:.95rem;border-radius:999px}
+@media(max-width:600px){body[data-page=services] .find form{gap:8px}body[data-page=services] .find form .inp input{height:50px;font-size:1rem}body[data-page=services] .find form .btn{padding:0 16px;height:40px}}
+@media(max-width:860px){
+  body[data-page=services] .find form{display:flex!important;flex-direction:row!important;align-items:center;gap:8px}
+  body[data-page=services] .find form .field{flex:1 1 0!important;min-width:0;width:auto}
+  body[data-page=services] .find form .inp{display:block;position:relative;width:100%}
+  body[data-page=services] .find form .inp input{width:100%!important;min-width:0;height:50px;border-radius:999px!important;padding:0 52px 0 18px!important;font-size:1rem;position:static!important}
+  body[data-page=services] .find form .inp .mic{right:6px}
+  body[data-page=services] .find form .btn{flex:none!important;width:auto!important;min-width:0;height:40px;padding:0 16px}
+  body[data-page=services] .find .ttl{display:none}
+}
