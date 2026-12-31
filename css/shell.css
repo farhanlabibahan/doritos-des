@@ -1202,3 +1202,9 @@ body[data-page=home] .b-quick{background:#fff!important;position:relative;z-inde
   .mh-acc{top:210px!important}
   .mhero-l>.hero-search,html.nav-sq .hero-search{right:32px!important}
 }
+
+/* v154: smaller right gap for BN/EN and search */
+@media(min-width:900px){
+  .mh{padding-right:16px!important}
+  .mhero-l>.hero-search,html.nav-sq .hero-search{right:16px!important}
+}
