@@ -1325,3 +1325,6 @@ body[data-page=home]::before{filter:grayscale(1) contrast(1.1)}
 /* v174: header search text back to normal weight */
 .mh-search input,.mh-search input::placeholder{font-weight:400!important}
 .mh-search input::placeholder{color:#6a7d75}
+/* v175: tighter gap above সর্বশেষ */
+@media(min-width:861px){.b-main{padding-bottom:36px!important}.b-not{padding-top:36px!important}}
+@media(max-width:860px){.b-main{padding-bottom:24px!important}.b-not{padding-top:24px!important}}
