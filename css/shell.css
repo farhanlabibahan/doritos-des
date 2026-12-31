@@ -1300,3 +1300,12 @@ body[data-page=home]::before{filter:grayscale(1) contrast(1.1)}
 @media(max-width:899px){.mhero blockquote{font-weight:600!important;font-size:1.3rem!important}}
 @media(min-width:900px){.mhero-l nav.pill{width:min(960px,calc(100vw - 140px))!important}}
 @media(min-width:900px){.mhero-l nav.pill{justify-content:flex-start!important}}
+
+/* v170: bold pill labels */
+@media(min-width:900px){
+  html .mhero-l nav.pill>a,html .mhero-l nav.pill>.dd>button{font-weight:700!important}
+}
+/* v171: on desktop the pills never vanish into a hamburger — they wrap to a second line if the window is very narrow */
+@media(min-width:900px){
+  html.nav-wrap .mhero-l nav.pill{flex-wrap:wrap!important;height:auto!important;row-gap:8px;display:flex!important}
+}
