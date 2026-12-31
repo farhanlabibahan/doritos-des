@@ -1267,3 +1267,15 @@ body[data-page=home] .b-quick{background:#fff!important;position:relative;z-inde
 @media(min-width:900px){.mhero .gb-bg{filter:grayscale(1) contrast(1.15);opacity:.5!important}}
 /* v160: Sangsad page background in black & white */
 body[data-page=home]::before{filter:grayscale(1) contrast(1.1)}
+/* v161: remove "আপনার সেবা খুঁজুন" label and the "লিখুন, বলুন…" line (kept for screen readers) */
+.b-find .find .ttl,.find .ttl{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.b-find .sh p{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);display:block!important}
+@media(min-width:861px){
+  .b-find .find{justify-content:center!important;display:flex!important;align-items:center;gap:14px;padding:22px 28px!important}
+  .b-find .find .ib,.b-find .find .pill-in,.b-find .find form>div:first-of-type{flex:1 1 auto;max-width:760px}
+}
+@media(min-width:861px){
+  .b-find .find form{display:flex;align-items:center;gap:14px;flex:1 1 auto;max-width:860px;margin:0 auto}
+  .b-find .find form .field{flex:1 1 auto}
+  .b-find .find form .inp{width:100%}
+}
