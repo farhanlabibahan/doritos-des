@@ -985,3 +985,14 @@ html[lang=en] .lt h3{text-transform:uppercase}
 }
 @media(max-width:899px){.gb-bg{display:none!important}}
 @media(min-width:900px){.gb-bg{opacity:.6!important}}
+
+/* v110: Jatiya Sangsad artwork as the fixed page background (not inside the hero) */
+.gb-bg{display:none!important}
+body[data-page=home]::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(../img/parliament-bg.webp) center calc(100% - 30px)/min(1500px,100vw) auto no-repeat;opacity:.22}
+@media(min-width:861px){
+  body[data-page=home],body[data-page=home] main,body[data-page=home] .mhero,body[data-page=home] .band,body[data-page=home] .b-quick,body[data-page=home] .b-find,body[data-page=home] .b-main,body[data-page=home] .b-not{background:transparent!important}
+  body[data-page=home] .b-find .find{background:rgba(243,247,245,.65)!important}
+  body[data-page=home] .b-main .card,body[data-page=home] .lt-c,body[data-page=home] .nl li{background:rgba(255,255,255,.7)}
+  body[data-page=home] .qi{background:var(--brand)!important}
+}
+@media(max-width:860px){body[data-page=home]::before{display:none}}
