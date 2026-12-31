@@ -140,7 +140,6 @@ footer.cf .cf-links a:hover{text-decoration:underline;text-underline-offset:5px}
 .cf-c{border-top:1px solid rgba(255,255,255,.16);padding:14px 28px 18px;font-size:.8rem;color:#C9D2CB;line-height:1.6}
 footer.cf :focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media(max-width:760px){.cf-bar{flex-direction:column;align-items:center;padding:20px 16px;gap:10px}.cf-mark{align-items:center}.cf-links{gap:2px 24px}.cf-c{padding:14px 16px 20px;text-align:center}}
-.scene:before{opacity:.5}
 .help-strip{background:var(--sage-soft);border:1px solid var(--sage-line)}
 .call{background:var(--sage-soft);color:var(--ink);border:1.5px solid var(--sage)}
 .call:hover{background:#D7E3D3;color:var(--ink)}
@@ -519,7 +518,6 @@ main>.band:first-child{border-top:0}
 
 /* footer + scene calmer */
 .scene{border-top:0;height:120px;background:#fff}
-.scene:before{opacity:.35}
 footer.cf{background:var(--brand)}
 
 /* scroll reveal */
