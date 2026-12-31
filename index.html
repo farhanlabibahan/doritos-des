@@ -8,7 +8,7 @@
 <link rel="icon" href="img/pm-emblem.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/home.css?v=33">
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.7.2/css/all.css" crossorigin="anonymous">
-<link rel="stylesheet" href="css/shell.css?v=77">
+<link rel="stylesheet" href="css/shell.css?v=78">
 <script src="js/lucide.min.js"></script>
 </head>
 <body data-page="home">
@@ -130,9 +130,11 @@
 <script src="js/shell.js"></script>
 <script>
 function render(){
+  const MO={'জানুয়ারি':'January','ফেব্রুয়ারি':'February','মার্চ':'March','এপ্রিল':'April','মে':'May','জুন':'June','জুলাই':'July','আগস্ট':'August','সেপ্টেম্বর':'September','অক্টোবর':'October','নভেম্বর':'November','ডিসেম্বর':'December'};
+  const dt=n=>LANG==='en'?(+String(n[0]).replace(/[০-৯]/g,c=>'০১২৩৪৫৬৭৮৯'.indexOf(c)))+' '+MO[n[1]]+' 2026':n[0]+' '+n[1]+' '+bnDigits(2026);
   const bd=s=>+String(s).replace(/[০-৯]/g,c=>'০১২৩৪৫৬৭৮৯'.indexOf(c));
   const items=[...NEWS.map((n,i)=>({n,i,k:'news'})),...NOTICES.map((n,i)=>({n,i,k:'notice'}))].sort((a,b)=>bd(b.n[0])-bd(a.n[0])).slice(0,6);
-  document.getElementById('lt').innerHTML=items.map(o=>{const n=o.n;return `<li><a href="notice.html?type=${o.k}&id=${o.i}"><span class="lt-pin" aria-hidden="true"><i data-lucide="newspaper"></i></span><article class="lt-c"><time>${n[0]} ${n[1]} ${num(2026)}</time><h3>${t(n[4],n[5])}</h3><span class="lt-tag">${t(n[2],n[3])}</span></article></a></li>`}).join('');
+  document.getElementById('lt').innerHTML=items.map(o=>{const n=o.n;return `<li><a href="notice.html?type=${o.k}&id=${o.i}"><span class="lt-pin" aria-hidden="true"><i data-lucide="newspaper"></i></span><article class="lt-c"><time>${dt(n)}</time><h3>${t(n[4],n[5])}</h3><span class="lt-tag">${t(n[2],n[3])}</span></article></a></li>`}).join('');
   icons();
 }
 function init(){

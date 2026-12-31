@@ -892,3 +892,12 @@ html[lang=en] .lt h3{text-transform:uppercase}
 .lt li:nth-child(even) .lt-pin{display:none}
 .lt li:nth-child(odd) .lt-pin{top:calc(50% + 22px)}
 @media(max-width:860px){.lt li:nth-child(even) .lt-pin{display:grid}.lt li:nth-child(odd) .lt-pin{top:30px}}
+
+/* v78: timeline, darker outlines + centre line, smaller pin */
+.lt-c{border:1px solid #AEBDB5}
+.lt a:hover .lt-c{border-color:var(--brand)}
+.lt:before{background:#8FA399;width:1.5px}
+.lt-pin{width:28px;height:28px}
+.lt-pin svg{width:15px;height:15px}
+.lt li:nth-child(odd) .lt-pin{right:-50px}
+@media(max-width:860px){.lt:before{left:15px}.lt-pin,.lt li:nth-child(odd) .lt-pin,.lt li:nth-child(even) .lt-pin{left:-43px;width:26px;height:26px}}
