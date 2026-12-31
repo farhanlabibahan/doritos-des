@@ -1017,3 +1017,6 @@ nav.pill>a.notice-cta .nc-tx small{display:none}
 .mhero-r .slides{display:none!important}
 @media(max-width:899px){.mhero-r .pm-por{object-position:50% 15%}}
 @media(max-width:899px){.mhero-r{height:auto!important;aspect-ratio:1/1;max-height:420px}.mhero-r .pm-por{object-position:50% 20%}}
+
+/* v115: hero has a solid white background (Sangsad artwork shows only on the bands below) */
+@media(min-width:861px){body[data-page=home] .mhero{background:#fff!important;position:relative;z-index:1}}
