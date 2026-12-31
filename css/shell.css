@@ -907,3 +907,8 @@ html[lang=en] .lt h3{text-transform:uppercase}
   .lt{padding-left:0}
   .lt:before,.lt-pin{display:none!important}
 }
+
+/* v81: waving crossed flags, centred in the desktop header */
+.mh-flags{display:none}
+@media(min-width:1000px){.mh-flags{display:block;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height:84px;width:auto;pointer-events:none;z-index:1}}
+@media(prefers-reduced-motion:reduce){.mh-flags{display:none!important}}
