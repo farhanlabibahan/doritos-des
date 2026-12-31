@@ -1055,3 +1055,24 @@ body[data-page=home]::before{opacity:.2}
 .lc-body{padding-top:16px}
 @media(max-width:640px){.lc-body{padding-top:0}}
 @media(min-width:641px){.lc-img{aspect-ratio:auto;height:190px}.lc-body h3{min-height:2.8em}}
+
+/* v119: prominent Notice button on top of the hero */
+.navbar-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.navbar-top .mnav{flex:1 1 auto;min-width:0}
+.notice-cta{display:inline-flex;align-items:center;gap:12px;background:var(--brand);color:#fff;text-decoration:none;border-radius:999px;padding:6px 18px 6px 6px;box-shadow:0 0 0 4px rgba(154,219,192,.55);transition:transform .25s var(--ease),box-shadow .25s;flex:none}
+.notice-cta:hover{transform:translateY(-2px);box-shadow:0 0 0 6px rgba(154,219,192,.7);text-decoration:none;color:#fff}
+.notice-cta:focus-visible{outline:3px solid var(--brand);outline-offset:4px}
+.nc-ic{position:relative;width:42px;height:42px;border-radius:50%;background:var(--accent);color:var(--brand);display:grid;place-items:center;font-size:1.1rem}
+.nc-ic .fa-bell{animation:ncRing 2.6s ease-in-out infinite;transform-origin:50% 12%}
+.nc-dot{position:absolute;top:1px;right:1px;width:12px;height:12px;border-radius:50%;background:#e5484d;border:2px solid var(--brand)}
+.nc-dot:after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #e5484d;opacity:0;animation:ncPulse 2s ease-out infinite}
+.nc-tx{display:flex;flex-direction:column;line-height:1.15}
+.nc-tx strong{font-size:1.05rem;font-weight:700}
+.nc-tx small{font-size:.74rem;opacity:.85;font-weight:400}
+.nc-ar{font-size:.9rem;transition:transform .25s}
+.notice-cta:hover .nc-ar{transform:translateX(4px)}
+@keyframes ncRing{0%,70%,100%{transform:rotate(0)}74%{transform:rotate(14deg)}80%{transform:rotate(-12deg)}86%{transform:rotate(8deg)}92%{transform:rotate(-4deg)}}
+@keyframes ncPulse{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+@media(prefers-reduced-motion:reduce){.nc-ic .fa-bell,.nc-dot:after{animation:none}}
+@media(max-width:899px){.navbar-top{padding:10px 16px 0;flex-direction:column;align-items:stretch}.notice-cta{justify-content:flex-start;width:100%;box-sizing:border-box}.nc-ar{margin-left:auto}}
+@media(min-width:900px){.navbar-top{padding-right:92px}}
