@@ -1081,3 +1081,21 @@ body[data-page=home]::before{opacity:.2}
 .navbar-top .mnav{flex:0 1 auto}
 .navbar-top .notice-cta{order:-1}
 @media(min-width:900px){.navbar-top{flex-wrap:nowrap}.navbar-top .mnav{flex:1 1 0}}
+
+/* v123: row mirrors the hero's two columns — menu ends at the photo's left edge, Notice button sits on the right */
+@media(min-width:900px){
+  .navbar-top{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:22px 0 0}
+  .navbar-top .mnav{flex:none;padding:0 16px 0 32px;min-width:0}
+  .navbar-top .notice-cta{order:0;justify-self:end;margin-right:92px;align-self:center}
+}
+
+/* v124: Notice joins the pill row (left half only, ends before the photo) */
+@media(min-width:900px){
+  .navbar-top{display:block;padding:22px 0 0}
+  .navbar-top .mnav{max-width:50%;box-sizing:border-box;padding:0 16px 0 32px}
+}
+nav.pill>a.notice-cta{margin:0 0 0 4px;padding:3px 16px 3px 3px;min-height:0;gap:8px;background:var(--brand)!important;color:#fff!important;border:0;box-shadow:0 0 0 3px rgba(154,219,192,.6);order:0}
+nav.pill>a.notice-cta:hover{background:var(--brand)!important;color:#fff!important}
+nav.pill>a.notice-cta .nc-ic{width:34px;height:34px;font-size:.95rem}
+nav.pill>a.notice-cta .nc-tx strong{font-size:.95rem;font-weight:700}
+nav.pill>a.notice-cta .nc-ar{display:none}
