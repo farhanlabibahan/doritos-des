@@ -1411,13 +1411,3 @@ body[data-page=services] .nl .ar{display:none!important}
 body[data-page=services] .crumbs>svg,body[data-page=services] .crumbs>i{display:none!important}
 body[data-page=services] .crumbs>a:after{content:"/";margin-left:10px;color:var(--ink2);font-weight:400;text-decoration:none;display:inline-block}
 body[data-page=services] .card{padding-right:20px}
-
-/* v188: Services page typography — Bangla: Hind Siliguri for titles, Noto Serif Bengali for body/UI; English: Inter, tracking -60 (-0.06em) */
-body[data-page=services]{--serif:'Hind Siliguri',system-ui,sans-serif;--f-quote:'Hind Siliguri',system-ui,sans-serif;--sans:'Noto Serif Bengali','Hind Siliguri',Georgia,serif;--f-ui:'Noto Serif Bengali','Hind Siliguri',Georgia,serif;font-family:var(--sans)}
-body[data-page=services] h1,body[data-page=services] h2,body[data-page=services] h3,body[data-page=services] h4,body[data-page=services] .ptitle h1,body[data-page=services] .card h3,body[data-page=services] .d-head h2,body[data-page=services] .d-body h3{font-family:'Hind Siliguri',system-ui,sans-serif}
-html[lang=en] body[data-page=services]{--serif:'Inter',system-ui,sans-serif;--f-quote:'Inter',system-ui,sans-serif;--sans:'Inter',system-ui,sans-serif;--f-ui:'Inter',system-ui,sans-serif;letter-spacing:-.06em}
-html[lang=en] body[data-page=services] h1,html[lang=en] body[data-page=services] h2,html[lang=en] body[data-page=services] h3,html[lang=en] body[data-page=services] h4{font-family:'Inter',system-ui,sans-serif}
-html[lang=en] body[data-page=services] :where(h1,h2,h3,h4,p,a,span,b,small,li,button,input,label,time,address,blockquote,strong){letter-spacing:-.06em}
-body[data-page=services] input,body[data-page=services] button{font-family:inherit}
-body[data-page=services] :is(h1,h2,h3,h4,.ptitle h1,.card h3,.d-head h2,.d-body h3,.lt-h,.contact-us h2,.sh h2){font-family:'Hind Siliguri',system-ui,sans-serif!important}
-html[lang=en] body[data-page=services] :is(h1,h2,h3,h4,.ptitle h1,.card h3,.d-head h2,.d-body h3,.lt-h,.contact-us h2,.sh h2){font-family:'Inter',system-ui,sans-serif!important;letter-spacing:-.06em!important}
