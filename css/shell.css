@@ -767,3 +767,14 @@ footer.cf .cf-bar{min-height:72px}
 html.nav-sq .mnav-in,.mnav-in{--x:0}
 @media(max-width:899px){.mnav-in{padding:0 12px}}
 html.nav-sq .mnav-in{padding:0 12px}
+
+/* v61: no drop shadows on cards / strips / articles (flat, thin outline) */
+.card,.card:hover,.strip,.strip:hover,.art,.nx,.find,.detail,.cp-card{box-shadow:none!important}
+.card,.strip{border:1px solid var(--line)}
+.card{border-top:3px solid var(--accent)}
+.card:hover,.strip:hover{border-color:var(--brand);background:#F7FAF8}
+.card:hover{border-top-color:var(--brand)}
+.b-main .card,.b-all .strip{border:1px solid var(--line);box-shadow:none}
+.b-main .card{border-top:3px solid var(--accent)}
+.b-main .card:hover{border-color:var(--brand);border-top-color:var(--brand)}
+.b-all .strip:hover{border-color:var(--brand)}
