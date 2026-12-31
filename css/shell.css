@@ -979,3 +979,7 @@ html[lang=en] .lt h3{text-transform:uppercase}
 .b-not .wrap{position:relative;z-index:1}
 @media(max-width:860px){.b-not:before{display:none}}
 .b-not:before{opacity:.55;background-position:center 50%;background-size:min(1240px,98%) auto}
+
+/* v108: parliament artwork is fixed to the viewport (cards scroll over it, as on the Malaysian PMO site) */
+.b-not:before{background-attachment:fixed;background-position:center calc(100% - 40px);background-size:min(1400px,100vw) auto;opacity:.6}
+@media(prefers-reduced-motion:reduce){.b-not:before{background-attachment:scroll;background-position:center 50%}}
