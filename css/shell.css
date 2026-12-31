@@ -1151,3 +1151,17 @@ body[data-page=home] .b-quick{background:#fff!important;position:relative;z-inde
   .mhero-r .pm-por{transform:translateX(36px)!important}
 }
 @media(min-width:900px){.mhero-r .pm-por{transform:translateX(8px)!important}}
+
+/* v144: larger pill text */
+@media(min-width:900px){
+  html .mhero-l nav.pill>a,html .mhero-l nav.pill>.dd>button{font-size:1.02rem!important;min-height:48px!important;padding:0 16px!important;gap:8px!important}
+  html .mhero-l nav.pill>a.notice-cta{font-size:1.02rem!important;min-height:48px!important}
+  html .mhero-l nav.pill>a.notice-cta .nc-tx strong{font-size:1.05rem!important}
+  .mhero-l nav.pill .ni{font-size:1rem}
+}
+@media(min-width:900px){
+  .mhero{overflow:visible!important}
+  .mhero-l{overflow:visible!important;z-index:6}
+  .mhero-l nav.pill{width:min(900px,calc(100vw - 140px));max-width:none}
+  .mhero-r{overflow:hidden}
+}
