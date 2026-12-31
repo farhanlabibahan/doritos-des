@@ -1,0 +1,51 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><title>Hero ideas</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#123F30;--accent:#9ADBC0;--mint:#E7F4EE;--panel:#EEF5F1}
+*{box-sizing:border-box}body{margin:0;background:#fff;font-family:"Hind Siliguri",Poppins,sans-serif;color:var(--brand)}
+h1{font:700 1.4rem Poppins;margin:28px 32px 4px}p.lead{margin:0 32px 24px;color:#4b5f57}
+.opt{margin:0 32px 40px}.opt>h2{font:600 1.05rem Poppins;margin:0 0 4px}.opt>p{margin:0 0 12px;color:#4b5f57;font-size:.95rem}
+.frame{border:1px dashed #b9cfc5;border-radius:10px;overflow:hidden;background:#fff}
+.hero{display:grid;grid-template-columns:5fr 7fr;height:470px;position:relative}
+.q{display:flex;flex-direction:column;justify-content:center;padding:0 72px 0 56px}
+.qm{width:56px;color:#c9d9d1;margin-bottom:20px}
+blockquote{margin:0;font:300 2rem/1.4 Montserrat,"Hind Siliguri",sans-serif}
+.line{width:64px;height:3px;background:var(--accent);margin:26px 0 14px}
+.who b{display:block;font-size:1.2rem}.who span{color:#4b5f57}
+.ph{position:relative;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.ph img{height:100%;width:auto;max-width:100%;object-fit:contain;object-position:50% 100%;display:block;position:relative;z-index:2}
+/* A: solid band + halo, figure stands on the band edge */
+.A{background:var(--panel);border-bottom:4px solid var(--accent)}
+.A .ph:before{content:"";position:absolute;left:50%;bottom:-40px;width:430px;height:430px;border-radius:50%;background:radial-gradient(circle at 50% 40%,#fff 0%,#e1f0e8 70%,#cfe6da 100%);transform:translateX(-50%);z-index:1}
+/* B: contained card with name plate */
+.B{background:#fff;padding:20px 0 0}
+.B .ph{margin:0 0 0 40px;border-radius:28px 28px 0 0;background:linear-gradient(180deg,var(--mint),#cfe6da);align-self:end;height:100%}
+.B .plate{position:absolute;left:40px;right:0;bottom:0;z-index:3;background:var(--brand);color:#fff;padding:14px 22px;display:flex;justify-content:space-between;align-items:center}
+.B .plate b{font-size:1.05rem}.B .plate span{font-size:.85rem;opacity:.85}
+.B .ph img{height:calc(100% - 4px);padding-bottom:58px;height:100%}
+.B .hero{height:490px}
+/* C: fade into white */
+.C .ph img{-webkit-mask-image:linear-gradient(#000 70%,transparent 100%);mask-image:linear-gradient(#000 70%,transparent 100%)}
+.C .ph:before{content:"";position:absolute;inset:8% 4% 0 4%;border-radius:50% 50% 0 0;background:radial-gradient(ellipse at 50% 30%,#eef7f2,#fff 75%);z-index:1}
+.C .q .who{margin-top:0}
+.C .strip{display:flex;gap:0;border-top:1px solid #dbe6e0}
+.strip div{flex:1;padding:14px 28px;font-size:.92rem;border-right:1px solid #dbe6e0}
+.strip div:last-child{border:0}.strip b{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#6a7d75}
+.rec{background:var(--mint);border-radius:10px;padding:14px 18px;margin:0 32px 40px;font-size:.98rem}
+</style></head><body>
+<h1>Hero portrait — 3 ways to fix the “cut-off” look</h1>
+<p class="lead">The problem: a transparent cutout ends in a flat edge while the page behind it is busy. The figure needs something to “stand on” or a soft way to leave the frame.</p>
+
+<div class="opt"><h2>A · Stand on a solid band</h2><p>Hero gets its own pale band with a clear bottom line. He stands on that line with a soft halo behind him. The cut is now the section edge, so it looks intentional.</p>
+<div class="frame"><div class="hero A"><div class="ph"><img src="img/tareq.webp" alt=""></div><div class="q"><svg class="qm" viewBox="0 0 66 48"><path d="M3 32C3 17 11 6 28 1l1.5 4.6C21 9 18.500 14 19 20c6 .8 10 5.500 10 12 0 8-6 14-13 14C8.500 46 3 40 3 32z" fill="currentColor"/><path transform="translate(34 0)" d="M3 32C3 17 11 6 28 1l1.5 4.6C21 9 18.500 14 19 20c6 .8 10 5.500 10 12 0 8-6 14-13 14C8.500 46 3 40 3 32z" fill="currentColor"/></svg><blockquote>আমাদের পথ ও মত ভিন্ন হতে পারে, কিন্তু দেশের স্বার্থে আমাদের ঐক্যবদ্ধ থাকতে হবে। আমি দৃঢ়ভাবে বিশ্বাস করি, জাতীয় ঐক্যই আমাদের সম্মিলিত শক্তি, আর বিভেদ আমাদের দুর্বলতা।</blockquote><div class="line"></div><div class="who"><b>তারেক রহমান</b><span>প্রধানমন্ত্রী</span></div></div></div></div></div>
+
+<div class="opt"><h2>B · Portrait card with name plate (most “official”)</h2><p>He sits inside a rounded card; a deep-green name plate closes the bottom, so nothing looks cropped. Name and designation move onto the plate, like government portrait pages.</p>
+<div class="frame"><div class="hero B"><div class="ph"><img src="img/tareq.webp" alt=""></div><div class="plate"><b>তারেক রহমান</b><span>প্রধানমন্ত্রী</span></div><div class="q"><svg class="qm" viewBox="0 0 66 48"><path d="M3 32C3 17 11 6 28 1l1.5 4.6C21 9 18.500 14 19 20c6 .8 10 5.500 10 12 0 8-6 14-13 14C8.500 46 3 40 3 32z" fill="currentColor"/><path transform="translate(34 0)" d="M3 32C3 17 11 6 28 1l1.5 4.6C21 9 18.500 14 19 20c6 .8 10 5.500 10 12 0 8-6 14-13 14C8.500 46 3 40 3 32z" fill="currentColor"/></svg><blockquote>আমাদের পথ ও মত ভিন্ন হতে পারে, কিন্তু দেশের স্বার্থে আমাদের ঐক্যবদ্ধ থাকতে হবে। আমি দৃঢ়ভাবে বিশ্বাস করি, জাতীয় ঐক্যই আমাদের সম্মিলিত শক্তি, আর বিভেদ আমাদের দুর্বলতা।</blockquote><div class="line"></div></div></div></div></div>
+
+<div class="opt"><h2>C · Fade out softly + info strip</h2><p>The jacket fades into white (no edge at all). A thin info strip under the hero (PM, Office, Contact) gives the section a clean, deliberate ending.</p>
+<div class="frame"><div class="C"><div class="hero"><div class="ph"><img src="img/tareq.webp" alt=""></div><div class="q"><svg class="qm" viewBox="0 0 66 48"><path d="M3 32C3 17 11 6 28 1l1.5 4.6C21 9 18.500 14 19 20c6 .8 10 5.500 10 12 0 8-6 14-13 14C8.500 46 3 40 3 32z" fill="currentColor"/><path transform="translate(34 0)" d="M3 32C3 17 11 6 28 1l1.5 4.6C21 9 18.500 14 19 20c6 .8 10 5.500 10 12 0 8-6 14-13 14C8.500 46 3 40 3 32z" fill="currentColor"/></svg><blockquote>আমাদের পথ ও মত ভিন্ন হতে পারে, কিন্তু দেশের স্বার্থে আমাদের ঐক্যবদ্ধ থাকতে হবে। আমি দৃঢ়ভাবে বিশ্বাস করি, জাতীয় ঐক্যই আমাদের সম্মিলিত শক্তি, আর বিভেদ আমাদের দুর্বলতা।</blockquote><div class="line"></div><div class="who"><b>তারেক রহমান</b><span>প্রধানমন্ত্রী</span></div></div></div>
+<div class="strip"><div><b>প্রধানমন্ত্রী</b>তারেক রহমান</div><div><b>কার্যালয়</b>প্রধানমন্ত্রীর কার্যালয়, ঢাকা</div><div><b>হেল্পলাইন</b>৩৩৩</div><div><b>ইমেইল</b>info@pmo.gov.bd</div></div></div></div></div>
+
+<div class="rec"><b>My pick: B.</b> It looks most like an official portrait page (pm.gc.ca style), nothing is cropped, and the name plate gives the designation a proper place. A is the safest and closest to today’s look. Tell me A, B or C and I’ll apply it to the real home page (desktop and phone).</div>
+</body></html>
