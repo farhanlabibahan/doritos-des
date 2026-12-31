@@ -1228,3 +1228,6 @@ body[data-page=home]::before{transform:translate3d(0,var(--px,0px),0);will-chang
 .mhero .mq blockquote{grid-column:2;grid-row:1;text-align:left!important;margin:0!important;max-width:none}
 .mhero .mq .who{grid-column:1/-1;grid-row:2;text-align:center}
 @media(max-width:640px){.mhero .mq{grid-template-columns:1fr;column-gap:0}.mhero .mq .qm{grid-column:1;width:40px;margin-bottom:10px!important}.mhero .mq blockquote{grid-column:1;grid-row:2}.mhero .mq .who{grid-row:3}}
+
+/* v143: quote icon raised above the text's top line */
+@media(min-width:641px){.mhero .mq .qm{margin-top:-14px!important}}
