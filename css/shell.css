@@ -1007,3 +1007,6 @@ body[data-page=home]::before{opacity:.38}
   body[data-page=home] .contact-us{background:rgba(255,255,255,.4)!important}
 }
 body[data-page=home]::before{opacity:.3}
+
+/* v112: memorial artwork removed from the hero */
+.gb-bg{display:none!important}
