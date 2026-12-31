@@ -1265,3 +1265,5 @@ body[data-page=home] .b-quick{background:#fff!important;position:relative;z-inde
 }
 /* v159: crowd artwork in black & white */
 @media(min-width:900px){.mhero .gb-bg{filter:grayscale(1) contrast(1.15);opacity:.5!important}}
+/* v160: Sangsad page background in black & white */
+body[data-page=home]::before{filter:grayscale(1) contrast(1.1)}
