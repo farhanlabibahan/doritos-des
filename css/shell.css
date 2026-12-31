@@ -1263,3 +1263,5 @@ body[data-page=home] .b-quick{background:#fff!important;position:relative;z-inde
   .mhero .gb-bg{left:calc(50% - 650px)!important;transform:none!important;width:1300px!important;max-width:none!important}
   .mhero{overflow:hidden!important}
 }
+/* v159: crowd artwork in black & white */
+@media(min-width:900px){.mhero .gb-bg{filter:grayscale(1) contrast(1.15);opacity:.5!important}}
