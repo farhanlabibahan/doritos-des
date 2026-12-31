@@ -1186,3 +1186,12 @@ body[data-page=home] .b-quick{background:#fff!important;position:relative;z-inde
 }
 @media(min-width:900px){.mhero-l>.hero-search{position:absolute!important}}
 @media(min-width:900px){html.nav-sq .hero-search{left:16px!important}}
+
+/* v150: search right-aligned on the pill row */
+@media(min-width:900px){
+  .mhero{position:relative!important}
+  .mhero-l{position:static!important}
+  .mhero-l>.hero-search{position:absolute!important;left:auto!important;right:32px!important;top:22px!important;width:260px}
+  html.nav-sq .hero-search{left:auto!important;right:32px!important}
+}
+@media(min-width:900px){.mhero-l>.hero-search,html.nav-sq .hero-search{right:92px!important}}
