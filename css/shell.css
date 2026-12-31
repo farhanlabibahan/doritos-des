@@ -1376,3 +1376,13 @@ body[data-page=services] .find form .btn{height:46px!important;min-height:46px!i
 /* v182: contact block keeps its top gap on inner pages (home stays tight) */
 body:not([data-page=home]) .contact-us{padding-top:56px!important}
 @media(max-width:600px){body:not([data-page=home]) .contact-us{padding-top:40px!important}}
+
+/* v183: Services page menu — pills spread evenly across the width, bold, less top margin */
+@media(min-width:900px){
+  body[data-page=services] .mnav-in{padding:16px 32px 4px!important}
+  body[data-page=services] .mnav nav.pill{display:flex!important;justify-content:space-between!important;gap:10px;width:100%}
+  body[data-page=services] .mnav nav.pill>a,body[data-page=services] .mnav nav.pill>.dd{flex:1 1 0;min-width:0}
+  body[data-page=services] .mnav nav.pill>.dd>button{width:100%}
+  body[data-page=services] .mnav nav.pill>a,body[data-page=services] .mnav nav.pill>.dd>button{justify-content:center;font-weight:700!important;font-size:1rem!important;min-height:46px!important}
+}
+@media(min-width:900px){body[data-page=services] .mnav-in{padding-right:76px!important}}
