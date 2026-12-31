@@ -1020,3 +1020,10 @@ nav.pill>a.notice-cta .nc-tx small{display:none}
 
 /* v115: hero has a solid white background (Sangsad artwork shows only on the bands below) */
 @media(min-width:861px){body[data-page=home] .mhero{background:#fff!important;position:relative;z-index:1}}
+
+/* v116: name + designation moved onto the portrait (bottom-right) */
+.mhero-r{position:relative}
+.por-name{position:absolute;right:28px;bottom:26px;z-index:3;text-align:right;color:var(--brand);background:rgba(255,255,255,.82);padding:12px 20px;border-right:4px solid var(--accent);border-radius:6px}
+.por-name b{display:block;font-size:1.3rem;font-weight:700;line-height:1.2}
+.por-name span{display:block;font-size:.98rem;color:#4b5f57}
+@media(max-width:899px){.por-name{right:14px;bottom:14px;padding:9px 14px}.por-name b{font-size:1.05rem}}
