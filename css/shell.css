@@ -1335,3 +1335,5 @@ body[data-page=home]::before{filter:grayscale(1) contrast(1.1)}
 html[lang=en] .contact-us h2{text-transform:uppercase!important;letter-spacing:.02em!important}
 .b-not{padding-bottom:24px!important}
 @media(max-width:600px){.contact-us{padding-top:4px!important}.contact-us h2{margin-bottom:24px!important}}
+/* v177: bold office name in the contact block */
+.contact-us .cu-name{font-weight:700!important;font-size:1.2rem;color:var(--brand)}
