@@ -997,3 +997,13 @@ body[data-page=home] .b-not:before{display:none!important}
 @media(max-width:860px){body[data-page=home]::before{display:none}}
 @media(prefers-reduced-motion:reduce){body[data-page=home]::before{position:absolute;height:100vh}}
 body[data-page=home]::before{opacity:.38}
+
+/* v111: icon circles back to brand green; everything a little more transparent */
+@media(min-width:861px){
+  body[data-page=home] .qi{background:var(--brand)!important}
+  body[data-page=home] .qt:hover .qi{background:var(--accent)!important}
+  body[data-page=home] .b-main .card,body[data-page=home] .lt-c{background:rgba(255,255,255,.66)!important}
+  body[data-page=home] .b-find .find{background:rgba(243,247,245,.62)!important}
+  body[data-page=home] .contact-us{background:rgba(255,255,255,.4)!important}
+}
+body[data-page=home]::before{opacity:.3}
