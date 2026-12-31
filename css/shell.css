@@ -1244,3 +1244,10 @@ body[data-page=home] .b-quick{background:#fff!important;position:relative;z-inde
 .lc-body{padding-top:16px}
 @media(max-width:640px){.lc-body{padding-top:0}}
 @media(min-width:641px){.lc-img{aspect-ratio:auto;height:190px}.lc-body h3{min-height:2.8em}}
+
+/* v156: search back in the header; accessibility tab sits at the right end of the pill row */
+@media(min-width:900px){
+  .mh-search{display:flex!important;width:260px;flex:none}
+  .hero-search{display:none!important}
+  .mh-acc{top:134px!important}
+}
