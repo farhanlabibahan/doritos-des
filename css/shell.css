@@ -711,3 +711,16 @@ html:not(.nav-sq) .mnav nav.pill{justify-content:flex-start}
 html:not(.nav-sq) .mnav nav.pill>a,html:not(.nav-sq) .mnav nav.pill>.dd>button{margin:0}
 @media(max-width:899px){.mnav-in{padding:0 12px}}
 html.nav-sq .mnav-in{padding:0 12px}
+
+/* v54: contact block before the footer */
+.contact-us{text-align:center;padding:56px 20px 40px;background:#fff}
+.contact-us h2{font-family:var(--f-head,"Montserrat",var(--f-ui));font-weight:300;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(1.7rem,3vw,2.4rem);color:var(--brand);line-height:1.2;position:relative;display:inline-block;padding-bottom:16px;margin:0 0 22px}
+.contact-us h2:after{content:"";position:absolute;left:50%;bottom:0;width:56px;height:3px;background:var(--accent);transform:translateX(-50%)}
+.contact-us address{font-style:normal;font-size:1.1rem;line-height:1.75;color:var(--ink);max-width:34em;margin:0 auto}
+.cu-l{list-style:none;padding:0;margin:14px 0 0;display:flex;gap:14px 40px;justify-content:center;flex-wrap:wrap}
+.cu-l li{display:flex;align-items:center;gap:10px;font-size:1.05rem}
+.cu-l svg{width:22px;height:22px;color:var(--brand);stroke-width:1.8}
+.cu-l a{color:var(--ink);text-decoration:none}
+.cu-l a:hover{color:var(--brand);text-decoration:underline;text-underline-offset:4px}
+html[lang=en] .contact-us address p:nth-child(3){text-transform:uppercase}
+@media(max-width:600px){.contact-us{padding:40px 16px 28px}}
