@@ -978,3 +978,10 @@ html[lang=en] .lt h3{text-transform:uppercase}
 .who-av p{margin:0}.who-av b,.who-av span{display:block}
 .who-av .av{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 12%;border:3px solid #fff;box-shadow:0 0 0 2px var(--accent);flex:none;background:var(--mint)}
 .who-av b::before,.who-av::before{display:none!important}
+
+/* v108: Jatiya Sangsad Bhaban artwork replaces the memorial behind the hero text */
+@media(min-width:900px){
+  .gb-bg{background:url(../img/parliament-bg.webp) center bottom/100% auto no-repeat!important;left:0!important;right:auto!important;bottom:0!important;width:calc(50% + 120px)!important;max-width:none!important;height:auto!important;aspect-ratio:3/1;opacity:.85!important;display:block!important}
+}
+@media(max-width:899px){.gb-bg{display:none!important}}
+@media(min-width:900px){.gb-bg{opacity:.6!important}}
