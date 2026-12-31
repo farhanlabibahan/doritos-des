@@ -944,3 +944,6 @@ html[lang=en] .lt h3{text-transform:uppercase}
 
 /* v94: hero photo rounded only on the left corners */
 @media(min-width:900px){.mhero-r,.mhero-r #slides,.mhero-r .slide{border-radius:14px 0 0 14px}}
+
+/* v95: hero photo left radius = notice cards (10px) */
+@media(min-width:900px){.mhero-r,.mhero-r #slides,.mhero-r .slide{border-radius:10px 0 0 10px}}
