@@ -1322,3 +1322,6 @@ body[data-page=home]::before{filter:grayscale(1) contrast(1.1)}
 .mh-search .mh-mic{position:absolute!important;right:44px!important;top:0;bottom:0;width:42px!important;height:auto!important}
 .mh-search input{padding-right:94px!important}
 @media(max-width:899px){.mh-search.open .mh-mic{position:static!important;width:44px!important;height:44px!important}}
+/* v174: header search text back to normal weight */
+.mh-search input,.mh-search input::placeholder{font-weight:400!important}
+.mh-search input::placeholder{color:#6a7d75}
