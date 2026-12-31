@@ -1386,3 +1386,11 @@ body:not([data-page=home]) .contact-us{padding-top:56px!important}
   body[data-page=services] .mnav nav.pill>a,body[data-page=services] .mnav nav.pill>.dd>button{justify-content:center;font-weight:700!important;font-size:1rem!important;min-height:46px!important}
 }
 @media(min-width:900px){body[data-page=services] .mnav-in{padding-right:76px!important}}
+
+/* v185: Services menu — only a slight spread (natural pill widths, a bit more gap) */
+@media(min-width:900px){
+  body[data-page=services] .mnav nav.pill{justify-content:flex-start!important;width:auto!important;gap:18px!important}
+  body[data-page=services] .mnav nav.pill>a,body[data-page=services] .mnav nav.pill>.dd{flex:0 0 auto!important}
+  body[data-page=services] .mnav nav.pill>.dd>button{width:auto!important}
+  body[data-page=services] .mnav nav.pill>a,body[data-page=services] .mnav nav.pill>.dd>button{padding:0 22px!important}
+}
