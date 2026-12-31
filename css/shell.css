@@ -1051,3 +1051,7 @@ body[data-page=home]::before{opacity:.2}
   .lc-date{font-size:.8rem}
 }
 @media(max-width:860px){.b-not .wrap{padding-left:16px;padding-right:16px}}
+.lc-badge{display:none!important}
+.lc-body{padding-top:16px}
+@media(max-width:640px){.lc-body{padding-top:0}}
+@media(min-width:641px){.lc-img{aspect-ratio:auto;height:190px}.lc-body h3{min-height:2.8em}}
