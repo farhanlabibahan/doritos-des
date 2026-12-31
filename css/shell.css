@@ -1076,3 +1076,8 @@ body[data-page=home]::before{opacity:.2}
 @media(prefers-reduced-motion:reduce){.nc-ic .fa-bell,.nc-dot:after{animation:none}}
 @media(max-width:899px){.navbar-top{padding:10px 16px 0;flex-direction:column;align-items:stretch}.notice-cta{justify-content:flex-start;width:100%;box-sizing:border-box}.nc-ar{margin-left:auto}}
 @media(min-width:900px){.navbar-top{padding-right:92px}}
+/* v121: notice button joins the left group */
+.navbar-top{justify-content:flex-start}
+.navbar-top .mnav{flex:0 1 auto}
+.navbar-top .notice-cta{order:-1}
+@media(min-width:900px){.navbar-top{flex-wrap:nowrap}.navbar-top .mnav{flex:1 1 0}}
