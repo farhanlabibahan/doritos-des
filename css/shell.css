@@ -1142,3 +1142,12 @@ body[data-page=home] .b-quick{background:#fff!important;position:relative;z-inde
 @media(min-width:900px){
   .mhero-r .pm-por{height:90%!important;width:auto!important;max-width:100%;transform:translateX(-24px)!important}
 }
+
+/* v142: pills pinned near the header; quote stays vertically centred; portrait nudged right */
+@media(min-width:900px){
+  .mhero-l{align-self:stretch!important;display:flex!important;flex-direction:column;padding-top:22px!important}
+  .mhero-l nav.pill{flex:none}
+  .mhero .mq{margin-top:auto!important;margin-bottom:auto!important}
+  .mhero-r .pm-por{transform:translateX(36px)!important}
+}
+@media(min-width:900px){.mhero-r .pm-por{transform:translateX(8px)!important}}
