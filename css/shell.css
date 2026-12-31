@@ -1027,3 +1027,9 @@ nav.pill>a.notice-cta .nc-tx small{display:none}
 .por-name b{display:block;font-size:1.3rem;font-weight:700;line-height:1.2}
 .por-name span{display:block;font-size:.98rem;color:#4b5f57}
 @media(max-width:899px){.por-name{right:14px;bottom:14px;padding:9px 14px}.por-name b{font-size:1.05rem}}
+
+/* v117: letter-style sign-off right after the quote, right-aligned */
+.por-name{display:none!important}
+.mhero .mq .who-sign{display:block!important;text-align:right!important;margin:18px 0 0!important;padding:0!important;background:none;border:0;max-width:100%}
+.mhero .mq .who-sign b{display:block;font-size:1.25rem;color:var(--brand)}
+.mhero .mq .who-sign span{display:block;font-size:.98rem;color:#4b5f57}
