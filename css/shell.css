@@ -1059,3 +1059,10 @@ nav.pill>a.notice-cta .nc-tx small{display:none}
   .mhero-r{-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 16%),linear-gradient(180deg,transparent 0%,#000 8%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 16%),linear-gradient(180deg,transparent 0%,#000 8%);mask-composite:intersect}
   .mhero-r .pm-por{-webkit-mask-image:none!important;mask-image:none!important;mix-blend-mode:normal!important;filter:none!important}
 }
+
+/* v124: white theme — hero is pure white; the portrait's own pale background feathers into white (face/shoulders untouched) */
+@media(min-width:900px){
+  body[data-page=home] .mhero{background:#fff!important}
+  .mhero-r{background:#fff!important;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 22%),linear-gradient(180deg,transparent 0%,#000 8%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 22%),linear-gradient(180deg,transparent 0%,#000 8%);mask-composite:intersect}
+  .mhero-r .pm-por{mix-blend-mode:normal!important;-webkit-mask-image:none!important;mask-image:none!important}
+}
