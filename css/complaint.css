@@ -13,7 +13,7 @@
 .cp-grid{display:grid;gap:26px;align-items:start}
 @media(min-width:980px){.cp-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
 .cp-side{display:grid;gap:22px}
-.cp-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px;box-shadow:0 18px 40px -30px rgba(16,35,27,.4)}
+.cp-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px;box-shadow:none}
 .cp-card h2{font-size:1.22rem;font-weight:600;color:var(--brand);margin:0 0 14px;display:flex;align-items:center;gap:10px}
 .cp-card h2 svg{width:24px;height:24px}
 .cp-card form h2:not(:first-child){margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
