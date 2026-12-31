@@ -1100,3 +1100,18 @@ nav.pill>a.notice-cta .nc-tx small{display:none}
 
 /* v129: portrait anchored to the top so the whole head is visible */
 @media(min-width:900px){.mhero-r .pm-por{object-position:50% 0%!important;object-fit:cover}}
+
+/* v130: quick-links band solid white; portrait shown whole (head to suit) */
+body[data-page=home] .b-quick{background:#fff!important;position:relative;z-index:1}
+@media(min-width:900px){
+  .mhero-r{-webkit-mask-image:none!important;mask-image:none!important;background:#fff!important}
+  .mhero-r .pm-por{object-fit:contain!important;object-position:100% 100%!important;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 14%)!important;mask-image:linear-gradient(90deg,transparent 0%,#000 14%)!important}
+}
+@media(min-width:900px){
+  .mhero-r .pm-por{-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 22%),linear-gradient(180deg,transparent 0%,#000 12%)!important;-webkit-mask-composite:source-in!important;mask-image:linear-gradient(90deg,transparent 0%,#000 22%),linear-gradient(180deg,transparent 0%,#000 12%)!important;mask-composite:intersect!important}
+}
+@media(min-width:900px){
+  .mhero-r{display:flex;justify-content:flex-end;align-items:flex-end}
+  .mhero-r .pm-por{width:auto!important;height:100%!important;aspect-ratio:1/1;object-fit:cover!important;flex:none}
+}
+@media(min-width:900px){.mhero-r .pm-por{-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 12%),linear-gradient(180deg,transparent 0%,#000 12%)!important;mask-image:linear-gradient(90deg,transparent 0%,#000 12%),linear-gradient(180deg,transparent 0%,#000 12%)!important}}
