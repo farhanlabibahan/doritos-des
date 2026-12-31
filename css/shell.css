@@ -1097,3 +1097,6 @@ nav.pill>a.notice-cta .nc-tx small{display:none}
   html[lang=en] .mhero blockquote{font-size:clamp(1rem,1.3vw,1.45rem)!important;line-height:1.4!important}
   .mhero blockquote{max-width:640px}
 }
+
+/* v129: portrait anchored to the top so the whole head is visible */
+@media(min-width:900px){.mhero-r .pm-por{object-position:50% 0%!important;object-fit:cover}}
