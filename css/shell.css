@@ -1215,3 +1215,8 @@ body[data-page=home]::before{transform:translate3d(0,var(--px,0px),0);will-chang
 .mhero .who b::before{top:-18px!important}
 .mhero .who{padding-top:6px}
 @media(min-width:900px){.mhero-p{margin-top:36px!important}.mhero{padding-bottom:64px!important}}
+
+/* v141: no circle — cutout portrait fades softly into the page at the chest */
+.mhero-p{border-radius:0!important;border:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important;width:min(420px,70%)!important;height:330px!important;margin-top:20px!important}
+.mhero-p img{object-fit:contain!important;object-position:50% 0!important;height:100%!important;width:100%!important;-webkit-mask-image:linear-gradient(#000 62%,transparent 98%);mask-image:linear-gradient(#000 62%,transparent 98%)}
+@media(max-width:899px){.mhero-p{width:min(300px,80%)!important;height:260px!important}}
